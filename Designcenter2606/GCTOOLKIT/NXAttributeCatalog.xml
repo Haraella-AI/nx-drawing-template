@@ -1,0 +1,218 @@
+<AttributeTemplateDocument allowDuplicateTitleAliases="false" version="1">
+    <Template alias="08 - 审核日期" allowAllWhiteSpaceStringValue="true" allowAttributeCopy="true"
+        allowEmptyStringValue="true" allowMultipleValues="false"
+        allowTrailingWhiteSpaceOnStringValue="true" cadMaster="false" canBeAutoAssignedByNx="false"
+        canBeAutoAssignedByPdm="false" cannotBeInherited="false" category=""
+        createTransientAttributes="false" defaultValue="" hidden="false"
+        keyIdentifier="false" localizedAlias="" lockOnSave="false" maxArraySize="0"
+        ownedBySystem="false" pdmBasedInstanceAttribute="false" pdmBasedPartAttribute="false"
+        pdmMaster="false" persistent="false" primaryDialogOrder="0" proxyAttributeForLocking=""
+        title="CUST_AUDITOR_DATE" type="String">
+        <Note line="" />
+    </Template>
+    <Template alias="15 - 材料" allowAllWhiteSpaceStringValue="true" allowAttributeCopy="true"
+        allowEmptyStringValue="true" allowMultipleValues="false"
+        allowTrailingWhiteSpaceOnStringValue="true" cadMaster="false" canBeAutoAssignedByNx="false"
+        canBeAutoAssignedByPdm="false" cannotBeInherited="false" category=""
+        createTransientAttributes="false" defaultValue="" hidden="false" keyIdentifier="false"
+        localizedAlias="" lockOnSave="false" maxArraySize="0" ownedBySystem="false"
+        pdmBasedInstanceAttribute="false" pdmBasedPartAttribute="false" pdmMaster="false"
+        persistent="false" primaryDialogOrder="0" proxyAttributeForLocking="" title="CUST_MATERIAL"
+        type="String">
+        <Note line="" />
+    </Template>
+    <Template alias="17 - 备注" allowAllWhiteSpaceStringValue="true" allowAttributeCopy="true"
+        allowEmptyStringValue="true" allowMultipleValues="false"
+        allowTrailingWhiteSpaceOnStringValue="true" cadMaster="false" canBeAutoAssignedByNx="false"
+        canBeAutoAssignedByPdm="false" cannotBeInherited="false" category=""
+        createTransientAttributes="false" defaultValue="" hidden="false" keyIdentifier="false"
+        localizedAlias="" lockOnSave="false" maxArraySize="0" ownedBySystem="false"
+        pdmBasedInstanceAttribute="false" pdmBasedPartAttribute="false" pdmMaster="false"
+        persistent="false" primaryDialogOrder="0" proxyAttributeForLocking="" title="CUST_REMARK"
+        type="String">
+        <Note line="" />
+    </Template>
+    <Template alias="16 - 重量" allowAllWhiteSpaceStringValue="true" allowAttributeCopy="true"
+        allowEmptyStringValue="true" allowMultipleValues="false"
+        allowTrailingWhiteSpaceOnStringValue="true" cadMaster="false" canBeAutoAssignedByNx="false"
+        canBeAutoAssignedByPdm="false" cannotBeInherited="false" category=""
+        createTransientAttributes="false" defaultValue="" hidden="false" keyIdentifier="false"
+        localizedAlias="" lockOnSave="false" maxArraySize="0" ownedBySystem="false"
+        pdmBasedInstanceAttribute="false" pdmBasedPartAttribute="false" pdmMaster="false"
+        persistent="false" primaryDialogOrder="0" proxyAttributeForLocking="" title="CUST_WEIGHT"
+        type="String">
+        <Note line="" />
+    </Template>
+    <Template alias="03 - 设计" allowAllWhiteSpaceStringValue="true" allowAttributeCopy="true"
+        allowEmptyStringValue="true" allowMultipleValues="false"
+        allowTrailingWhiteSpaceOnStringValue="true" cadMaster="false" canBeAutoAssignedByNx="false"
+        canBeAutoAssignedByPdm="false" cannotBeInherited="false" category=""
+        createTransientAttributes="false" defaultValue="" hidden="false" keyIdentifier="false"
+        localizedAlias="" lockOnSave="false" maxArraySize="0" ownedBySystem="false"
+        pdmBasedInstanceAttribute="false" pdmBasedPartAttribute="false" pdmMaster="false"
+        persistent="false" primaryDialogOrder="0" proxyAttributeForLocking="" title="CUST_DESIGNER"
+        type="String">
+        <Note line="" />
+        <Constraint enforced="true">
+            <ValueList value="胡云鹏" />
+        </Constraint>
+    </Template>
+    <Template alias="00 - 图样代号" allowAllWhiteSpaceStringValue="true" allowAttributeCopy="true"
+        allowEmptyStringValue="true" allowMultipleValues="false"
+        allowTrailingWhiteSpaceOnStringValue="true" cadMaster="false" canBeAutoAssignedByNx="false"
+        canBeAutoAssignedByPdm="false" cannotBeInherited="false" category=""
+        createTransientAttributes="false" defaultValue="" hidden="false" keyIdentifier="false"
+        localizedAlias="" lockOnSave="false" maxArraySize="0" ownedBySystem="false"
+        pdmBasedInstanceAttribute="false" pdmBasedPartAttribute="false" pdmMaster="false"
+        persistent="false" primaryDialogOrder="0" proxyAttributeForLocking="" title="CUST_PART_NO"
+        type="String">
+        <Note line="" />
+    </Template>
+    <Template alias="10 - 工艺日期" allowAllWhiteSpaceStringValue="true" allowAttributeCopy="true"
+        allowEmptyStringValue="true" allowMultipleValues="false"
+        allowTrailingWhiteSpaceOnStringValue="true" cadMaster="false" canBeAutoAssignedByNx="false"
+        canBeAutoAssignedByPdm="false" cannotBeInherited="false" category=""
+        createTransientAttributes="false" defaultValue="" hidden="false"
+        keyIdentifier="false" localizedAlias="" lockOnSave="false" maxArraySize="0"
+        ownedBySystem="false" pdmBasedInstanceAttribute="false" pdmBasedPartAttribute="false"
+        pdmMaster="false" persistent="false" primaryDialogOrder="0" proxyAttributeForLocking=""
+        title="CUST_PROCESS_DATE" type="String">
+        <Note line="" />
+    </Template>
+    <Template alias="11 - 标准化" allowAllWhiteSpaceStringValue="true" allowAttributeCopy="true"
+        allowEmptyStringValue="true" allowMultipleValues="false"
+        allowTrailingWhiteSpaceOnStringValue="true" cadMaster="false" canBeAutoAssignedByNx="false"
+        canBeAutoAssignedByPdm="false" cannotBeInherited="false" category=""
+        createTransientAttributes="false" defaultValue="" hidden="false" keyIdentifier="false"
+        localizedAlias="" lockOnSave="false" maxArraySize="0" ownedBySystem="false"
+        pdmBasedInstanceAttribute="false" pdmBasedPartAttribute="false" pdmMaster="false"
+        persistent="false" primaryDialogOrder="0" proxyAttributeForLocking="" title="CUST_STANDARD"
+        type="String">
+        <Note line="" />
+        <Constraint enforced="true">
+            <ValueList value="胡云鹏" />
+        </Constraint>
+    </Template>
+    <Template alias="07 - 审核" allowAllWhiteSpaceStringValue="true" allowAttributeCopy="true"
+        allowEmptyStringValue="true" allowMultipleValues="false"
+        allowTrailingWhiteSpaceOnStringValue="true" cadMaster="false" canBeAutoAssignedByNx="false"
+        canBeAutoAssignedByPdm="false" cannotBeInherited="false" category=""
+        createTransientAttributes="false" defaultValue="" hidden="false" keyIdentifier="false"
+        localizedAlias="" lockOnSave="false" maxArraySize="0" ownedBySystem="false"
+        pdmBasedInstanceAttribute="false" pdmBasedPartAttribute="false" pdmMaster="false"
+        persistent="false" primaryDialogOrder="0" proxyAttributeForLocking="" title="CUST_AUDITOR"
+        type="String">
+        <Note line="" />
+        <Constraint enforced="true">
+            <ValueList value="胡云鹏" />
+        </Constraint>
+    </Template>
+    <Template alias="12 - 标准化日期" allowAllWhiteSpaceStringValue="true" allowAttributeCopy="true"
+        allowEmptyStringValue="true" allowMultipleValues="false"
+        allowTrailingWhiteSpaceOnStringValue="true" cadMaster="false" canBeAutoAssignedByNx="false"
+        canBeAutoAssignedByPdm="false" cannotBeInherited="false" category=""
+        createTransientAttributes="false" defaultValue="" hidden="false"
+        keyIdentifier="false" localizedAlias="" lockOnSave="false" maxArraySize="0"
+        ownedBySystem="false" pdmBasedInstanceAttribute="false" pdmBasedPartAttribute="false"
+        pdmMaster="false" persistent="false" primaryDialogOrder="0" proxyAttributeForLocking=""
+        title="CUST_STANDARD_DATE" type="String">
+        <Note line="" />
+    </Template>
+    <Template alias="09 - 工艺" allowAllWhiteSpaceStringValue="true" allowAttributeCopy="true"
+        allowEmptyStringValue="true" allowMultipleValues="false"
+        allowTrailingWhiteSpaceOnStringValue="true" cadMaster="false" canBeAutoAssignedByNx="false"
+        canBeAutoAssignedByPdm="false" cannotBeInherited="false" category=""
+        createTransientAttributes="false" defaultValue="" hidden="false" keyIdentifier="false"
+        localizedAlias="" lockOnSave="false" maxArraySize="0" ownedBySystem="false"
+        pdmBasedInstanceAttribute="false" pdmBasedPartAttribute="false" pdmMaster="false"
+        persistent="false" primaryDialogOrder="0" proxyAttributeForLocking="" title="CUST_PROCESS"
+        type="String">
+        <Note line="" />
+        <Constraint enforced="true">
+            <ValueList value="胡云鹏" />
+        </Constraint>
+    </Template>
+    <Template alias="14 - 批准日期" allowAllWhiteSpaceStringValue="true" allowAttributeCopy="true"
+        allowEmptyStringValue="true" allowMultipleValues="false"
+        allowTrailingWhiteSpaceOnStringValue="true" cadMaster="false" canBeAutoAssignedByNx="false"
+        canBeAutoAssignedByPdm="false" cannotBeInherited="false" category=""
+        createTransientAttributes="false" defaultValue="" hidden="false"
+        keyIdentifier="false" localizedAlias="" lockOnSave="false" maxArraySize="0"
+        ownedBySystem="false" pdmBasedInstanceAttribute="false" pdmBasedPartAttribute="false"
+        pdmMaster="false" persistent="false" primaryDialogOrder="0" proxyAttributeForLocking=""
+        title="CUST_APPROVER_DATE" type="String">
+        <Note line="" />
+    </Template>
+    <Template alias="13 - 批准" allowAllWhiteSpaceStringValue="true" allowAttributeCopy="true"
+        allowEmptyStringValue="true" allowMultipleValues="false"
+        allowTrailingWhiteSpaceOnStringValue="true" cadMaster="false" canBeAutoAssignedByNx="false"
+        canBeAutoAssignedByPdm="false" cannotBeInherited="false" category=""
+        createTransientAttributes="false" defaultValue="" hidden="false" keyIdentifier="false"
+        localizedAlias="" lockOnSave="false" maxArraySize="0" ownedBySystem="false"
+        pdmBasedInstanceAttribute="false" pdmBasedPartAttribute="false" pdmMaster="false"
+        persistent="false" primaryDialogOrder="0" proxyAttributeForLocking="" title="CUST_APPROVER"
+        type="String">
+        <Note line="" />
+        <Constraint enforced="true">
+            <ValueList value="胡云鹏" />
+        </Constraint>
+    </Template>
+    <Template alias="06 - 校对日期" allowAllWhiteSpaceStringValue="true" allowAttributeCopy="true"
+        allowEmptyStringValue="true" allowMultipleValues="false"
+        allowTrailingWhiteSpaceOnStringValue="true" cadMaster="false" canBeAutoAssignedByNx="false"
+        canBeAutoAssignedByPdm="false" cannotBeInherited="false" category=""
+        createTransientAttributes="false" defaultValue="" hidden="false"
+        keyIdentifier="false" localizedAlias="" lockOnSave="false" maxArraySize="0"
+        ownedBySystem="false" pdmBasedInstanceAttribute="false" pdmBasedPartAttribute="false"
+        pdmMaster="false" persistent="false" primaryDialogOrder="0" proxyAttributeForLocking=""
+        title="CUST_CHECKER_DATE" type="String">
+        <Note line="" />
+    </Template>
+    <Template alias="01 - 图样名称" allowAllWhiteSpaceStringValue="true" allowAttributeCopy="true"
+        allowEmptyStringValue="true" allowMultipleValues="false"
+        allowTrailingWhiteSpaceOnStringValue="true" cadMaster="false" canBeAutoAssignedByNx="false"
+        canBeAutoAssignedByPdm="false" cannotBeInherited="false" category=""
+        createTransientAttributes="false" defaultValue="" hidden="false" keyIdentifier="false"
+        localizedAlias="" lockOnSave="false" maxArraySize="0" ownedBySystem="false"
+        pdmBasedInstanceAttribute="false" pdmBasedPartAttribute="false" pdmMaster="false"
+        persistent="false" primaryDialogOrder="0" proxyAttributeForLocking="" title="CUST_PART_NAME"
+        type="String">
+        <Note line="" />
+    </Template>
+    <Template alias="04 - 设计日期" allowAllWhiteSpaceStringValue="true" allowAttributeCopy="true"
+        allowEmptyStringValue="true" allowMultipleValues="false"
+        allowTrailingWhiteSpaceOnStringValue="true" cadMaster="false" canBeAutoAssignedByNx="false"
+        canBeAutoAssignedByPdm="false" cannotBeInherited="false" category=""
+        createTransientAttributes="false" defaultValue="" hidden="false"
+        keyIdentifier="false" localizedAlias="" lockOnSave="false" maxArraySize="0"
+        ownedBySystem="false" pdmBasedInstanceAttribute="false" pdmBasedPartAttribute="false"
+        pdmMaster="false" persistent="false" primaryDialogOrder="0" proxyAttributeForLocking=""
+        title="CUST_DESIGNER_DATE" type="String">
+        <Note line="" />
+    </Template>
+    <Template alias="02 - 单位名称" allowAllWhiteSpaceStringValue="true" allowAttributeCopy="true"
+        allowEmptyStringValue="true" allowMultipleValues="false"
+        allowTrailingWhiteSpaceOnStringValue="true" cadMaster="false" canBeAutoAssignedByNx="false"
+        canBeAutoAssignedByPdm="false" cannotBeInherited="false" category=""
+        createTransientAttributes="false" defaultValue="安徽腾龙泵阀股份有限公司" hidden="false"
+        keyIdentifier="false" localizedAlias="" lockOnSave="false" maxArraySize="0"
+        ownedBySystem="false" pdmBasedInstanceAttribute="false" pdmBasedPartAttribute="false"
+        pdmMaster="false" persistent="false" primaryDialogOrder="0" proxyAttributeForLocking=""
+        title="CUST_ORG_NAME" type="String">
+        <Note line="" />
+    </Template>
+    <Template alias="05 - 校对" allowAllWhiteSpaceStringValue="true" allowAttributeCopy="true"
+        allowEmptyStringValue="true" allowMultipleValues="false"
+        allowTrailingWhiteSpaceOnStringValue="true" cadMaster="false" canBeAutoAssignedByNx="false"
+        canBeAutoAssignedByPdm="false" cannotBeInherited="false" category=""
+        createTransientAttributes="false" defaultValue="" hidden="false" keyIdentifier="false"
+        localizedAlias="" lockOnSave="false" maxArraySize="0" ownedBySystem="false"
+        pdmBasedInstanceAttribute="false" pdmBasedPartAttribute="false" pdmMaster="false"
+        persistent="false" primaryDialogOrder="0" proxyAttributeForLocking="" title="CUST_CHECKER"
+        type="String">
+        <Note line="" />
+        <Constraint enforced="true">
+            <ValueList value="胡云鹏" />
+        </Constraint>
+    </Template>
+</AttributeTemplateDocument>

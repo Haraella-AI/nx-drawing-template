@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?xml-stylesheet type="text/xsl" href="自定义用户默认设置.xsl"?>
+<PrefValues defaultLockStatus="unlocked">
+<Pref Application="基本环境" Category="常规" Tab="数据隐私" displayValue="否" modified="2026-10-25T06:27:01" name="NX_ProductExcellenceProgram" title="产品创优计划 - 参与" value="false"/>
+<Pref Application="基本环境" Category="用户属性" Tab="全部" displayValue="${UGII_BASE_DIR}\GCTOOLKIT\NXAttributeCatalog.xml" modified="2026-10-25T06:27:56" name="UG_AttributeTemplateFile_WIN" title="模板 - 属性模板目录名称" value="${UGII_BASE_DIR}\GCTOOLKIT\NXAttributeCatalog.xml"/>
+<Pref Application="基本环境" Category="材料/质量" Tab="累积属性" displayValue="是" modified="2026-10-25T06:42:25" name="NX_CreateRollupDensityAttribute" title="累积密度 - 创建属性" value="true"/>
+<Pref Application="基本环境" Category="材料/质量" Tab="累积属性" displayValue="是" modified="2026-10-25T06:42:25" name="NX_CreateRollupMassAttribute" title="累积质量 - 创建属性" value="true"/>
+<Pref Application="基本环境" Category="材料/质量" Tab="累积属性" displayValue="是" modified="2026-10-25T06:42:25" name="NX_CreateRollupWeightPartAttribute" title="累积质量作为重量 - 创建属性" value="true"/>
+<Pref Application="基本环境" Category="材料/质量" Tab="累积属性" displayValue="是" modified="2026-10-25T06:42:25" name="NX_CreateRollupVolumeAttribute" title="累积体积 - 创建属性" value="true"/>
+<Pref Application="基本环境" Category="材料/质量" Tab="累积属性" displayValue="是" modified="2026-10-25T06:42:25" name="NX_CreateRollupAreaAttribute" title="累积面积 - 创建属性" value="true"/>
+<Pref Application="基本环境" Category="材料/质量" Tab="累积属性" displayValue="是" modified="2026-10-25T06:42:25" name="NX_CreateRollupCenterOfMassAttribute" title="累积质心 - 创建属性" value="true"/>
+<Pref Application="基本环境" Category="材料/质量" Tab="累积属性" displayValue="是" modified="2026-10-25T06:42:25" name="NX_CreateRollupMomentOfInertiaCentroidalAttribute" title="累积惯性矩（质心） - 创建属性" value="true"/>
+<Pref Application="基本环境" Category="材料/质量" Tab="累积属性" displayValue="是" modified="2026-10-25T06:42:25" name="NX_CreateRollupMomentOfInertiaSphericalAttribute" title="累积惯性矩（球坐标） - 创建属性" value="true"/>
+<Pref Application="基本环境" Category="材料/质量" Tab="累积属性" displayValue="是" modified="2026-10-25T06:42:25" name="NX_CreateRollupProductOfInertiaCentroidalAttribute" title="累积惯性积（质心）  - 创建属性" value="true"/>
+<Pref Application="基本环境" Category="材料/质量" Tab="累积属性" displayValue="是" modified="2026-10-25T06:42:25" name="NX_CreateRollupPrincipalMomentAttribute" title="累积主惯性矩 - 创建属性" value="true"/>
+<Pref Application="基本环境" Category="材料/质量" Tab="累积属性" displayValue="是" modified="2026-10-25T06:42:25" name="NX_CreateRollupRadiiOfGyrationCentroidalAttribute" title="累积回转半径（质心） - 创建属性" value="true"/>
+<Pref Application="基本环境" Category="材料/质量" Tab="累积属性" displayValue="是" modified="2026-10-25T06:42:25" name="NX_CreateRollupRadiusOfGyrationSphericalAttribute" title="累积回转半径（球坐标） - 创建属性" value="true"/>
+<Pref Application="建模" Category="常规" Tab="常规" displayValue="否" modified="2026-10-25T06:40:06" name="AllowAutomaticWorkPartChange" title="允许工作部件自动更改" value="false"/>
+<Pref Application="制图" Category="常规/设置" Tab="标准" displayValue="GB" modified="2026-10-25T14:51:20" name="Drafting_Standard" title="制图标准" value="GB"/>
+</PrefValues>

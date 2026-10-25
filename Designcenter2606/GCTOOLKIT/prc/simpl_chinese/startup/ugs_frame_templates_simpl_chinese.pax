@@ -1,0 +1,164 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+
+<Palette xmlns="http://www.ugsolutions.com/Schemas/2001/UGPalettes" schemaVersion="1.0">
+
+  <Presentation name="图纸模板（公制）" bitmap="drawing_new.bmp" FileNewTab="自定义图纸" application="All"
+    UsesMasterModel="Yes" />
+
+  <PaletteEntry id="d1">
+    <References />
+    <Presentation name="A0 - 无视图" description="A0 无视图">
+      <PreviewImage type="UGPart" location="drawing_noviews_template.jpg" />
+    </Presentation>
+    <ObjectData class="DrawingTemplate">
+      <TemplateFileType>none</TemplateFileType>
+      <Filename>A0-GB-noviews-template.prt</Filename>
+      <Units>Metric</Units>
+      <UsesMasterModel>Yes</UsesMasterModel>
+    </ObjectData>
+  </PaletteEntry>
+
+  <PaletteEntry id="d2">
+    <References />
+    <Presentation name="A1 - 无视图" description="A1 无视图">
+      <PreviewImage type="UGPart" location="drawing_noviews_template.jpg" />
+    </Presentation>
+    <ObjectData class="DrawingTemplate">
+      <TemplateFileType>none</TemplateFileType>
+      <Filename>A1-GB-noviews-template.prt</Filename>
+      <Units>Metric</Units>
+      <UsesMasterModel>Yes</UsesMasterModel>
+    </ObjectData>
+  </PaletteEntry>
+
+  <PaletteEntry id="d3">
+    <References />
+    <Presentation name="A2 - 无视图" description="A2 无视图">
+      <PreviewImage type="UGPart" location="drawing_noviews_template.jpg" />
+    </Presentation>
+    <ObjectData class="DrawingTemplate">
+      <TemplateFileType>none</TemplateFileType>
+      <Filename>A2-GB-noviews-template.prt</Filename>
+      <Units>Metric</Units>
+      <UsesMasterModel>Yes</UsesMasterModel>
+    </ObjectData>
+  </PaletteEntry>
+
+  <PaletteEntry id="d4">
+    <References />
+    <Presentation name="A3 - 无视图" description="A3 无视图">
+      <PreviewImage type="UGPart" location="drawing_noviews_template.jpg" />
+    </Presentation>
+    <ObjectData class="DrawingTemplate">
+      <TemplateFileType>none</TemplateFileType>
+      <Filename>A3-GB-noviews-template.prt</Filename>
+      <Units>Metric</Units>
+      <UsesMasterModel>Yes</UsesMasterModel>
+    </ObjectData>
+  </PaletteEntry>
+
+  <PaletteEntry id="d5">
+    <References />
+    <Presentation name="A4P - 无视图" description="A4 无视图">
+      <PreviewImage type="UGPart" location="drawing_noviews_template.jpg" />
+    </Presentation>
+    <ObjectData class="DrawingTemplate">
+      <TemplateFileType>none</TemplateFileType>
+      <Filename>A4P-GB-noviews-template.prt</Filename>
+      <Units>Metric</Units>
+      <UsesMasterModel>Yes</UsesMasterModel>
+    </ObjectData>
+  </PaletteEntry>
+
+  <PaletteEntry id="d6">
+    <References />
+    <Presentation name="A4H - 无视图" description="A4 无视图">
+      <PreviewImage type="UGPart" location="drawing_noviews_template.jpg" />
+    </Presentation>
+    <ObjectData class="DrawingTemplate">
+      <TemplateFileType>none</TemplateFileType>
+      <Filename>A4H-GB-noviews-template.prt</Filename>
+      <Units>Metric</Units>
+      <UsesMasterModel>Yes</UsesMasterModel>
+    </ObjectData>
+  </PaletteEntry>
+
+  <PaletteEntry id="d7">
+    <References />
+    <Presentation name="A0 - 装配 无视图" description="A0 装配 无视图">
+      <PreviewImage type="UGPart" location="drawing_noviews_template.jpg" />
+    </Presentation>
+    <ObjectData class="DrawingTemplate">
+      <TemplateFileType>none</TemplateFileType>
+      <Filename>A0-GB-noviews-asm-template.prt</Filename>
+      <Units>Metric</Units>
+      <UsesMasterModel>Yes</UsesMasterModel>
+    </ObjectData>
+  </PaletteEntry>
+
+  <PaletteEntry id="d8">
+    <References />
+    <Presentation name="A1 - 装配 无视图" description="A1 装配 无视图">
+      <PreviewImage type="UGPart" location="drawing_noviews_template.jpg" />
+    </Presentation>
+    <ObjectData class="DrawingTemplate">
+      <TemplateFileType>none</TemplateFileType>
+      <Filename>A1-GB-noviews-asm-template.prt</Filename>
+      <Units>Metric</Units>
+      <UsesMasterModel>Yes</UsesMasterModel>
+    </ObjectData>
+  </PaletteEntry>
+
+  <PaletteEntry id="d9">
+    <References />
+    <Presentation name="A2 - 装配 无视图" description="A2 装配 无视图">
+      <PreviewImage type="UGPart" location="drawing_noviews_template.jpg" />
+    </Presentation>
+    <ObjectData class="DrawingTemplate">
+      <TemplateFileType>none</TemplateFileType>
+      <Filename>A2-GB-noviews-asm-template.prt</Filename>
+      <Units>Metric</Units>
+      <UsesMasterModel>Yes</UsesMasterModel>
+    </ObjectData>
+  </PaletteEntry>
+
+  <PaletteEntry id="d10">
+    <References />
+    <Presentation name="A3 - 装配 无视图" description="A3 装配 无视图">
+      <PreviewImage type="UGPart" location="drawing_noviews_template.jpg" />
+    </Presentation>
+    <ObjectData class="DrawingTemplate">
+      <TemplateFileType>none</TemplateFileType>
+      <Filename>A3-GB-noviews-asm-template.prt</Filename>
+      <Units>Metric</Units>
+      <UsesMasterModel>Yes</UsesMasterModel>
+    </ObjectData>
+  </PaletteEntry>
+
+  <PaletteEntry id="d11">
+    <References />
+    <Presentation name="A4P - 装配 无视图" description="A4 装配 无视图">
+      <PreviewImage type="UGPart" location="drawing_noviews_template.jpg" />
+    </Presentation>
+    <ObjectData class="DrawingTemplate">
+      <TemplateFileType>none</TemplateFileType>
+      <Filename>A4P-GB-noviews-asm-template.prt</Filename>
+      <Units>Metric</Units>
+      <UsesMasterModel>Yes</UsesMasterModel>
+    </ObjectData>
+  </PaletteEntry>
+
+  <PaletteEntry id="d12">
+    <References />
+    <Presentation name="A4H - 装配 无视图" description="A4 装配 无视图">
+      <PreviewImage type="UGPart" location="drawing_noviews_template.jpg" />
+    </Presentation>
+    <ObjectData class="DrawingTemplate">
+      <TemplateFileType>none</TemplateFileType>
+      <Filename>A4H-GB-noviews-asm-template.prt</Filename>
+      <Units>Metric</Units>
+      <UsesMasterModel>Yes</UsesMasterModel>
+    </ObjectData>
+  </PaletteEntry>
+
+</Palette>
