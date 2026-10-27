@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <?xml-stylesheet type="text/xsl" href="nx_GB-自定义_Drafting_Standard_User.xsl"?>
-<!--Product Version: Designcenter 2606, Modified: 26-Oct-2026 14:29:42-->
+<!--Product Version: Designcenter 2606, Modified: 27-Oct-2026 8:30:12-->
 <PrefValues>
 <Pref Application="制图标准" Category="图纸格式" SubCategory="边界和区域" Tab="边界显示" displayValue="是" modified="2014-01-07T11:42:56" name="Drafting_borderDisplayCreateTrimmingMarks" title="修剪标记 - 创建修剪标记" value="true"/>
 <Pref Application="制图标准" Category="注释" SubCategory="基准目标" Tab="基准目标" displayValue="6.0" modified="2012-12-20T16:10:46" name="Drafting_datumTargetSymbolSize_SIU" title="设置 - 大小" value="6.0"/>
@@ -16,7 +16,7 @@
 <Pref Application="制图标准" Category="尺寸" SubCategory="孔和螺纹标注" Tab="钻形孔" displayValue="PATTERN_COUNT:0 SIZE:1 DIAMETER:1 DEPTH:1 LINE_BREAK1:1 SCHAMFER_DIAMETER:1 SCHAMFER_ANGLE:1 LINE_BREAK2:1 ECHAMFER_DIAMETER:1 ECHAMFER_ANGLE:1 LINE_BREAK3:0" modified="2026-10-26T06:26:31" name="Drafting_DrillSizeHole_Parameter_Order" title="参数" value="&quot;PATTERN_COUNT:0&quot;\&quot;SIZE:1&quot;\&quot;DIAMETER:1&quot;\&quot;DEPTH:1&quot;\&quot;LINE_BREAK1:1&quot;\&quot;SCHAMFER_DIAMETER:1&quot;\&quot;SCHAMFER_ANGLE:1&quot;\&quot;LINE_BREAK2:1&quot;\&quot;ECHAMFER_DIAMETER:1&quot;\&quot;ECHAMFER_ANGLE:1&quot;\&quot;LINE_BREAK3:0&quot;"/>
 <Pref Application="制图标准" Category="视图" SubCategory="剖视图" Tab="标签" displayValue="否" modified="2012-12-20T16:10:46" name="Drafting_sectionVwLabelIncludeParentheses" title="视图比例 - 包含括号" value="0"/>
 <Pref Application="制图标准" Category="视图" SubCategory="公共" Tab="配置" displayValue="否" modified="2012-12-20T16:10:46" name="Drafting_legacy" title="设置 - 允许精确（NX 8.5 之前版本）视图" value="false"/>
-<Pref Application="制图标准" Category="视图" SubCategory="投影" Tab="箭头" displayValue="216" modified="2012-12-20T16:10:46" name="PV_ViewingDirectionReferenceArrowColor" title="格式 - 颜色" value="216"/>
+<Pref Application="制图标准" Category="视图" SubCategory="投影" Tab="箭头" displayValue="36" modified="2026-10-27T00:27:42" name="PV_ViewingDirectionReferenceArrowColor" title="格式 - 颜色" value="36"/>
 <Pref Application="制图标准" Category="尺寸" SubCategory="孔和螺纹标注" Tab="螺纹孔" displayValue="X" modified="2019-09-20T16:10:46" name="Drafting_ThreadedHole_ReliefChamferAngle_Prefix" title="让位槽倒斜角前缀" value="X"/>
 <Pref Application="制图标准" Category="视图" SubCategory="局部放大图" Tab="标签" displayValue="上方" modified="2012-12-20T16:10:46" name="Drafting_detailVwLabelPosition" title="格式 - 位置" value="1"/>
 <Pref Application="制图标准" Category="尺寸" SubCategory="公差" Tab="公差" displayValue="开" modified="2012-12-20T16:10:46" name="Drafting_LimitsandFitsToleranceParenthesis" title="限制和配合 - 显示公差括号" value="1"/>
@@ -123,7 +123,7 @@
 <Pref Application="制图标准" Category="视图" SubCategory="基本/图纸" Tab="标签" displayValue="比率" modified="2012-12-20T16:10:46" name="Drafting_otherVwLabelScaleValueFormat" title="视图比例 - 数值格式" value="1"/>
 <Pref Application="制图标准" Category="注释" SubCategory="焊接符号" Tab="设置" displayValue="0.0" modified="2012-12-20T16:10:46" name="Drafting_weldSymbolStandard_weldLineGap_EU" title="焊接线间隙 (A)" value="0.0"/>
 <Pref Application="制图标准" Category="公共" SubCategory="直线/箭头" Tab="箭头线/指引线" displayValue="0.3" modified="2012-12-20T16:10:46" name="Drafting_stubbSize_SIU" title="短划线 - (D) 长度" value="0.3"/>
-<Pref Application="制图标准" Category="注释" SubCategory="中心线" Tab="中心线" displayValue="186" modified="2026-10-26T06:26:31" name="Drafting_centerlineColor_MU" title="格式 - 颜色" value="186"/>
+<Pref Application="制图标准" Category="注释" SubCategory="中心线" Tab="中心线" displayValue="31" modified="2026-10-26T08:39:14" name="Drafting_centerlineColor_MU" title="格式 - 颜色" value="31"/>
 <Pref Application="制图标准" Category="公共" SubCategory="层叠" Tab="层叠" displayValue="0.0" modified="2012-12-20T16:10:46" name="Drafting_StackSpacingBelow" title="竖直 - 下间隙因子" value="0.0"/>
 <Pref Application="制图标准" Category="视图" SubCategory="公共" Tab="配置" displayValue="中等" modified="2012-12-20T16:10:46" name="Drafting_viewQuality" title="设置 - 分辨率" value="1"/>
 <Pref Application="制图标准" Category="尺寸" SubCategory="孔和螺纹标注" Tab="符号螺纹" displayValue="" modified="2012-12-20T16:10:46" name="Drafting_SymbolicThread_Callout_Suffix" title="螺纹规格后缀" value=""/>
@@ -164,7 +164,7 @@
 <Pref Application="制图标准" Category="尺寸" SubCategory="文本" Tab="单位" displayValue="否" modified="2012-12-20T16:10:46" name="Drafting_dimTrailingZeros_MCU" title="显示后置零" value="0"/>
 <Pref Application="制图标准" Category="视图" SubCategory="局部放大图" Tab="标签" displayValue="比率" modified="2012-12-20T16:10:46" name="Drafting_detailVwLabelScaleValueFormat" title="视图比例 - 数值格式" value="1"/>
 <Pref Application="制图标准" Category="表" SubCategory="孔表" Tab="格式" displayValue="X 和 Y" modified="2026-10-26T06:26:31" name="DR_HOLEREPORT_DISPLAY_COLUMNS" title="显示列" value="0"/>
-<Pref Application="制图标准" Category="注释" SubCategory="中心线" Tab="中心线" displayValue="0.8" modified="2026-10-26T06:26:31" name="Drafting_centerlineExtension_MU" title="尺寸 - C - 延伸" value="0.8"/>
+<Pref Application="制图标准" Category="注释" SubCategory="中心线" Tab="中心线" displayValue="0.8" modified="2026-10-26T08:33:06" name="Drafting_centerlineExtension_MU" title="尺寸 - C - 延伸" value="0.8"/>
 <Pref Application="制图标准" Category="尺寸" SubCategory="文本" Tab="附加文本" displayValue="0.3" modified="2026-10-26T06:26:31" name="Drafting_dimAppTextSpaceFactor" title="格式 - 文本间隙因子" value="0.3"/>
 <Pref Application="制图标准" Category="注释" SubCategory="目标点符号" Tab="目标" displayValue="0.25" modified="2012-12-20T16:10:46" name="Drafting_targetPointSize_EU" title="设置 - (E) 尺寸" value="0.25"/>
 <Pref Application="制图标准" Category="尺寸" SubCategory="公差" Tab="公差" displayValue="是" modified="2012-12-20T16:10:46" name="Drafting_tolLeadingZeros_MCU" title="显示和单位 - 显示前导零" value="1"/>
@@ -177,7 +177,7 @@
 <Pref Application="制图标准" Category="视图" SubCategory="公共" Tab="次要几何体" displayValue="不可见" modified="2015-03-18T16:10:46" name="Drafting_SecondaryHiddenByPrimaryVisibleLineFont" title="次要几何体被主要几何体隐藏 - 可见线样式" value="0"/>
 <Pref Application="制图标准" Category="视图" SubCategory="断开" Tab="断开" displayValue="3.0" modified="2012-12-20T16:10:46" name="Drafting_BreakLineExtension_MU" title="断裂线 - 延伸" value="3.0"/>
 <Pref Application="制图标准" Category="表" SubCategory="孔表" Tab="格式" displayValue="2" modified="2012-12-20T16:10:46" name="DR_HOLEREPORT_PRECISION_SIU" title="小数位数" value="2"/>
-<Pref Application="制图标准" Category="注释" SubCategory="剖面线/区域填充" Tab="剖面线/区域填充" displayValue="6" modified="2026-10-26T06:26:31" name="Drafting_crosshatchColor_MU" title="格式 - 颜色" value="6"/>
+<Pref Application="制图标准" Category="注释" SubCategory="剖面线/区域填充" Tab="剖面线/区域填充" displayValue="186" modified="2026-10-26T08:42:49" name="Drafting_crosshatchColor_MU" title="格式 - 颜色" value="186"/>
 <Pref Application="制图标准" Category="视图" SubCategory="公共" Tab="角度" displayValue="是" modified="2012-12-20T16:10:46" name="Drafting_viewAngleLeadingZeros_EU" title="格式 - 显示前导零" value="1"/>
 <Pref Application="制图标准" Category="图纸格式" SubCategory="边界和区域" Tab="区域" displayValue="2.0" modified="2014-01-07T12:03:50" name="Drafting_sheetZoneVerticalSize_EU" title="常规 - 竖直尺寸" value="2.0"/>
 <Pref Application="制图标准" Category="尺寸" SubCategory="孔和螺纹标注" Tab="符号螺纹" displayValue="Minor:&lt;o&gt; " modified="2012-12-20T16:10:46" name="Drafting_SymbolicThread_MinorDiameter_Prefix" title="小径前缀" value="Minor:&lt;o&gt; "/>
@@ -368,7 +368,7 @@
 <Pref Application="制图标准" Category="尺寸" SubCategory="文本" Tab="公差" displayValue="2.0" modified="2012-12-20T16:10:46" name="Drafting_tolTextCharSize_MCU" title="格式 - 单行公差文本高度" value="2.0"/>
 <Pref Application="制图标准" Category="尺寸" SubCategory="孔和螺纹标注" Tab="常规孔" displayValue="" modified="2012-12-20T16:10:46" name="Drafting_GeneralHole_PatternCount_Prefix" title="阵列数前缀" value=""/>
 <Pref Application="制图标准" Category="尺寸" SubCategory="文本" Tab="单位" displayValue="1" modified="2012-12-20T16:10:46" name="Drafting_dimensionDecimalPlaces_SIU" title="小数位数" value="1"/>
-<Pref Application="制图标准" Category="表" SubCategory="零件明细表" Tab="工作流程" displayValue="" modified="2026-10-26T06:27:50" name="Drafting_plistNXDefaultPartsListName" title="格式 - 默认零件明细表：原生模式" value=""/>
+<Pref Application="制图标准" Category="表" SubCategory="零件明细表" Tab="工作流程" displayValue="" modified="2026-10-26T08:39:33" name="Drafting_plistNXDefaultPartsListName" title="格式 - 默认零件明细表：原生模式" value=""/>
 <Pref Application="制图标准" Category="视图" SubCategory="剖切线" Tab="箭头线" displayValue="20.0" modified="2012-12-20T16:10:46" name="Axs_lineLength_MU" title="(F) 线长度" value="20.0"/>
 <Pref Application="制图标准" Category="注释" SubCategory="表面粗糙度符号" Tab="格式" displayValue="实线" modified="2012-12-20T16:10:46" name="Drafting_SFsymbolLineFont" title="线型" value="1"/>
 <Pref Application="制图标准" Category="注释" SubCategory="焊接符号" Tab="自动焊接" displayValue="0.666667" modified="2012-12-20T16:10:46" name="Weld_DraftArcWeldGridTopDisp" title="电弧焊网格线显示 - 顶面" value="0.666667"/>
@@ -391,7 +391,7 @@
 <Pref Application="制图标准" Category="视图" SubCategory="公共" Tab="视图标签" displayValue="" modified="2016-06-30T16:10:42" name="Drafting_vwLabelExcludedLetterstoBegin" title="标签 - 禁用首位字母" value=""/>
 <Pref Application="制图标准" Category="注释" SubCategory="GDT" Tab="GDT" displayValue="0.35 mm" modified="1970-01-01T00:00:00" name="FCF_arrowheadWidth" title="特征控制框 - 线宽" value="9"/>
 <Pref Application="制图标准" Category="视图" SubCategory="投影" Tab="标签" displayValue="关" modified="2012-12-20T16:10:46" name="Drafting_projectedVwLabelIncludeTextLabel" title="视图标签 - 显示视图标签" value="0"/>
-<Pref Application="制图标准" Category="表" SubCategory="公共" Tab="单元格" displayValue="dd-mmm-yyyy" modified="2014-01-30T13:08:18" name="Drafting_tabnoteCellDateFormat" title="格式 - 日期类型" value="0"/>
+<Pref Application="制图标准" Category="表" SubCategory="公共" Tab="单元格" displayValue="yyyy-mm-dd" modified="2026-10-27T00:30:15" name="Drafting_tabnoteCellDateFormat" title="格式 - 日期类型" value="5"/>
 <Pref Application="制图标准" Category="尺寸" SubCategory="公差" Tab="公差" displayValue="开" modified="2012-12-20T16:10:46" name="Drafting_LimitsandFitsSeparator" title="限制和配合 - 显示分隔线" value="1"/>
 <Pref Application="制图标准" Category="尺寸" SubCategory="文本" Tab="方向和位置" displayValue="文本在尺寸线上方" modified="2012-12-20T16:10:46" name="Drafting_textOrientation_MCU" title="方位" value="3"/>
 <Pref Application="制图标准" Category="尺寸" SubCategory="孔和螺纹标注" Tab="常规孔" displayValue="&lt;#D&gt; " modified="2012-12-20T16:10:46" name="Drafting_GeneralHole_Depth_Prefix" title="深度前缀" value="&lt;#D&gt; "/>
@@ -429,7 +429,7 @@
 <Pref Application="制图标准" Category="图纸格式" SubCategory="边界和区域" Tab="区域" displayValue="左上" modified="2014-01-07T11:42:56" name="Drafting_ZoneOriginMethod" title="常规 - 原点" value="1"/>
 <Pref Application="制图标准" Category="尺寸" SubCategory="文本" Tab="公差" displayValue="3.5" modified="2026-10-26T06:26:31" name="Drafting_tolTextCharSize_MU" title="格式 - 单行公差文本高度" value="3.5"/>
 <Pref Application="制图标准" Category="尺寸" SubCategory="孔和螺纹标注" Tab="常规孔" displayValue="&lt;o&gt; " modified="2012-12-20T16:10:46" name="Drafting_GeneralHole_Diameter_Prefix" title="直径前缀" value="&lt;o&gt; "/>
-<Pref Application="制图标准" Category="公共" SubCategory="文字" Tab="文字" displayValue="Designcenter ISO" modified="2026-10-26T06:29:46" name="Drafting_symbolTextFont" title="符号 - 符号字体文件" value="Designcenter ISO"/>
+<Pref Application="制图标准" Category="公共" SubCategory="文字" Tab="文字" displayValue="Designcenter ISO" modified="2026-10-26T08:34:11" name="Drafting_symbolTextFont" title="符号 - 符号字体文件" value="Designcenter ISO"/>
 <Pref Application="制图标准" Category="公共" SubCategory="层叠" Tab="层叠" displayValue="是" modified="2012-12-20T16:10:46" name="Drafting_StackInheritAssociatedObjects" title="继承 - 继承关联对象" value="true"/>
 <Pref Application="制图标准" Category="公共" SubCategory="直线/箭头" Tab="延伸线" displayValue="0.125" modified="2012-12-20T16:10:46" name="Drafting_datumExtLine_EU" title="格式 - (K) 指引线附着延伸" value="0.125"/>
 <Pref Application="制图标准" Category="尺寸" SubCategory="孔和螺纹标注" Tab="螺钉间隙孔" displayValue="&lt;#C&gt;&lt;o&gt;" modified="2019-09-20T16:10:46" name="Drafting_ScrewClearanceHole_NeckChamferDiameter_Prefix" title="颈部倒斜直径前缀" value="&lt;#C&gt;&lt;o&gt;"/>
@@ -470,7 +470,7 @@
 <Pref Application="制图标准" Category="表" SubCategory="折弯表" Tab="折弯表" displayValue="是" modified="2012-12-20T16:10:46" name="DR_BEND_TABLE_AUTOMATIC_UPDATE" title="工作流程 - 自动更新" value="true"/>
 <Pref Application="制图标准" Category="注释" SubCategory="符号标注" Tab="符号标注" displayValue="181" modified="2026-10-26T06:26:31" name="Drafting_idSymbolColor_MU" title="格式 - 颜色" value="181"/>
 <Pref Application="制图标准" Category="图纸格式" SubCategory="边界和区域" Tab="边界显示" displayValue="1" modified="2026-10-26T06:26:31" name="Drafting_borderDisplayOuterLineColor" title="边界 - 外边界线颜色" value="1"/>
-<Pref Application="制图标准" Category="注释" SubCategory="文本" Tab="格式" displayValue="否" modified="2025-01-25T08:35:15" name="Drafting_annotationIsTrailingZeros_MU" title="设置 - 显示后置零" value="0"/>
+<Pref Application="制图标准" Category="注释" SubCategory="文本" Tab="格式" displayValue="是" modified="2026-10-26T08:54:55" name="Drafting_annotationIsTrailingZeros_MU" title="设置 - 显示后置零" value="1"/>
 <Pref Application="制图标准" Category="尺寸" SubCategory="公差" Tab="公差" displayValue="无公差" modified="2012-12-20T16:10:46" name="Drafting_toleranceType" title="类型和值 - 类型" value="1"/>
 <Pref Application="制图标准" Category="视图" SubCategory="公共" Tab="次要几何体" displayValue="0.35 mm" modified="2015-03-18T16:10:46" name="Drafting_PrimaryHiddenBySecondaryVisibleLineWidth" title="主要几何体被次要几何体隐藏 - 可见线线宽" value="8"/>
 <Pref Application="制图标准" Category="尺寸" SubCategory="孔和螺纹标注" Tab="螺纹孔" displayValue="X" modified="2019-09-20T16:10:46" name="Drafting_ThreadedHole_StartChamferAngle_Prefix" title="起始倒斜角前缀" value="X"/>
@@ -523,7 +523,7 @@
 <Pref Application="制图标准" Category="视图" SubCategory="剖切线" Tab="偏置" displayValue="10.0" modified="2012-12-20T16:10:46" name="Drafting_offsetSectionLineForeground_MU" title="前景偏置" value="10.0"/>
 <Pref Application="制图标准" Category="视图" SubCategory="剖视图" Tab="标签" displayValue="下方" modified="2012-12-20T16:10:46" name="Drafting_sectionVwLabelViewScalePosition" title="视图比例 - 位置" value="2"/>
 <Pref Application="制图标准" Category="注释" SubCategory="表面粗糙度符号" Tab="表面粗糙度类型" displayValue="开" modified="2012-12-20T16:10:46" name="Drafting_SFsymbol_Material_Removal_Required" title="需要除料" value="1"/>
-<Pref Application="制图标准" Category="注释" SubCategory="GDT" Tab="GDT" displayValue="216" modified="1970-01-01T00:00:00" name="FCF_arrowheadColor" title="特征控制框 - 颜色" value="216"/>
+<Pref Application="制图标准" Category="注释" SubCategory="GDT" Tab="GDT" displayValue="36" modified="2026-10-26T08:40:14" name="FCF_arrowheadColor" title="特征控制框 - 颜色" value="36"/>
 <Pref Application="制图标准" Category="公共" SubCategory="直线/箭头" Tab="箭头" displayValue="4.0" modified="2012-12-20T16:10:46" name="Drafting_arrowSize_MU" title="格式 - (A) 长度" value="4.0"/>
 <Pref Application="制图标准" Category="尺寸" SubCategory="文本" Tab="附加文本" displayValue="之后" modified="2012-12-20T16:10:46" name="Drafting_appendedTextSite_MCU" title="格式 - 附加文本位置" value="2"/>
 <Pref Application="制图标准" Category="图纸格式" SubCategory="标题块" Tab="标题块" displayValue="右下" modified="2012-12-20T16:10:46" name="Drafting_TitleBlockAlignPosition" title="对齐 - 标题块位置" value="4"/>
@@ -583,7 +583,7 @@
 <Pref Application="制图标准" Category="表" SubCategory="零件明细表" Tab="标注" displayValue="1" modified="2012-12-20T16:10:46" name="Drafting_plistCalloutIncrement" title="格式 - 增量" value="1"/>
 <Pref Application="制图标准" Category="尺寸" SubCategory="孔和螺纹标注" Tab="螺纹孔" displayValue="Major:&lt;o&gt; " modified="2012-12-20T16:10:46" name="Drafting_ThreadedHole_MajorDiameter_Prefix" title="大径前缀" value="Major:&lt;o&gt; "/>
 <Pref Application="制图标准" Category="图纸格式" SubCategory="边界和区域" Tab="边界边距" displayValue="0.0" modified="2014-01-07T12:03:50" name="Drafting_borderMarginsBottomUntrimmed_EU" title="未修剪边距 - 底部未修剪" value="0.0"/>
-<Pref Application="制图标准" Category="注释" SubCategory="边条件符号" Tab="边条件符号" displayValue="216" modified="2021-06-14T08:10:12" name="Drafting_edgeconditionColor_MU" title="格式 - 颜色" value="216"/>
+<Pref Application="制图标准" Category="注释" SubCategory="边条件符号" Tab="边条件符号" displayValue="6" modified="2026-10-26T08:38:54" name="Drafting_edgeconditionColor_MU" title="格式 - 颜色" value="6"/>
 <Pref Application="制图标准" Category="公共" SubCategory="文字" Tab="文字" displayValue="左中" modified="2026-10-26T06:26:31" name="Drafting_entitySite" title="对齐 - 文本对齐" value="4"/>
 <Pref Application="制图标准" Category="视图" SubCategory="剖切线" Tab="标签" displayValue="否" modified="2012-12-20T16:10:46" name="Axs_sxlDisplayJISRotationLetter" title="显示旋转字母" value="2"/>
 <Pref Application="制图标准" Category="尺寸" SubCategory="文本" Tab="尺寸" displayValue="0.6" modified="2012-12-20T16:10:46" name="Drafting_dimSymbolAspectRatio" title="格式 - 符号宽高比" value="0.6"/>
@@ -605,7 +605,7 @@
 <Pref Application="制图标准" Category="视图" SubCategory="剖切线" Tab="箭头" displayValue="是" modified="2012-12-20T16:10:46" name="Axs_filledArrowheadMode_EU" title="填充箭头" value="1"/>
 <Pref Application="制图标准" Category="视图" SubCategory="局部放大图" Tab="标签" displayValue="" modified="2012-12-20T16:10:46" name="Drafting_circularDetailVwLabelPrefix" title="父项上的标签 - 父标签前缀" value=""/>
 <Pref Application="制图标准" Category="注释" SubCategory="文本" Tab="格式" displayValue="1" modified="2025-01-25T08:35:15" name="Drafting_annotationDecimalPlaces_MCU" title="设置 - 小数位数" value="1"/>
-<Pref Application="制图标准" Category="注释" SubCategory="文本" Tab="格式" displayValue="1" modified="2025-01-25T08:35:15" name="Drafting_annotationDecimalPlaces_MU" title="设置 - 小数位数" value="1"/>
+<Pref Application="制图标准" Category="注释" SubCategory="文本" Tab="格式" displayValue="3" modified="2026-10-26T08:54:55" name="Drafting_annotationDecimalPlaces_MU" title="设置 - 小数位数" value="3"/>
 <Pref Application="制图标准" Category="尺寸" SubCategory="孔和螺纹标注" Tab="符号螺纹" displayValue="" modified="2021-04-28T16:10:46" name="Drafting_SymbolicThread_ThreadTolerance_Suffix" title="螺纹公差后缀" value=""/>
 <Pref Application="制图标准" Category="视图" SubCategory="局部放大图" Tab="标签" displayValue="&lt;A&gt;" modified="2026-10-26T06:26:31" name="Drafting_detailVwLabelScaleLabelPrefix" title="视图比例 - 前缀" value="&lt;A&gt;"/>
 <Pref Application="制图标准" Category="图纸格式" SubCategory="图纸页" Tab="名称和编号" displayValue="1" modified="2012-12-20T16:10:46" name="Drafting_InitialSheetNumber" title="初始页号" value="1"/>
@@ -736,7 +736,7 @@
 <Pref Application="制图标准" Category="注释" SubCategory="剖面线/区域填充" Tab="剖面线/区域填充" displayValue="0.125" modified="2012-12-20T16:10:46" name="Drafting_crosshatchSpacing_EU" title="剖面线 - 距离" value="0.125"/>
 <Pref Application="制图标准" Category="图纸格式" SubCategory="图纸页" Tab="规格和比例" displayValue="英寸" modified="2012-12-20T16:10:46" name="Drafting_drawingUnits_EU" title="制图单位" value="1"/>
 <Pref Application="制图标准" Category="图纸格式" SubCategory="边界和区域" Tab="边界边距" displayValue="实线" modified="2026-10-26T06:26:31" name="Drafting_borderMarginsFont" title="边距 - 线型" value="1"/>
-<Pref Application="制图标准" Category="注释" SubCategory="文本" Tab="格式" displayValue="逗号" modified="2025-01-25T08:35:15" name="Drafting_annotationDecimalDelimiter_MU" title="设置 - 小数分隔符" value="1"/>
+<Pref Application="制图标准" Category="注释" SubCategory="文本" Tab="格式" displayValue="句点" modified="2026-10-26T08:54:55" name="Drafting_annotationDecimalDelimiter_MU" title="设置 - 小数分隔符" value="0"/>
 <Pref Application="制图标准" Category="尺寸" SubCategory="文本" Tab="单位" displayValue="是" modified="2012-12-20T16:10:46" name="Drafting_dimLeadingZeros_MCU" title="显示前导零" value="1"/>
 <Pref Application="制图标准" Category="尺寸" SubCategory="孔和螺纹标注" Tab="螺纹孔" displayValue="&lt;#D&gt; " modified="2012-12-20T16:10:46" name="Drafting_ThreadedHole_Depth_Prefix" title="深度前缀" value="&lt;#D&gt; "/>
 <Pref Application="制图标准" Category="表" SubCategory="公共" Tab="表区域" displayValue="6.0" modified="2012-12-20T16:10:46" name="Drafting_tabnoteSectionOverflowSpacing_MCU" title="接续 - 间隔" value="6.0"/>
@@ -850,7 +850,7 @@
 <Pref Application="制图标准" Category="尺寸" SubCategory="文本" Tab="公差" displayValue="常规" modified="2012-12-20T16:10:46" name="Drafting_tolTextFontStyle" title="格式 - 字型" value="0"/>
 <Pref Application="制图标准" Category="图纸格式" SubCategory="边界和区域" Tab="区域" displayValue="是" modified="2014-01-07T11:42:56" name="Drafting_zonesCreateZoneMarkings" title="标记 - 创建区域标记" value="true"/>
 <Pref Application="制图标准" Category="图纸格式" SubCategory="边界和区域" Tab="边界显示" displayValue="5.0" modified="2026-10-26T06:26:31" name="Drafting_borderDisplayWidth_MU" title="边界 - 宽度" value="5.0"/>
-<Pref Application="制图标准" Category="常规" SubCategory="标准" Tab="标准" displayValue="2002" modified="2023-11-20T16:10:46" name="Drafting_SFsymbolStandardVersion" title="标准 - 表面粗糙度标准版本" value="1"/>
+<Pref Application="制图标准" Category="常规" SubCategory="标准" Tab="标准" displayValue="1992" modified="2026-10-26T08:52:52" name="Drafting_SFsymbolStandardVersion" title="标准 - 表面粗糙度标准版本" value="0"/>
 <Pref Application="制图标准" Category="注释" SubCategory="GDT" Tab="GDT" displayValue="0.0508" modified="2012-12-20T16:10:46" name="Drafting_runoutArrowFilledDistance_SIU" title="设置 - 填充笔画距离" value="0.0508"/>
 <Pref Application="制图标准" Category="注释" SubCategory="焊接符号" Tab="格式" displayValue="0.18 mm" modified="2026-10-26T06:26:31" name="Drafting_weldSymbolWidth" title="线宽" value="7"/>
 <Pref Application="制图标准" Category="表" SubCategory="公共" Tab="表区域" displayValue="5" modified="2012-12-20T16:10:46" name="Drafting_tabnoteInitialNumberOfColumns" title="行和列大小 - 列数" value="5"/>
@@ -924,7 +924,7 @@
 <Pref Application="制图标准" Category="尺寸" SubCategory="单侧尺寸" Tab="单侧尺寸" displayValue="0.4" modified="2014-01-01T07:45:42" name="Drafting_singleSidedDimensionArrowLength_EU" title="长度" value="0.4"/>
 <Pref Application="制图标准" Category="视图" SubCategory="公共" Tab="次要几何体" displayValue="0.35 mm" modified="2015-03-18T16:10:46" name="Drafting_SecondaryHiddenByPrimaryVisibleLineWidth" title="次要几何体被主要几何体隐藏 - 可见线线宽" value="8"/>
 <Pref Application="制图标准" Category="尺寸" SubCategory="径向" Tab="径向" displayValue="否" modified="2012-12-20T16:10:46" name="Drafting_useDiameterForInferredCircles" title="自动判断整圆的直径尺寸" value="false"/>
-<Pref Application="制图标准" Category="注释" SubCategory="表面粗糙度符号" Tab="格式" displayValue="31" modified="2026-10-26T06:26:31" name="Drafting_SFsymbolColor" title="颜色" value="31"/>
+<Pref Application="制图标准" Category="注释" SubCategory="表面粗糙度符号" Tab="格式" displayValue="36" modified="2026-10-26T08:38:54" name="Drafting_SFsymbolColor" title="颜色" value="36"/>
 <Pref Application="制图标准" Category="表" SubCategory="孔表" Tab="格式" displayValue="在汇总行中显示" modified="2012-12-20T16:10:46" name="DR_HOLEREPORT_SIZE_FORMAT" title="尺寸格式" value="0"/>
 <Pref Application="制图标准" Category="视图" SubCategory="公共" Tab="视图标签" displayValue="0.5" modified="2012-12-20T16:10:46" name="Drafting_vwLabelSecondaryIndexingSubscrpiptSizeFactor" title="格式 - 下标大小因子" value="0.5"/>
 <Pref Application="制图标准" Category="图纸格式" SubCategory="边界和区域" Tab="区域" displayValue="常规" modified="2014-01-07T11:42:56" name="Drafting_zonesLabelFontStyle" title="标签 - 字型" value="0"/>
@@ -1063,7 +1063,7 @@
 <Pref Application="制图标准" Category="视图" SubCategory="剖切线" Tab="箭头线" displayValue="10.0" modified="2026-10-26T06:26:31" name="Axs_arrowLength_MU" title="长度" value="10.0"/>
 <Pref Application="制图标准" Category="注释" SubCategory="基准目标" Tab="基准目标" displayValue="216" modified="2012-12-20T16:10:46" name="Drafting_datumTargetSymbolColor_EU" title="格式 - 颜色" value="216"/>
 <Pref Application="制图标准" Category="公共" SubCategory="直线/箭头" Tab="箭头" displayValue="216" modified="2012-12-20T16:10:46" name="Drafting_arrowHead1Color_MCU" title="第 1 侧指引线和尺寸 - 颜色" value="216"/>
-<Pref Application="制图标准" Category="图纸格式" SubCategory="图纸页" Tab="名称和编号" displayValue="传军模板｜智慧未来" modified="2026-10-26T06:26:31" name="Drafting_drawingName_MU" title="图纸页名称" value="传军模板｜智慧未来"/>
+<Pref Application="制图标准" Category="图纸格式" SubCategory="图纸页" Tab="名称和编号" displayValue="" modified="2026-10-26T08:36:35" name="Drafting_drawingName_MU" title="图纸页名称" value=""/>
 <Pref Application="制图标准" Category="视图" SubCategory="公共" Tab="光顺边" displayValue="0.0" modified="2026-10-26T06:26:31" name="Drafting_smoothEdgeGapSize_MU" title="格式 - 端点缝隙大小" value="0.0"/>
 <Pref Application="制图标准" Category="尺寸" SubCategory="孔和螺纹标注" Tab="螺钉间隙孔" displayValue="" modified="2012-12-20T16:10:46" name="Drafting_ScrewClearanceHole_Depth_Suffix" title="深度后缀" value=""/>
 <Pref Application="制图标准" Category="注释" SubCategory="表面粗糙度符号" Tab="加工选项" displayValue="1 1.5 2 2.5 3 3.5 4 4.5 5 5.5 6 6.5 7 7.5 8 8.5 9 9.5 10" modified="2012-12-20T16:10:46" name="Drafting_SFmachiningAllowanceList" title="加工余量" value="&quot;1&quot;\&quot;1.5&quot;\&quot;2&quot;\&quot;2.5&quot;\&quot;3&quot;\&quot;3.5&quot;\&quot;4&quot;\&quot;4.5&quot;\&quot;5&quot;\&quot;5.5&quot;\&quot;6&quot;\&quot;6.5&quot;\&quot;7&quot;\&quot;7.5&quot;\&quot;8&quot;\&quot;8.5&quot;\&quot;9&quot;\&quot;9.5&quot;\&quot;10&quot;"/>
