@@ -2,8 +2,8 @@
     <Material>
        <BulkDetails>
            <Name>ABS</Name>
-           <Class> <Name>PLASTIC</Name></Class>
-           <Subclass> <Name>ABS Polymer</Name></Subclass>
+           <Class> <Name>非金属材料</Name></Class>
+           <Subclass> <Name>热塑性塑料</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">IsotropicMaterial</Data>
            </PropertyData>
@@ -101,8 +101,8 @@
     <Material>
        <BulkDetails>
            <Name>ABS-GF</Name>
-           <Class> <Name>PLASTIC</Name></Class>
-           <Subclass> <Name>ABS Polymer</Name></Subclass>
+           <Class> <Name>非金属材料</Name></Class>
+           <Subclass> <Name>热塑性塑料</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">IsotropicMaterial</Data>
            </PropertyData>
@@ -200,9 +200,9 @@
     </Material>
     <Material>
        <BulkDetails>
-           <Name>Acetylene_C2H2_Gas</Name>
-           <Class> <Name>OTHER</Name></Class>
-           <Subclass> <Name>Gas</Name></Subclass>
+           <Name>乙炔 C2H2</Name>
+           <Class> <Name>流体介质</Name></Class>
+           <Subclass> <Name>气体</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">FluidMaterial</Data>
            </PropertyData>
@@ -274,9 +274,9 @@
     </Material>
     <Material>
        <BulkDetails>
-           <Name>Acetylene_C2H2_Liquid</Name>
-           <Class> <Name>OTHER</Name></Class>
-           <Subclass> <Name>Liquid</Name></Subclass>
+           <Name>液态乙炔 C2H2</Name>
+           <Class> <Name>流体介质</Name></Class>
+           <Subclass> <Name>液体</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">FluidMaterial</Data>
            </PropertyData>
@@ -353,9 +353,9 @@
     </Material>
     <Material>
        <BulkDetails>
-           <Name>Acrylic</Name>
-           <Class> <Name>PLASTIC</Name></Class>
-           <Subclass> <Name>Acrylic</Name></Subclass>
+           <Name>PMMA</Name>
+           <Class> <Name>非金属材料</Name></Class>
+           <Subclass> <Name>热塑性塑料</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">IsotropicMaterial</Data>
            </PropertyData>
@@ -450,9 +450,9 @@
     </Material>
     <Material>
        <BulkDetails>
-           <Name>Air</Name>
-           <Class> <Name>OTHER</Name></Class>
-           <Subclass> <Name>Gas</Name></Subclass>
+           <Name>空气</Name>
+           <Class> <Name>流体介质</Name></Class>
+           <Subclass> <Name>气体</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">FluidMaterial</Data>
            </PropertyData>
@@ -518,9 +518,9 @@
     </Material>
     <Material>
        <BulkDetails>
-           <Name>Air_Temp-dependent_Gas</Name>
-           <Class> <Name>OTHER</Name></Class>
-           <Subclass> <Name>Gas</Name></Subclass>
+           <Name>空气(变物性)</Name>
+           <Class> <Name>流体介质</Name></Class>
+           <Subclass> <Name>气体</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">FluidMaterial</Data>
            </PropertyData>
@@ -600,9 +600,9 @@
     </Material>
     <Material>
        <BulkDetails>
-           <Name>AISI_310_SS</Name>
-           <Class> <Name>METAL</Name></Class>
-           <Subclass> <Name>Stainless Steel</Name></Subclass>
+           <Name>20Cr25Ni20</Name>
+           <Class> <Name>黑色金属</Name></Class>
+           <Subclass> <Name>不锈钢</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">IsotropicMaterial</Data>
            </PropertyData>
@@ -769,9 +769,9 @@
     </Material>
     <Material>
        <BulkDetails>
-           <Name>AISI_410_SS</Name>
-           <Class> <Name>METAL</Name></Class>
-           <Subclass> <Name>Stainless Steel</Name></Subclass>
+           <Name>12Cr13</Name>
+           <Class> <Name>黑色金属</Name></Class>
+           <Subclass> <Name>不锈钢</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">IsotropicMaterial</Data>
            </PropertyData>
@@ -926,9 +926,9 @@
     </Material>
     <Material>
        <BulkDetails>
-           <Name>AISI_SS_304-Annealed</Name>
-           <Class> <Name>METAL</Name></Class>
-           <Subclass> <Name>Stainless Steel</Name></Subclass>
+           <Name>06Cr19Ni10</Name>
+           <Class> <Name>黑色金属</Name></Class>
+           <Subclass> <Name>不锈钢</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">IsotropicMaterial</Data>
            </PropertyData>
@@ -1059,9 +1059,9 @@
     </Material>
     <Material>
        <BulkDetails>
-           <Name>AISI_Steel_1005</Name>
-           <Class> <Name>METAL</Name></Class>
-           <Subclass> <Name>Carbon Steel</Name></Subclass>
+           <Name>08F</Name>
+           <Class> <Name>黑色金属</Name></Class>
+           <Subclass> <Name>碳素结构钢</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">IsotropicMaterial</Data>
            </PropertyData>
@@ -1192,9 +1192,9 @@
     </Material>
     <Material>
        <BulkDetails>
-           <Name>AISI_Steel_1008-HR</Name>
-           <Class> <Name>METAL</Name></Class>
-           <Subclass> <Name>Carbon Steel</Name></Subclass>
+           <Name>08</Name>
+           <Class> <Name>黑色金属</Name></Class>
+           <Subclass> <Name>碳素结构钢</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">IsotropicMaterial</Data>
            </PropertyData>
@@ -1325,9 +1325,9 @@
     </Material>
     <Material>
        <BulkDetails>
-           <Name>AISI_Steel_4340</Name>
-           <Class> <Name>METAL</Name></Class>
-           <Subclass> <Name>Carbon Steel</Name></Subclass>
+           <Name>40CrNiMoA</Name>
+           <Class> <Name>黑色金属</Name></Class>
+           <Subclass> <Name>合金结构钢</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">IsotropicMaterial</Data>
            </PropertyData>
@@ -1464,9 +1464,9 @@
     </Material>
     <Material>
        <BulkDetails>
-           <Name>AISI_Steel_Maraging</Name>
-           <Class> <Name>METAL</Name></Class>
-           <Subclass> <Name>Maraging Steel</Name></Subclass>
+           <Name>18Ni(250)</Name>
+           <Class> <Name>黑色金属</Name></Class>
+           <Subclass> <Name>马氏体时效钢</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">IsotropicMaterial</Data>
            </PropertyData>
@@ -1603,9 +1603,9 @@
     </Material>
     <Material>
        <BulkDetails>
-           <Name>Aluminum_2014</Name>
-           <Class> <Name>METAL</Name></Class>
-           <Subclass> <Name>Aluminum Alloy</Name></Subclass>
+           <Name>2A14</Name>
+           <Class> <Name>有色金属</Name></Class>
+           <Subclass> <Name>铝合金</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">IsotropicMaterial</Data>
            </PropertyData>
@@ -1778,9 +1778,9 @@
     </Material>
     <Material>
        <BulkDetails>
-           <Name>Aluminum_5086</Name>
-           <Class> <Name>METAL</Name></Class>
-           <Subclass> <Name>Aluminum Alloy</Name></Subclass>
+           <Name>5086</Name>
+           <Class> <Name>有色金属</Name></Class>
+           <Subclass> <Name>铝合金</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">IsotropicMaterial</Data>
            </PropertyData>
@@ -1911,9 +1911,9 @@
     </Material>
     <Material>
        <BulkDetails>
-           <Name>Aluminum_6061</Name>
-           <Class> <Name>METAL</Name></Class>
-           <Subclass> <Name>Aluminum Alloy</Name></Subclass>
+           <Name>6061</Name>
+           <Class> <Name>有色金属</Name></Class>
+           <Subclass> <Name>铝合金</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">IsotropicMaterial</Data>
            </PropertyData>
@@ -2068,9 +2068,9 @@
     </Material>
     <Material>
        <BulkDetails>
-           <Name>Aluminum_A356</Name>
-           <Class> <Name>METAL</Name></Class>
-           <Subclass> <Name>Aluminum Alloy</Name></Subclass>
+           <Name>ZL101A</Name>
+           <Class> <Name>有色金属</Name></Class>
+           <Subclass> <Name>铸造铝合金</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">IsotropicMaterial</Data>
            </PropertyData>
@@ -2201,9 +2201,9 @@
     </Material>
     <Material>
        <BulkDetails>
-           <Name>Ammonia_Gas</Name>
-           <Class> <Name>OTHER</Name></Class>
-           <Subclass> <Name>Gas</Name></Subclass>
+           <Name>氨 NH3</Name>
+           <Class> <Name>流体介质</Name></Class>
+           <Subclass> <Name>气体</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">FluidMaterial</Data>
            </PropertyData>
@@ -2275,9 +2275,9 @@
     </Material>
     <Material>
        <BulkDetails>
-           <Name>Ammonia_NH3_Liquid</Name>
-           <Class> <Name>OTHER</Name></Class>
-           <Subclass> <Name>Liquid</Name></Subclass>
+           <Name>液氨 NH3</Name>
+           <Class> <Name>流体介质</Name></Class>
+           <Subclass> <Name>液体</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">FluidMaterial</Data>
            </PropertyData>
@@ -2354,9 +2354,9 @@
     </Material>
     <Material>
        <BulkDetails>
-           <Name>Aniso_Sample</Name>
-           <Class> <Name>OTHER</Name></Class>
-           <Subclass> <Name>Template</Name></Subclass>
+           <Name>各向异性试样</Name>
+           <Class> <Name>其他材料</Name></Class>
+           <Subclass> <Name>分析试样模板</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">AnisotropicMaterial</Data>
            </PropertyData>
@@ -2523,9 +2523,9 @@
     </Material>
     <Material>
        <BulkDetails>
-           <Name>Argon_Ar_Gas</Name>
-           <Class> <Name>OTHER</Name></Class>
-           <Subclass> <Name>Gas</Name></Subclass>
+           <Name>氩气 Ar</Name>
+           <Class> <Name>流体介质</Name></Class>
+           <Subclass> <Name>气体</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">FluidMaterial</Data>
            </PropertyData>
@@ -2597,9 +2597,9 @@
     </Material>
     <Material>
        <BulkDetails>
-           <Name>Bismuth_Liquid</Name>
-           <Class> <Name>OTHER</Name></Class>
-           <Subclass> <Name>Liquid</Name></Subclass>
+           <Name>液铋 Bi</Name>
+           <Class> <Name>流体介质</Name></Class>
+           <Subclass> <Name>液体</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">FluidMaterial</Data>
            </PropertyData>
@@ -2668,9 +2668,9 @@
     </Material>
     <Material>
        <BulkDetails>
-           <Name>Brass</Name>
-           <Class> <Name>METAL</Name></Class>
-           <Subclass> <Name>Copper Alloy</Name></Subclass>
+           <Name>H62</Name>
+           <Class> <Name>有色金属</Name></Class>
+           <Subclass> <Name>黄铜</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">IsotropicMaterial</Data>
            </PropertyData>
@@ -2789,9 +2789,9 @@
     </Material>
     <Material>
        <BulkDetails>
-           <Name>Bronze</Name>
-           <Class> <Name>METAL</Name></Class>
-           <Subclass> <Name>Copper Alloy</Name></Subclass>
+           <Name>QSn6.5-0.1</Name>
+           <Class> <Name>有色金属</Name></Class>
+           <Subclass> <Name>青铜</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">IsotropicMaterial</Data>
            </PropertyData>
@@ -2910,9 +2910,9 @@
     </Material>
     <Material>
        <BulkDetails>
-           <Name>Carbon_Dioxide_Gas</Name>
-           <Class> <Name>OTHER</Name></Class>
-           <Subclass> <Name>Gas</Name></Subclass>
+           <Name>二氧化碳 CO2</Name>
+           <Class> <Name>流体介质</Name></Class>
+           <Subclass> <Name>气体</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">FluidMaterial</Data>
            </PropertyData>
@@ -2984,9 +2984,9 @@
     </Material>
     <Material>
        <BulkDetails>
-           <Name>Carbon_Dioxide_Liquid</Name>
-           <Class> <Name>OTHER</Name></Class>
-           <Subclass> <Name>Liquid</Name></Subclass>
+           <Name>液态二氧化碳 CO2</Name>
+           <Class> <Name>流体介质</Name></Class>
+           <Subclass> <Name>液体</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">FluidMaterial</Data>
            </PropertyData>
@@ -3058,9 +3058,9 @@
     </Material>
     <Material>
        <BulkDetails>
-           <Name>Copper_C10100</Name>
-           <Class> <Name>METAL</Name></Class>
-           <Subclass> <Name>Copper Alloy</Name></Subclass>
+           <Name>T2</Name>
+           <Class> <Name>有色金属</Name></Class>
+           <Subclass> <Name>纯铜</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">IsotropicMaterial</Data>
            </PropertyData>
@@ -3197,9 +3197,9 @@
     </Material>
     <Material>
        <BulkDetails>
-           <Name>Engine_Oil_Liquid</Name>
-           <Class> <Name>OTHER</Name></Class>
-           <Subclass> <Name>Liquid</Name></Subclass>
+           <Name>机油</Name>
+           <Class> <Name>流体介质</Name></Class>
+           <Subclass> <Name>液体</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">FluidMaterial</Data>
            </PropertyData>
@@ -3271,9 +3271,9 @@
     </Material>
     <Material>
        <BulkDetails>
-           <Name>Epoxy</Name>
-           <Class> <Name>OTHER</Name></Class>
-           <Subclass> <Name>Thermoset</Name></Subclass>
+           <Name>EP</Name>
+           <Class> <Name>非金属材料</Name></Class>
+           <Subclass> <Name>热固性塑料</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">IsotropicMaterial</Data>
            </PropertyData>
@@ -3371,9 +3371,9 @@
     </Material>
     <Material>
        <BulkDetails>
-           <Name>Ethylene_Glycol_Liquid</Name>
-           <Class> <Name>OTHER</Name></Class>
-           <Subclass> <Name>Liquid</Name></Subclass>
+           <Name>乙二醇</Name>
+           <Class> <Name>流体介质</Name></Class>
+           <Subclass> <Name>液体</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">FluidMaterial</Data>
            </PropertyData>
@@ -3445,9 +3445,9 @@
     </Material>
     <Material>
        <BulkDetails>
-           <Name>Freon_Liquid_R12</Name>
-           <Class> <Name>OTHER</Name></Class>
-           <Subclass> <Name>Liquid</Name></Subclass>
+           <Name>二氟二氯甲烷 R12</Name>
+           <Class> <Name>流体介质</Name></Class>
+           <Subclass> <Name>液体</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">FluidMaterial</Data>
            </PropertyData>
@@ -3519,9 +3519,9 @@
     </Material>
     <Material>
        <BulkDetails>
-           <Name>Glycerin_Liquid</Name>
-           <Class> <Name>OTHER</Name></Class>
-           <Subclass> <Name>Liquid</Name></Subclass>
+           <Name>甘油</Name>
+           <Class> <Name>流体介质</Name></Class>
+           <Subclass> <Name>液体</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">FluidMaterial</Data>
            </PropertyData>
@@ -3597,9 +3597,9 @@
     </Material>
     <Material>
        <BulkDetails>
-           <Name>Helium_Gas</Name>
-           <Class> <Name>OTHER</Name></Class>
-           <Subclass> <Name>Gas</Name></Subclass>
+           <Name>氦气 He</Name>
+           <Class> <Name>流体介质</Name></Class>
+           <Subclass> <Name>气体</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">FluidMaterial</Data>
            </PropertyData>
@@ -3671,9 +3671,9 @@
     </Material>
     <Material>
        <BulkDetails>
-           <Name>Hydrogen_Gas_H2</Name>
-           <Class> <Name>OTHER</Name></Class>
-           <Subclass> <Name>Gas</Name></Subclass>
+           <Name>氢气 H2</Name>
+           <Class> <Name>流体介质</Name></Class>
+           <Subclass> <Name>气体</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">FluidMaterial</Data>
            </PropertyData>
@@ -3745,9 +3745,9 @@
     </Material>
     <Material>
        <BulkDetails>
-           <Name>Inconel_718-Aged</Name>
-           <Class> <Name>METAL</Name></Class>
-           <Subclass> <Name>Nickel Alloy</Name></Subclass>
+           <Name>GH4169</Name>
+           <Class> <Name>黑色金属</Name></Class>
+           <Subclass> <Name>镍基高温合金</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">IsotropicMaterial</Data>
            </PropertyData>
@@ -3884,9 +3884,9 @@
     </Material>
     <Material>
        <BulkDetails>
-           <Name>Iron_40</Name>
-           <Class> <Name>METAL</Name></Class>
-           <Subclass> <Name>Cast Iron</Name></Subclass>
+           <Name>HT150</Name>
+           <Class> <Name>黑色金属</Name></Class>
+           <Subclass> <Name>灰铸铁</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">IsotropicMaterial</Data>
            </PropertyData>
@@ -4002,9 +4002,9 @@
     </Material>
     <Material>
        <BulkDetails>
-           <Name>Iron_60</Name>
-           <Class> <Name>METAL</Name></Class>
-           <Subclass> <Name>Cast Iron</Name></Subclass>
+           <Name>HT200</Name>
+           <Class> <Name>黑色金属</Name></Class>
+           <Subclass> <Name>灰铸铁</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">IsotropicMaterial</Data>
            </PropertyData>
@@ -4120,9 +4120,9 @@
     </Material>
     <Material>
        <BulkDetails>
-           <Name>Iron_Cast_G25</Name>
-           <Class> <Name>METAL</Name></Class>
-           <Subclass> <Name>Cast Iron</Name></Subclass>
+           <Name>HT250</Name>
+           <Class> <Name>黑色金属</Name></Class>
+           <Subclass> <Name>灰铸铁</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">IsotropicMaterial</Data>
            </PropertyData>
@@ -4253,9 +4253,9 @@
     </Material>
     <Material>
        <BulkDetails>
-           <Name>Iron_Cast_G40</Name>
-           <Class> <Name>METAL</Name></Class>
-           <Subclass> <Name>Cast Iron</Name></Subclass>
+           <Name>QT500-7</Name>
+           <Class> <Name>黑色金属</Name></Class>
+           <Subclass> <Name>球墨铸铁</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">IsotropicMaterial</Data>
            </PropertyData>
@@ -4386,9 +4386,9 @@
     </Material>
     <Material>
        <BulkDetails>
-           <Name>Iron_Cast_G60</Name>
-           <Class> <Name>METAL</Name></Class>
-           <Subclass> <Name>Cast Iron</Name></Subclass>
+           <Name>QT600-3</Name>
+           <Class> <Name>黑色金属</Name></Class>
+           <Subclass> <Name>球墨铸铁</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">IsotropicMaterial</Data>
            </PropertyData>
@@ -4519,9 +4519,9 @@
     </Material>
     <Material>
        <BulkDetails>
-           <Name>Iron_Malleable</Name>
-           <Class> <Name>METAL</Name></Class>
-           <Subclass> <Name>Cast Iron</Name></Subclass>
+           <Name>KTH350-10</Name>
+           <Class> <Name>黑色金属</Name></Class>
+           <Subclass> <Name>可锻铸铁</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">IsotropicMaterial</Data>
            </PropertyData>
@@ -4640,9 +4640,9 @@
     </Material>
     <Material>
        <BulkDetails>
-           <Name>Iron_Nodular</Name>
-           <Class> <Name>METAL</Name></Class>
-           <Subclass> <Name>Cast Iron</Name></Subclass>
+           <Name>QT400-18</Name>
+           <Class> <Name>黑色金属</Name></Class>
+           <Subclass> <Name>球墨铸铁</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">IsotropicMaterial</Data>
            </PropertyData>
@@ -4761,9 +4761,9 @@
     </Material>
     <Material>
        <BulkDetails>
-           <Name>Isobutane_(R600a)_Gas</Name>
-           <Class> <Name>OTHER</Name></Class>
-           <Subclass> <Name>Gas</Name></Subclass>
+           <Name>异丁烷 R600a</Name>
+           <Class> <Name>流体介质</Name></Class>
+           <Subclass> <Name>气体</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">FluidMaterial</Data>
            </PropertyData>
@@ -4835,9 +4835,9 @@
     </Material>
     <Material>
        <BulkDetails>
-           <Name>Isobutane_(R600a)_Liq</Name>
-           <Class> <Name>OTHER</Name></Class>
-           <Subclass> <Name>Liquid</Name></Subclass>
+           <Name>液态异丁烷 R600a</Name>
+           <Class> <Name>流体介质</Name></Class>
+           <Subclass> <Name>液体</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">FluidMaterial</Data>
            </PropertyData>
@@ -4914,9 +4914,9 @@
     </Material>
     <Material>
        <BulkDetails>
-           <Name>Lead_Liquid</Name>
-           <Class> <Name>OTHER</Name></Class>
-           <Subclass> <Name>Liquid</Name></Subclass>
+           <Name>液铅 Pb</Name>
+           <Class> <Name>流体介质</Name></Class>
+           <Subclass> <Name>液体</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">FluidMaterial</Data>
            </PropertyData>
@@ -4991,9 +4991,9 @@
     </Material>
     <Material>
        <BulkDetails>
-           <Name>Magnesium_Cast</Name>
-           <Class> <Name>METAL</Name></Class>
-           <Subclass> <Name>Magnesium Alloy</Name></Subclass>
+           <Name>ZM5</Name>
+           <Class> <Name>有色金属</Name></Class>
+           <Subclass> <Name>铸造镁合金</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">IsotropicMaterial</Data>
            </PropertyData>
@@ -5124,9 +5124,9 @@
     </Material>
     <Material>
        <BulkDetails>
-           <Name>Mercury_Liquid</Name>
-           <Class> <Name>OTHER</Name></Class>
-           <Subclass> <Name>Liquid</Name></Subclass>
+           <Name>汞 Hg</Name>
+           <Class> <Name>流体介质</Name></Class>
+           <Subclass> <Name>液体</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">FluidMaterial</Data>
            </PropertyData>
@@ -5203,9 +5203,9 @@
     </Material>
     <Material>
        <BulkDetails>
-           <Name>Methane_CH4_Gas</Name>
-           <Class> <Name>OTHER</Name></Class>
-           <Subclass> <Name>Gas</Name></Subclass>
+           <Name>甲烷 CH4</Name>
+           <Class> <Name>流体介质</Name></Class>
+           <Subclass> <Name>气体</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">FluidMaterial</Data>
            </PropertyData>
@@ -5277,9 +5277,9 @@
     </Material>
     <Material>
        <BulkDetails>
-           <Name>Methanol_CH3(OH)</Name>
-           <Class> <Name>OTHER</Name></Class>
-           <Subclass> <Name>Liquid</Name></Subclass>
+           <Name>甲醇 CH3OH</Name>
+           <Class> <Name>流体介质</Name></Class>
+           <Subclass> <Name>液体</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">FluidMaterial</Data>
            </PropertyData>
@@ -5356,9 +5356,9 @@
     </Material>
     <Material>
        <BulkDetails>
-           <Name>Nak(22-78)_Liquid</Name>
-           <Class> <Name>OTHER</Name></Class>
-           <Subclass> <Name>Liquid</Name></Subclass>
+           <Name>钠钾合金 NaK-22/78</Name>
+           <Class> <Name>流体介质</Name></Class>
+           <Subclass> <Name>液体</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">FluidMaterial</Data>
            </PropertyData>
@@ -5427,9 +5427,9 @@
     </Material>
     <Material>
        <BulkDetails>
-           <Name>NaK(45-55)_Liquid</Name>
-           <Class> <Name>OTHER</Name></Class>
-           <Subclass> <Name>Liquid</Name></Subclass>
+           <Name>钠钾合金 NaK-45/55</Name>
+           <Class> <Name>流体介质</Name></Class>
+           <Subclass> <Name>液体</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">FluidMaterial</Data>
            </PropertyData>
@@ -5498,9 +5498,9 @@
     </Material>
     <Material>
        <BulkDetails>
-           <Name>Nitrogen_Gas_N2</Name>
-           <Class> <Name>OTHER</Name></Class>
-           <Subclass> <Name>Gas</Name></Subclass>
+           <Name>氮气 N2</Name>
+           <Class> <Name>流体介质</Name></Class>
+           <Subclass> <Name>气体</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">FluidMaterial</Data>
            </PropertyData>
@@ -5572,9 +5572,9 @@
     </Material>
     <Material>
        <BulkDetails>
-           <Name>Nylon</Name>
-           <Class> <Name>PLASTIC</Name></Class>
-           <Subclass> <Name>Thermoplastic</Name></Subclass>
+           <Name>PA66</Name>
+           <Class> <Name>非金属材料</Name></Class>
+           <Subclass> <Name>热塑性塑料</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">IsotropicMaterial</Data>
            </PropertyData>
@@ -5672,9 +5672,9 @@
     </Material>
     <Material>
        <BulkDetails>
-           <Name>Ortho_Sample</Name>
-           <Class> <Name>OTHER</Name></Class>
-           <Subclass> <Name>Template</Name></Subclass>
+           <Name>正交各向异性试样</Name>
+           <Class> <Name>其他材料</Name></Class>
+           <Subclass> <Name>分析试样模板</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">OrthotropicMaterial</Data>
            </PropertyData>
@@ -5846,9 +5846,9 @@
     </Material>
     <Material>
        <BulkDetails>
-           <Name>Ortho_Sample_Legacy</Name>
-           <Class> <Name>OTHER</Name></Class>
-           <Subclass> <Name>Template</Name></Subclass>
+           <Name>正交各向异性试样(旧版)</Name>
+           <Class> <Name>其他材料</Name></Class>
+           <Subclass> <Name>分析试样模板</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">OrthotropicMaterial</Data>
            </PropertyData>
@@ -5924,9 +5924,9 @@
     </Material>
     <Material>
        <BulkDetails>
-           <Name>Ortho_Sample_W_Damping</Name>
-           <Class> <Name>OTHER</Name></Class>
-           <Subclass> <Name>Template</Name></Subclass>
+           <Name>正交各向异性试样(含阻尼)</Name>
+           <Class> <Name>其他材料</Name></Class>
+           <Subclass> <Name>分析试样模板</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">OrthotropicMaterial</Data>
            </PropertyData>
@@ -6105,9 +6105,9 @@
     </Material>
     <Material>
        <BulkDetails>
-           <Name>Oxygen_Gas_O2</Name>
-           <Class> <Name>OTHER</Name></Class>
-           <Subclass> <Name>Gas</Name></Subclass>
+           <Name>氧气 O2</Name>
+           <Class> <Name>流体介质</Name></Class>
+           <Subclass> <Name>气体</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">FluidMaterial</Data>
            </PropertyData>
@@ -6179,9 +6179,9 @@
     </Material>
     <Material>
        <BulkDetails>
-           <Name>PbBi(45-55)_Liquid</Name>
-           <Class> <Name>OTHER</Name></Class>
-           <Subclass> <Name>Liquid</Name></Subclass>
+           <Name>铅铋合金 PbBi-45/55</Name>
+           <Class> <Name>流体介质</Name></Class>
+           <Subclass> <Name>液体</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">FluidMaterial</Data>
            </PropertyData>
@@ -6250,9 +6250,9 @@
     </Material>
     <Material>
        <BulkDetails>
-           <Name>Polycarbonate</Name>
-           <Class> <Name>PLASTIC</Name></Class>
-           <Subclass> <Name>Polycarbonate</Name></Subclass>
+           <Name>PC</Name>
+           <Class> <Name>非金属材料</Name></Class>
+           <Subclass> <Name>热塑性塑料</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">IsotropicMaterial</Data>
            </PropertyData>
@@ -6347,9 +6347,9 @@
     </Material>
     <Material>
        <BulkDetails>
-           <Name>Polycarbonate-GF</Name>
-           <Class> <Name>PLASTIC</Name></Class>
-           <Subclass> <Name>Polycarbonate</Name></Subclass>
+           <Name>PC-GF</Name>
+           <Class> <Name>非金属材料</Name></Class>
+           <Subclass> <Name>热塑性塑料</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">IsotropicMaterial</Data>
            </PropertyData>
@@ -6444,9 +6444,9 @@
     </Material>
     <Material>
        <BulkDetails>
-           <Name>Polyethylene</Name>
-           <Class> <Name>PLASTIC</Name></Class>
-           <Subclass> <Name>Thermoplastic</Name></Subclass>
+           <Name>PE</Name>
+           <Class> <Name>非金属材料</Name></Class>
+           <Subclass> <Name>热塑性塑料</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">IsotropicMaterial</Data>
            </PropertyData>
@@ -6538,9 +6538,9 @@
     </Material>
     <Material>
        <BulkDetails>
-           <Name>Polypropylene</Name>
-           <Class> <Name>PLASTIC</Name></Class>
-           <Subclass> <Name>Thermoplatic</Name></Subclass>
+           <Name>PP</Name>
+           <Class> <Name>非金属材料</Name></Class>
+           <Subclass> <Name>热塑性塑料</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">IsotropicMaterial</Data>
            </PropertyData>
@@ -6635,9 +6635,9 @@
     </Material>
     <Material>
        <BulkDetails>
-           <Name>Polypropylene-GF</Name>
-           <Class> <Name>PLASTIC</Name></Class>
-           <Subclass> <Name>Thermoplatic</Name></Subclass>
+           <Name>PP-GF</Name>
+           <Class> <Name>非金属材料</Name></Class>
+           <Subclass> <Name>热塑性塑料</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">IsotropicMaterial</Data>
            </PropertyData>
@@ -6726,9 +6726,9 @@
     </Material>
     <Material>
        <BulkDetails>
-           <Name>Polyurethene-Hard</Name>
-           <Class> <Name>PLASTIC</Name></Class>
-           <Subclass> <Name>Thermoset</Name></Subclass>
+           <Name>PU(硬质)</Name>
+           <Class> <Name>非金属材料</Name></Class>
+           <Subclass> <Name>热固性塑料</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">IsotropicMaterial</Data>
            </PropertyData>
@@ -6823,9 +6823,9 @@
     </Material>
     <Material>
        <BulkDetails>
-           <Name>Polyurethene-Soft</Name>
-           <Class> <Name>PLASTIC</Name></Class>
-           <Subclass> <Name>Thermoset</Name></Subclass>
+           <Name>PU(软质)</Name>
+           <Class> <Name>非金属材料</Name></Class>
+           <Subclass> <Name>热固性塑料</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">IsotropicMaterial</Data>
            </PropertyData>
@@ -6917,9 +6917,9 @@
     </Material>
     <Material>
        <BulkDetails>
-           <Name>Potassium_Liquid</Name>
-           <Class> <Name>OTHER</Name></Class>
-           <Subclass> <Name>Liquid</Name></Subclass>
+           <Name>液钾 K</Name>
+           <Class> <Name>流体介质</Name></Class>
+           <Subclass> <Name>液体</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">FluidMaterial</Data>
            </PropertyData>
@@ -6988,9 +6988,9 @@
     </Material>
     <Material>
        <BulkDetails>
-           <Name>Propane_C3H8_Gas</Name>
-           <Class> <Name>OTHER</Name></Class>
-           <Subclass> <Name>Gas</Name></Subclass>
+           <Name>丙烷 C3H8</Name>
+           <Class> <Name>流体介质</Name></Class>
+           <Subclass> <Name>气体</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">FluidMaterial</Data>
            </PropertyData>
@@ -7063,8 +7063,8 @@
     <Material>
        <BulkDetails>
            <Name>PVC</Name>
-           <Class> <Name>PLASTIC</Name></Class>
-           <Subclass> <Name>Thermoplastic</Name></Subclass>
+           <Class> <Name>非金属材料</Name></Class>
+           <Subclass> <Name>热塑性塑料</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">IsotropicMaterial</Data>
            </PropertyData>
@@ -7162,9 +7162,9 @@
     </Material>
     <Material>
        <BulkDetails>
-           <Name>R134a_C2H2F4_Gas</Name>
-           <Class> <Name>OTHER</Name></Class>
-           <Subclass> <Name>Gas</Name></Subclass>
+           <Name>四氟乙烷 R134a</Name>
+           <Class> <Name>流体介质</Name></Class>
+           <Subclass> <Name>气体</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">FluidMaterial</Data>
            </PropertyData>
@@ -7236,9 +7236,9 @@
     </Material>
     <Material>
        <BulkDetails>
-           <Name>R134a_C2H2F4_Liquid</Name>
-           <Class> <Name>OTHER</Name></Class>
-           <Subclass> <Name>Liquid</Name></Subclass>
+           <Name>液态四氟乙烷 R134a</Name>
+           <Class> <Name>流体介质</Name></Class>
+           <Subclass> <Name>液体</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">FluidMaterial</Data>
            </PropertyData>
@@ -7315,9 +7315,9 @@
     </Material>
     <Material>
        <BulkDetails>
-           <Name>S/Steel_PH15-5</Name>
-           <Class> <Name>METAL</Name></Class>
-           <Subclass> <Name>Stainless Steel</Name></Subclass>
+           <Name>05Cr15Ni5Cu4Nb</Name>
+           <Class> <Name>黑色金属</Name></Class>
+           <Subclass> <Name>不锈钢</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">IsotropicMaterial</Data>
            </PropertyData>
@@ -7473,8 +7473,8 @@
     <Material>
        <BulkDetails>
            <Name>SMC</Name>
-           <Class> <Name>PLASTIC</Name></Class>
-           <Subclass> <Name>Thermoset</Name></Subclass>
+           <Class> <Name>非金属材料</Name></Class>
+           <Subclass> <Name>复合材料</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">IsotropicMaterial</Data>
            </PropertyData>
@@ -7563,9 +7563,9 @@
     </Material>
     <Material>
        <BulkDetails>
-           <Name>Sodium_Liquid</Name>
-           <Class> <Name>OTHER</Name></Class>
-           <Subclass> <Name>Liquid</Name></Subclass>
+           <Name>液钠 Na</Name>
+           <Class> <Name>流体介质</Name></Class>
+           <Subclass> <Name>液体</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">FluidMaterial</Data>
            </PropertyData>
@@ -7634,9 +7634,9 @@
     </Material>
     <Material>
        <BulkDetails>
-           <Name>Steel-Rolled</Name>
-           <Class> <Name>METAL</Name></Class>
-           <Subclass> <Name>Alloy Steel</Name></Subclass>
+           <Name>Q235B</Name>
+           <Class> <Name>黑色金属</Name></Class>
+           <Subclass> <Name>碳素结构钢</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">IsotropicMaterial</Data>
            </PropertyData>
@@ -7778,9 +7778,9 @@
     </Material>
     <Material>
        <BulkDetails>
-           <Name>Steel</Name>
-           <Class> <Name>METAL</Name></Class>
-           <Subclass> <Name>Alloy Steel</Name></Subclass>
+           <Name>45</Name>
+           <Class> <Name>黑色金属</Name></Class>
+           <Subclass> <Name>优质碳素结构钢</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">IsotropicMaterial</Data>
            </PropertyData>
@@ -7935,9 +7935,9 @@
     </Material>
     <Material>
        <BulkDetails>
-           <Name>Sulfur_Dioxide_Liquid</Name>
-           <Class> <Name>OTHER</Name></Class>
-           <Subclass> <Name>Liquid</Name></Subclass>
+           <Name>液态二氧化硫 SO2</Name>
+           <Class> <Name>流体介质</Name></Class>
+           <Subclass> <Name>液体</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">FluidMaterial</Data>
            </PropertyData>
@@ -8009,9 +8009,9 @@
     </Material>
     <Material>
        <BulkDetails>
-           <Name>Titanium-Annealed</Name>
-           <Class> <Name>METAL</Name></Class>
-           <Subclass> <Name>Titanium Alloy</Name></Subclass>
+           <Name>TA2</Name>
+           <Class> <Name>有色金属</Name></Class>
+           <Subclass> <Name>工业纯钛</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">IsotropicMaterial</Data>
            </PropertyData>
@@ -8142,9 +8142,9 @@
     </Material>
     <Material>
        <BulkDetails>
-           <Name>Titanium_Alloy</Name>
-           <Class> <Name>METAL</Name></Class>
-           <Subclass> <Name>Titanium Alloy</Name></Subclass>
+           <Name>TC4(温度相关)</Name>
+           <Class> <Name>有色金属</Name></Class>
+           <Subclass> <Name>钛合金</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">IsotropicMaterial</Data>
            </PropertyData>
@@ -8299,9 +8299,9 @@
     </Material>
     <Material>
        <BulkDetails>
-           <Name>Titanium_Ti-6Al-4V</Name>
-           <Class> <Name>METAL</Name></Class>
-           <Subclass> <Name>Titanium Alloy</Name></Subclass>
+           <Name>TC4</Name>
+           <Class> <Name>有色金属</Name></Class>
+           <Subclass> <Name>钛合金</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">IsotropicMaterial</Data>
            </PropertyData>
@@ -8432,9 +8432,9 @@
     </Material>
     <Material>
        <BulkDetails>
-           <Name>Tungsten</Name>
-           <Class> <Name>METAL</Name></Class>
-           <Subclass> <Name>Tungsten Alloy</Name></Subclass>
+           <Name>W</Name>
+           <Class> <Name>有色金属</Name></Class>
+           <Subclass> <Name>纯钨</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">IsotropicMaterial</Data>
            </PropertyData>
@@ -8553,9 +8553,9 @@
     </Material>
     <Material>
        <BulkDetails>
-           <Name>Waspaloy</Name>
-           <Class> <Name>METAL</Name></Class>
-           <Subclass> <Name>Nickel Alloy</Name></Subclass>
+           <Name>GH4738</Name>
+           <Class> <Name>黑色金属</Name></Class>
+           <Subclass> <Name>镍基高温合金</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">IsotropicMaterial</Data>
            </PropertyData>
@@ -8722,9 +8722,9 @@
     </Material>
     <Material>
        <BulkDetails>
-           <Name>Water</Name>
-           <Class> <Name>OTHER</Name></Class>
-           <Subclass> <Name>Liquid</Name></Subclass>
+           <Name>水 H2O</Name>
+           <Class> <Name>流体介质</Name></Class>
+           <Subclass> <Name>液体</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">FluidMaterial</Data>
            </PropertyData>
@@ -8787,9 +8787,9 @@
     </Material>
     <Material>
        <BulkDetails>
-           <Name>Water_saturated_Liquid</Name>
-           <Class> <Name>OTHER</Name></Class>
-           <Subclass> <Name>Liquid</Name></Subclass>
+           <Name>饱和水</Name>
+           <Class> <Name>流体介质</Name></Class>
+           <Subclass> <Name>液体</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">FluidMaterial</Data>
            </PropertyData>
@@ -8865,9 +8865,9 @@
     </Material>
     <Material>
        <BulkDetails>
-           <Name>Water_vapour_Gas</Name>
-           <Class> <Name>OTHER</Name></Class>
-           <Subclass> <Name>Gas</Name></Subclass>
+           <Name>水蒸气</Name>
+           <Class> <Name>流体介质</Name></Class>
+           <Subclass> <Name>气体</Name></Subclass>
            <PropertyData property="Material_Type">
                <Data format="string">FluidMaterial</Data>
            </PropertyData>
@@ -8939,10 +8939,11 @@
     </Material>
     <Material>
        <BulkDetails>
-          <Name>Manten</Name>
+          <Name>ZGMn13</Name>
           <Class>
-             <Name>METAL</Name>
+             <Name>黑色金属</Name>
           </Class>
+          <Subclass> <Name>高锰钢</Name></Subclass>
           <Source source="SAE_J1099"/>
           <PropertyData property="Material_Type">
              <Data format="string">IsotropicMaterial</Data>
