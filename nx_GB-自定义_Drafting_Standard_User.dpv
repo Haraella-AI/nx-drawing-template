@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <?xml-stylesheet type="text/xsl" href="nx_GB-自定义_Drafting_Standard_User.xsl"?>
-<!--Product Version: Designcenter 2606, Modified: 27-Oct-2026 8:30:12-->
+<!--Product Version: Designcenter 2606, Modified: 27-Oct-2026 16:16:30-->
 <PrefValues>
 <Pref Application="制图标准" Category="图纸格式" SubCategory="边界和区域" Tab="边界显示" displayValue="是" modified="2014-01-07T11:42:56" name="Drafting_borderDisplayCreateTrimmingMarks" title="修剪标记 - 创建修剪标记" value="true"/>
 <Pref Application="制图标准" Category="注释" SubCategory="基准目标" Tab="基准目标" displayValue="6.0" modified="2012-12-20T16:10:46" name="Drafting_datumTargetSymbolSize_SIU" title="设置 - 大小" value="6.0"/>
@@ -100,7 +100,7 @@
 <Pref Application="制图标准" Category="公共" SubCategory="直线/箭头" Tab="箭头" displayValue="2.5" modified="2012-12-20T16:10:46" name="Drafting_dimensionArrowOutLengthFactor" title="格式 - 尺寸箭头外部长度因子" value="2.5"/>
 <Pref Application="制图标准" Category="表" SubCategory="孔表" Tab="属性" displayValue="*DRILL*, *DRILL_TYPE*" modified="2012-12-20T16:10:46" name="DR_HOLEREPORT_DRILLING" title="钻孔类型" value="*DRILL*, *DRILL_TYPE*"/>
 <Pref Application="制图标准" Category="公共" SubCategory="直线/箭头" Tab="箭头线/指引线" displayValue="216" modified="2012-12-20T16:10:46" name="Drafting_arrowLine1Color_EU" title="第 1 侧指引线和箭头线 - 颜色" value="216"/>
-<Pref Application="制图标准" Category="表" SubCategory="零件明细表" Tab="工作流程" displayValue="子部件" modified="2017-11-13T16:10:46" name="Drafting_plistTopLevelAssembly" title="显示层 - 顶层装配" value="1"/>
+<Pref Application="制图标准" Category="表" SubCategory="零件明细表" Tab="工作流程" displayValue="子级子部件" modified="2026-10-27T06:40:18" name="Drafting_plistTopLevelAssembly" title="显示层 - 顶层装配" value="2"/>
 <Pref Application="制图标准" Category="图纸格式" SubCategory="边界和区域" Tab="边界边距" displayValue="0.0" modified="2014-01-07T12:03:50" name="Drafting_sheetZoneTopMargin_EU" title="边距 - 上" value="0.0"/>
 <Pref Application="制图标准" Category="视图" SubCategory="断开" Tab="断开" displayValue="简单线" modified="2012-12-20T16:10:46" name="Drafting_BreakLineStyle" title="断裂线 - 线型" value="0"/>
 <Pref Application="制图标准" Category="尺寸" SubCategory="孔和螺纹标注" Tab="钻形孔" displayValue="" modified="2012-12-20T16:10:46" name="Drafting_DrillSizeHole_Depth_Suffix" title="深度后缀" value=""/>
@@ -427,7 +427,7 @@
 <Pref Application="制图标准" Category="视图" SubCategory="公共" Tab="视图标签" displayValue="" modified="2012-12-20T16:10:46" name="Drafting_vwLabelExcludedLetters" title="标签 - 禁用字母" value=""/>
 <Pref Application="制图标准" Category="视图" SubCategory="公共" Tab="PMI" displayValue="否" modified="2012-12-20T16:10:46" name="Drafting_inheritPmiOntoDrawing" title="继承 - 在图纸上显示 PMI" value="false"/>
 <Pref Application="制图标准" Category="图纸格式" SubCategory="边界和区域" Tab="区域" displayValue="左上" modified="2014-01-07T11:42:56" name="Drafting_ZoneOriginMethod" title="常规 - 原点" value="1"/>
-<Pref Application="制图标准" Category="尺寸" SubCategory="文本" Tab="公差" displayValue="3.5" modified="2026-10-26T06:26:31" name="Drafting_tolTextCharSize_MU" title="格式 - 单行公差文本高度" value="3.5"/>
+<Pref Application="制图标准" Category="尺寸" SubCategory="文本" Tab="公差" displayValue="3.5" modified="2026-10-27T08:02:15" name="Drafting_tolTextCharSize_MU" title="格式 - 单行公差文本高度" value="3.5"/>
 <Pref Application="制图标准" Category="尺寸" SubCategory="孔和螺纹标注" Tab="常规孔" displayValue="&lt;o&gt; " modified="2012-12-20T16:10:46" name="Drafting_GeneralHole_Diameter_Prefix" title="直径前缀" value="&lt;o&gt; "/>
 <Pref Application="制图标准" Category="公共" SubCategory="文字" Tab="文字" displayValue="Designcenter ISO" modified="2026-10-26T08:34:11" name="Drafting_symbolTextFont" title="符号 - 符号字体文件" value="Designcenter ISO"/>
 <Pref Application="制图标准" Category="公共" SubCategory="层叠" Tab="层叠" displayValue="是" modified="2012-12-20T16:10:46" name="Drafting_StackInheritAssociatedObjects" title="继承 - 继承关联对象" value="true"/>
@@ -1005,7 +1005,7 @@
 <Pref Application="制图标准" Category="图纸格式" SubCategory="模板" Tab="模板" displayValue="ansi" modified="2012-12-20T16:10:46" name="Drafting_annotationTemplateName_EU" title="注释 - 注释模板部件" value="ansi"/>
 <Pref Application="制图标准" Category="尺寸" SubCategory="文本" Tab="单位" displayValue="是" modified="2012-12-20T16:10:46" name="Drafting_dimLeadingZeros_EU" title="显示前导零" value="1"/>
 <Pref Application="制图标准" Category="尺寸" SubCategory="单侧尺寸" Tab="单侧尺寸" displayValue="10.0" modified="2013-12-31T11:03:46" name="Drafting_singleSidedDimensionArrowLength_MU" title="长度" value="10.0"/>
-<Pref Application="制图标准" Category="尺寸" SubCategory="文本" Tab="公差" displayValue="1.4" modified="2012-12-20T16:10:46" name="Drafting_twoLineTolTextCharSize_MU" title="格式 - 双行公差文本高度" value="1.4"/>
+<Pref Application="制图标准" Category="尺寸" SubCategory="文本" Tab="公差" displayValue="2.0" modified="2026-10-27T08:16:35" name="Drafting_twoLineTolTextCharSize_MU" title="格式 - 双行公差文本高度" value="2.0"/>
 <Pref Application="制图标准" Category="视图" SubCategory="基本/图纸" Tab="标签" displayValue="A" modified="2012-12-20T16:10:46" name="Drafting_otherVwLabelLetterFormat" title="视图标签 - 字母格式" value="1"/>
 <Pref Application="制图标准" Category="视图" SubCategory="公共" Tab="光顺边" displayValue="双点划线" modified="2026-10-26T06:26:31" name="Drafting_smoothEdgeFont" title="格式 - 线型" value="3"/>
 <Pref Application="制图标准" Category="视图" SubCategory="公共" Tab="追踪线" displayValue="原始" modified="2012-12-20T16:10:46" name="Drafting_traceLineHiddenWidth" title="格式 - 隐藏线 - 线宽" value="0"/>
