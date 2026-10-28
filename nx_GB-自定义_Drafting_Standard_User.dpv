@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <?xml-stylesheet type="text/xsl" href="nx_GB-自定义_Drafting_Standard_User.xsl"?>
-<!--Product Version: Designcenter 2606, Modified: 27-Oct-2026 16:16:30-->
+<!--Product Version: Designcenter 2606, Modified: 28-Oct-2026 10:46:48-->
 <PrefValues>
 <Pref Application="制图标准" Category="图纸格式" SubCategory="边界和区域" Tab="边界显示" displayValue="是" modified="2014-01-07T11:42:56" name="Drafting_borderDisplayCreateTrimmingMarks" title="修剪标记 - 创建修剪标记" value="true"/>
 <Pref Application="制图标准" Category="注释" SubCategory="基准目标" Tab="基准目标" displayValue="6.0" modified="2012-12-20T16:10:46" name="Drafting_datumTargetSymbolSize_SIU" title="设置 - 大小" value="6.0"/>
@@ -830,7 +830,7 @@
 <Pref Application="制图标准" Category="视图" SubCategory="公共" Tab="着色" displayValue="0.005" modified="2012-12-20T16:10:46" name="Drafting_viewShadedEdgeTolerance" title="公差 - 边" value="0.005"/>
 <Pref Application="制图标准" Category="视图" SubCategory="公共" Tab="隐藏线" displayValue="否" modified="2017-07-31T16:10:46" name="Drafting_includeModelCurvesAndPoints" title="格式 - 包含模型曲线" value="0"/>
 <Pref Application="制图标准" Category="公共" SubCategory="直线/箭头" Tab="箭头线/指引线" displayValue="指引线从左侧指来" modified="2012-12-20T16:10:46" name="Drafting_leaderOrientation" title="短划线 - 方向" value="0"/>
-<Pref Application="制图标准" Category="视图" SubCategory="公共" Tab="螺纹" displayValue="186" modified="2026-10-26T06:26:31" name="Drafting_overrideVisibleThreadColor" title="外观 - 可见的颜色" value="186"/>
+<Pref Application="制图标准" Category="视图" SubCategory="公共" Tab="螺纹" displayValue="36" modified="2026-10-28T02:46:49" name="Drafting_overrideVisibleThreadColor" title="外观 - 可见的颜色" value="36"/>
 <Pref Application="制图标准" Category="尺寸" SubCategory="孔和螺纹标注" Tab="螺纹孔" displayValue="" modified="2012-12-20T16:10:46" name="Drafting_ThreadedHole_TapDrillDiameter_Suffix" title="丝锥直径后缀" value=""/>
 <Pref Application="制图标准" Category="尺寸" SubCategory="文本" Tab="单位" displayValue="微米" modified="2012-12-20T16:10:46" name="Drafting_linearUnits_MCU" title="单位" value="6"/>
 <Pref Application="制图标准" Category="公共" SubCategory="直线/箭头" Tab="透视缩短符号" displayValue="30.0" modified="2014-02-13T16:10:46" name="Drafting_foreshorteningSymbolAngle" title="透视缩短符号 - 角度" value="30.0"/>

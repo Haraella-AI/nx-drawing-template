@@ -7,7 +7,7 @@
         keyIdentifier="false" localizedAlias="" lockOnSave="false" maxArraySize="0"
         ownedBySystem="false" pdmBasedInstanceAttribute="false" pdmBasedPartAttribute="false"
         pdmMaster="false" persistent="false" primaryDialogOrder="0" proxyAttributeForLocking=""
-        title="CUST_AUDITOR_DATE" type="String">
+        title="AUDITOR_DATE" type="String">
         <Note line="" />
     </Template>
     <Template alias="15 - 材料" allowAllWhiteSpaceStringValue="true" allowAttributeCopy="true"
@@ -17,7 +17,7 @@
         createTransientAttributes="false" defaultValue="" hidden="false" keyIdentifier="false"
         localizedAlias="" lockOnSave="false" maxArraySize="0" ownedBySystem="false"
         pdmBasedInstanceAttribute="false" pdmBasedPartAttribute="false" pdmMaster="false"
-        persistent="false" primaryDialogOrder="0" proxyAttributeForLocking="" title="CUST_MATERIAL"
+        persistent="false" primaryDialogOrder="0" proxyAttributeForLocking="" title="DB_PART_MATERIAL"
         type="String">
         <Note line="" />
     </Template>
@@ -28,7 +28,7 @@
         createTransientAttributes="false" defaultValue="" hidden="false" keyIdentifier="false"
         localizedAlias="" lockOnSave="false" maxArraySize="0" ownedBySystem="false"
         pdmBasedInstanceAttribute="false" pdmBasedPartAttribute="false" pdmMaster="false"
-        persistent="false" primaryDialogOrder="0" proxyAttributeForLocking="" title="CUST_REMARK"
+        persistent="false" primaryDialogOrder="0" proxyAttributeForLocking="" title="REMARK"
         type="String">
         <Note line="" />
     </Template>
@@ -39,7 +39,7 @@
         createTransientAttributes="false" defaultValue="" hidden="false" keyIdentifier="false"
         localizedAlias="" lockOnSave="false" maxArraySize="0" ownedBySystem="false"
         pdmBasedInstanceAttribute="false" pdmBasedPartAttribute="false" pdmMaster="false"
-        persistent="false" primaryDialogOrder="0" proxyAttributeForLocking="" title="CUST_WEIGHT"
+        persistent="false" primaryDialogOrder="0" proxyAttributeForLocking="" title="WEIGHT"
         type="String">
         <Note line="" />
     </Template>
@@ -50,7 +50,7 @@
         createTransientAttributes="false" defaultValue="" hidden="false" keyIdentifier="false"
         localizedAlias="" lockOnSave="false" maxArraySize="0" ownedBySystem="false"
         pdmBasedInstanceAttribute="false" pdmBasedPartAttribute="false" pdmMaster="false"
-        persistent="false" primaryDialogOrder="0" proxyAttributeForLocking="" title="CUST_DESIGNER"
+        persistent="false" primaryDialogOrder="0" proxyAttributeForLocking="" title="DESIGNER"
         type="String">
         <Note line="" />
         <Constraint enforced="true">
@@ -64,7 +64,7 @@
         createTransientAttributes="false" defaultValue="" hidden="false" keyIdentifier="false"
         localizedAlias="" lockOnSave="false" maxArraySize="0" ownedBySystem="false"
         pdmBasedInstanceAttribute="false" pdmBasedPartAttribute="false" pdmMaster="false"
-        persistent="false" primaryDialogOrder="0" proxyAttributeForLocking="" title="CUST_PART_NO"
+        persistent="false" primaryDialogOrder="0" proxyAttributeForLocking="" title="DB_PART_NO"
         type="String">
         <Note line="" />
     </Template>
@@ -76,7 +76,7 @@
         keyIdentifier="false" localizedAlias="" lockOnSave="false" maxArraySize="0"
         ownedBySystem="false" pdmBasedInstanceAttribute="false" pdmBasedPartAttribute="false"
         pdmMaster="false" persistent="false" primaryDialogOrder="0" proxyAttributeForLocking=""
-        title="CUST_PROCESS_DATE" type="String">
+        title="PROCESS_DATE" type="String">
         <Note line="" />
     </Template>
     <Template alias="11 - 标准化" allowAllWhiteSpaceStringValue="true" allowAttributeCopy="true"
@@ -86,7 +86,7 @@
         createTransientAttributes="false" defaultValue="" hidden="false" keyIdentifier="false"
         localizedAlias="" lockOnSave="false" maxArraySize="0" ownedBySystem="false"
         pdmBasedInstanceAttribute="false" pdmBasedPartAttribute="false" pdmMaster="false"
-        persistent="false" primaryDialogOrder="0" proxyAttributeForLocking="" title="CUST_STANDARD"
+        persistent="false" primaryDialogOrder="0" proxyAttributeForLocking="" title="STANDARD"
         type="String">
         <Note line="" />
         <Constraint enforced="true">
@@ -100,7 +100,7 @@
         createTransientAttributes="false" defaultValue="" hidden="false" keyIdentifier="false"
         localizedAlias="" lockOnSave="false" maxArraySize="0" ownedBySystem="false"
         pdmBasedInstanceAttribute="false" pdmBasedPartAttribute="false" pdmMaster="false"
-        persistent="false" primaryDialogOrder="0" proxyAttributeForLocking="" title="CUST_AUDITOR"
+        persistent="false" primaryDialogOrder="0" proxyAttributeForLocking="" title="AUDITOR"
         type="String">
         <Note line="" />
         <Constraint enforced="true">
@@ -115,7 +115,7 @@
         keyIdentifier="false" localizedAlias="" lockOnSave="false" maxArraySize="0"
         ownedBySystem="false" pdmBasedInstanceAttribute="false" pdmBasedPartAttribute="false"
         pdmMaster="false" persistent="false" primaryDialogOrder="0" proxyAttributeForLocking=""
-        title="CUST_STANDARD_DATE" type="String">
+        title="STANDARD_DATE" type="String">
         <Note line="" />
     </Template>
     <Template alias="09 - 工艺" allowAllWhiteSpaceStringValue="true" allowAttributeCopy="true"
@@ -125,7 +125,7 @@
         createTransientAttributes="false" defaultValue="" hidden="false" keyIdentifier="false"
         localizedAlias="" lockOnSave="false" maxArraySize="0" ownedBySystem="false"
         pdmBasedInstanceAttribute="false" pdmBasedPartAttribute="false" pdmMaster="false"
-        persistent="false" primaryDialogOrder="0" proxyAttributeForLocking="" title="CUST_PROCESS"
+        persistent="false" primaryDialogOrder="0" proxyAttributeForLocking="" title="PROCESS"
         type="String">
         <Note line="" />
         <Constraint enforced="true">
@@ -140,7 +140,7 @@
         keyIdentifier="false" localizedAlias="" lockOnSave="false" maxArraySize="0"
         ownedBySystem="false" pdmBasedInstanceAttribute="false" pdmBasedPartAttribute="false"
         pdmMaster="false" persistent="false" primaryDialogOrder="0" proxyAttributeForLocking=""
-        title="CUST_APPROVER_DATE" type="String">
+        title="APPROVER_DATE" type="String">
         <Note line="" />
     </Template>
     <Template alias="13 - 批准" allowAllWhiteSpaceStringValue="true" allowAttributeCopy="true"
@@ -150,7 +150,7 @@
         createTransientAttributes="false" defaultValue="" hidden="false" keyIdentifier="false"
         localizedAlias="" lockOnSave="false" maxArraySize="0" ownedBySystem="false"
         pdmBasedInstanceAttribute="false" pdmBasedPartAttribute="false" pdmMaster="false"
-        persistent="false" primaryDialogOrder="0" proxyAttributeForLocking="" title="CUST_APPROVER"
+        persistent="false" primaryDialogOrder="0" proxyAttributeForLocking="" title="APPROVER"
         type="String">
         <Note line="" />
         <Constraint enforced="true">
@@ -165,7 +165,7 @@
         keyIdentifier="false" localizedAlias="" lockOnSave="false" maxArraySize="0"
         ownedBySystem="false" pdmBasedInstanceAttribute="false" pdmBasedPartAttribute="false"
         pdmMaster="false" persistent="false" primaryDialogOrder="0" proxyAttributeForLocking=""
-        title="CUST_CHECKER_DATE" type="String">
+        title="CHECKER_DATE" type="String">
         <Note line="" />
     </Template>
     <Template alias="01 - 图样名称" allowAllWhiteSpaceStringValue="true" allowAttributeCopy="true"
@@ -175,7 +175,7 @@
         createTransientAttributes="false" defaultValue="" hidden="false" keyIdentifier="false"
         localizedAlias="" lockOnSave="false" maxArraySize="0" ownedBySystem="false"
         pdmBasedInstanceAttribute="false" pdmBasedPartAttribute="false" pdmMaster="false"
-        persistent="false" primaryDialogOrder="0" proxyAttributeForLocking="" title="CUST_PART_NAME"
+        persistent="false" primaryDialogOrder="0" proxyAttributeForLocking="" title="DB_PART_NAME"
         type="String">
         <Note line="" />
     </Template>
@@ -187,7 +187,7 @@
         keyIdentifier="false" localizedAlias="" lockOnSave="false" maxArraySize="0"
         ownedBySystem="false" pdmBasedInstanceAttribute="false" pdmBasedPartAttribute="false"
         pdmMaster="false" persistent="false" primaryDialogOrder="0" proxyAttributeForLocking=""
-        title="CUST_DESIGNER_DATE" type="String">
+        title="DESIGNER_DATE" type="String">
         <Note line="" />
     </Template>
     <Template alias="02 - 单位名称" allowAllWhiteSpaceStringValue="true" allowAttributeCopy="true"
@@ -198,7 +198,7 @@
         keyIdentifier="false" localizedAlias="" lockOnSave="false" maxArraySize="0"
         ownedBySystem="false" pdmBasedInstanceAttribute="false" pdmBasedPartAttribute="false"
         pdmMaster="false" persistent="false" primaryDialogOrder="0" proxyAttributeForLocking=""
-        title="CUST_ORG_NAME" type="String">
+        title="ORG_NAME" type="String">
         <Note line="" />
     </Template>
     <Template alias="05 - 校对" allowAllWhiteSpaceStringValue="true" allowAttributeCopy="true"
@@ -208,7 +208,7 @@
         createTransientAttributes="false" defaultValue="" hidden="false" keyIdentifier="false"
         localizedAlias="" lockOnSave="false" maxArraySize="0" ownedBySystem="false"
         pdmBasedInstanceAttribute="false" pdmBasedPartAttribute="false" pdmMaster="false"
-        persistent="false" primaryDialogOrder="0" proxyAttributeForLocking="" title="CUST_CHECKER"
+        persistent="false" primaryDialogOrder="0" proxyAttributeForLocking="" title="CHECKER"
         type="String">
         <Note line="" />
         <Constraint enforced="true">
