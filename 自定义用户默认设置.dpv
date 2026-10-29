@@ -6,6 +6,9 @@
 <Pref Application="基本环境" Category="用户属性" Tab="全部" displayValue="${UGII_BASE_DIR}\GCTOOLKIT\NXAttributeCatalog.xml" modified="2026-10-26T05:08:57" name="UG_AttributeTemplateFile_WIN" title="模板 - 属性模板目录名称" value="${UGII_BASE_DIR}\GCTOOLKIT\NXAttributeCatalog.xml"/>
 <Pref Application="基本环境" Category="用户界面" Tab="操作记录" displayValue="Python" modified="2026-10-27T03:40:55" name="UG_journalLanguage" title="操作记录语言" value="4"/>
 <Pref Application="基本环境" Category="用户界面" Tab="操作记录" displayValue="UTF-8" modified="2026-10-27T03:40:59" name="UG_journalFileFormat" title="操作记录文件格式" value="3"/>
+<Pref Application="基本环境" Category="可视化" SubCategory="渲染" Tab="显示" displayValue="否" modified="2026-10-29T06:16:50" name="NX_Shaded_Display_Ambient_Shadows" title="着色对象显示 - 显示环境阴影" value="false"/>
+<Pref Application="基本环境" Category="可视化" SubCategory="性能" Tab="精度" displayValue="特精细" modified="2026-10-29T06:15:01" name="UG_shadedTolerance" title="着色视图 - 分辨率" value="3"/>
+<Pref Application="基本环境" Category="可视化" SubCategory="性能" Tab="精度" displayValue="特精细" modified="2026-10-29T06:15:01" name="UG_analysisTolerance" title="高级可视化视图 - 分辨率" value="3"/>
 <Pref Application="基本环境" Category="材料/质量" Tab="位置" displayValue="是" modified="2026-10-27T02:47:14" name="UG_UserMatMlLibraryEnable" title="用户 MatML 库 - 显示" value="1"/>
 <Pref Application="基本环境" Category="材料/质量" Tab="位置" displayValue="${UGII_BASE_DIR}\GCTOOLKIT\physicalmateriallibrary.xml" modified="2026-10-27T02:49:57" name="UG_UserMatMlLibrary_WIN" title="用户 MatML 库 - MatML 文件名" value="${UGII_BASE_DIR}\GCTOOLKIT\physicalmateriallibrary.xml"/>
 <Pref Application="基本环境" Category="材料/质量" Tab="位置" displayValue="否" modified="2026-10-27T02:47:14" name="UG_NxMaterialLibraryEnable" title="默认材料库 - 显示" value="0"/>
