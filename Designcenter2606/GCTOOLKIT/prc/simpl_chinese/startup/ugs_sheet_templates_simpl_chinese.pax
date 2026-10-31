@@ -2,19 +2,18 @@
 
 <Palette xmlns="http://www.ugsolutions.com/Schemas/2001/UGPalettes" schemaVersion="1.0">
 
-  <Presentation name="图纸模板（公制）" bitmap="drawing_new.bmp" FileNewTab="自定义图纸" application="All"
-    UsesMasterModel="Yes" />
+  <Presentation name="图纸页模板（公制）" bitmap="drawing_new.bmp" FileNewTab="" application="All"
+    UsesMasterModel="No" />
 
   <PaletteEntry id="d1">
     <References />
     <Presentation name="A0 - 无视图" description="A0 无视图">
       <PreviewImage type="UGPart" location="drawing_noviews_template.jpg" />
     </Presentation>
-    <ObjectData class="DrawingTemplate">
+    <ObjectData class="SheetTemplate">
       <TemplateFileType>none</TemplateFileType>
       <Filename>A0-GB-noviews-template.prt</Filename>
       <Units>Metric</Units>
-      <UsesMasterModel>Yes</UsesMasterModel>
     </ObjectData>
   </PaletteEntry>
 
@@ -23,11 +22,10 @@
     <Presentation name="A1 - 无视图" description="A1 无视图">
       <PreviewImage type="UGPart" location="drawing_noviews_template.jpg" />
     </Presentation>
-    <ObjectData class="DrawingTemplate">
+    <ObjectData class="SheetTemplate">
       <TemplateFileType>none</TemplateFileType>
       <Filename>A1-GB-noviews-template.prt</Filename>
       <Units>Metric</Units>
-      <UsesMasterModel>Yes</UsesMasterModel>
     </ObjectData>
   </PaletteEntry>
 
@@ -36,11 +34,10 @@
     <Presentation name="A2 - 无视图" description="A2 无视图">
       <PreviewImage type="UGPart" location="drawing_noviews_template.jpg" />
     </Presentation>
-    <ObjectData class="DrawingTemplate">
+    <ObjectData class="SheetTemplate">
       <TemplateFileType>none</TemplateFileType>
       <Filename>A2-GB-noviews-template.prt</Filename>
       <Units>Metric</Units>
-      <UsesMasterModel>Yes</UsesMasterModel>
     </ObjectData>
   </PaletteEntry>
 
@@ -49,37 +46,34 @@
     <Presentation name="A3 - 无视图" description="A3 无视图">
       <PreviewImage type="UGPart" location="drawing_noviews_template.jpg" />
     </Presentation>
-    <ObjectData class="DrawingTemplate">
+    <ObjectData class="SheetTemplate">
       <TemplateFileType>none</TemplateFileType>
       <Filename>A3-GB-noviews-template.prt</Filename>
       <Units>Metric</Units>
-      <UsesMasterModel>Yes</UsesMasterModel>
     </ObjectData>
   </PaletteEntry>
 
   <PaletteEntry id="d5">
     <References />
-    <Presentation name="A4P - 无视图" description="A4 无视图">
+    <Presentation name="A4P - 无视图" description="A4P 无视图">
       <PreviewImage type="UGPart" location="drawing_noviews_template.jpg" />
     </Presentation>
-    <ObjectData class="DrawingTemplate">
+    <ObjectData class="SheetTemplate">
       <TemplateFileType>none</TemplateFileType>
       <Filename>A4P-GB-noviews-template.prt</Filename>
       <Units>Metric</Units>
-      <UsesMasterModel>Yes</UsesMasterModel>
     </ObjectData>
   </PaletteEntry>
 
   <PaletteEntry id="d6">
     <References />
-    <Presentation name="A4H - 无视图" description="A4 无视图">
+    <Presentation name="A4H - 无视图" description="A4H 无视图">
       <PreviewImage type="UGPart" location="drawing_noviews_template.jpg" />
     </Presentation>
-    <ObjectData class="DrawingTemplate">
+    <ObjectData class="SheetTemplate">
       <TemplateFileType>none</TemplateFileType>
       <Filename>A4H-GB-noviews-template.prt</Filename>
       <Units>Metric</Units>
-      <UsesMasterModel>Yes</UsesMasterModel>
     </ObjectData>
   </PaletteEntry>
 
@@ -88,11 +82,10 @@
     <Presentation name="A0 - 装配 无视图" description="A0 装配 无视图">
       <PreviewImage type="UGPart" location="drawing_noviews_template.jpg" />
     </Presentation>
-    <ObjectData class="DrawingTemplate">
+    <ObjectData class="SheetTemplate">
       <TemplateFileType>none</TemplateFileType>
       <Filename>A0-GB-noviews-asm-template.prt</Filename>
       <Units>Metric</Units>
-      <UsesMasterModel>Yes</UsesMasterModel>
     </ObjectData>
   </PaletteEntry>
 
@@ -101,11 +94,10 @@
     <Presentation name="A1 - 装配 无视图" description="A1 装配 无视图">
       <PreviewImage type="UGPart" location="drawing_noviews_template.jpg" />
     </Presentation>
-    <ObjectData class="DrawingTemplate">
+    <ObjectData class="SheetTemplate">
       <TemplateFileType>none</TemplateFileType>
       <Filename>A1-GB-noviews-asm-template.prt</Filename>
       <Units>Metric</Units>
-      <UsesMasterModel>Yes</UsesMasterModel>
     </ObjectData>
   </PaletteEntry>
 
@@ -114,11 +106,10 @@
     <Presentation name="A2 - 装配 无视图" description="A2 装配 无视图">
       <PreviewImage type="UGPart" location="drawing_noviews_template.jpg" />
     </Presentation>
-    <ObjectData class="DrawingTemplate">
+    <ObjectData class="SheetTemplate">
       <TemplateFileType>none</TemplateFileType>
       <Filename>A2-GB-noviews-asm-template.prt</Filename>
       <Units>Metric</Units>
-      <UsesMasterModel>Yes</UsesMasterModel>
     </ObjectData>
   </PaletteEntry>
 
@@ -127,37 +118,107 @@
     <Presentation name="A3 - 装配 无视图" description="A3 装配 无视图">
       <PreviewImage type="UGPart" location="drawing_noviews_template.jpg" />
     </Presentation>
-    <ObjectData class="DrawingTemplate">
+    <ObjectData class="SheetTemplate">
       <TemplateFileType>none</TemplateFileType>
       <Filename>A3-GB-noviews-asm-template.prt</Filename>
       <Units>Metric</Units>
-      <UsesMasterModel>Yes</UsesMasterModel>
     </ObjectData>
   </PaletteEntry>
 
   <PaletteEntry id="d11">
     <References />
-    <Presentation name="A4P - 装配 无视图" description="A4 装配 无视图">
+    <Presentation name="A4P - 装配 无视图" description="A4P 装配 无视图">
       <PreviewImage type="UGPart" location="drawing_noviews_template.jpg" />
     </Presentation>
-    <ObjectData class="DrawingTemplate">
+    <ObjectData class="SheetTemplate">
       <TemplateFileType>none</TemplateFileType>
       <Filename>A4P-GB-noviews-asm-template.prt</Filename>
       <Units>Metric</Units>
-      <UsesMasterModel>Yes</UsesMasterModel>
     </ObjectData>
   </PaletteEntry>
 
   <PaletteEntry id="d12">
     <References />
-    <Presentation name="A4H - 装配 无视图" description="A4 装配 无视图">
+    <Presentation name="A4H - 装配 无视图" description="A4H 装配 无视图">
       <PreviewImage type="UGPart" location="drawing_noviews_template.jpg" />
     </Presentation>
-    <ObjectData class="DrawingTemplate">
+    <ObjectData class="SheetTemplate">
       <TemplateFileType>none</TemplateFileType>
       <Filename>A4H-GB-noviews-asm-template.prt</Filename>
       <Units>Metric</Units>
-      <UsesMasterModel>Yes</UsesMasterModel>
+    </ObjectData>
+  </PaletteEntry>
+
+  <PaletteEntry id="d15">
+    <References />
+    <Presentation name="A - 图纸" description="NX 示例图纸页">
+      <PreviewImage type="UGPart" location="drawing_template.jpg" />
+    </Presentation>
+    <ObjectData class="SheetTemplate">
+      <TemplateFileType>none</TemplateFileType>
+      <Filename>A-sheet-template.prt</Filename>
+      <Units>English</Units>
+
+    </ObjectData>
+  </PaletteEntry>
+
+  <PaletteEntry id="d16">
+    <References />
+    <Presentation name="B - 图纸" description="NX 示例图纸页">
+      <PreviewImage type="UGPart" location="drawing_template.jpg" />
+    </Presentation>
+    <ObjectData class="SheetTemplate">
+      <TemplateFileType>none</TemplateFileType>
+      <Filename>B-sheet-template.prt</Filename>
+      <Units>English</Units>
+    </ObjectData>
+  </PaletteEntry>
+
+  <PaletteEntry id="d17">
+    <References />
+    <Presentation name="C - 图纸" description="NX 示例图纸页">
+      <PreviewImage type="UGPart" location="drawing_template.jpg" />
+    </Presentation>
+    <ObjectData class="SheetTemplate">
+      <TemplateFileType>none</TemplateFileType>
+      <Filename>C-sheet-template.prt</Filename>
+      <Units>English</Units>
+    </ObjectData>
+  </PaletteEntry>
+
+  <PaletteEntry id="d18">
+    <References />
+    <Presentation name="D - 图纸" description="NX 示例图纸页">
+      <PreviewImage type="UGPart" location="drawing_template.jpg" />
+    </Presentation>
+    <ObjectData class="SheetTemplate">
+      <TemplateFileType>none</TemplateFileType>
+      <Filename>D-sheet-template.prt</Filename>
+      <Units>English</Units>
+    </ObjectData>
+  </PaletteEntry>
+
+  <PaletteEntry id="d19">
+    <References />
+    <Presentation name="E - 图纸" description="NX 示例图纸页">
+      <PreviewImage type="UGPart" location="drawing_template.jpg" />
+    </Presentation>
+    <ObjectData class="SheetTemplate">
+      <TemplateFileType>none</TemplateFileType>
+      <Filename>E-sheet-template.prt</Filename>
+      <Units>English</Units>
+    </ObjectData>
+  </PaletteEntry>
+
+  <PaletteEntry id="d20">
+    <References />
+    <Presentation name="F - 图纸" description="NX 示例图纸页">
+      <PreviewImage type="UGPart" location="drawing_template.jpg" />
+    </Presentation>
+    <ObjectData class="SheetTemplate">
+      <TemplateFileType>none</TemplateFileType>
+      <Filename>F-sheet-template.prt</Filename>
+      <Units>English</Units>
     </ObjectData>
   </PaletteEntry>
 
