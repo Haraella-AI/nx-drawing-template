@@ -25,5 +25,6 @@
 <Pref Application="基本环境" Category="材料/质量" Tab="累积属性" displayValue="是" modified="2026-10-26T05:08:57" name="NX_CreateRollupRadiiOfGyrationCentroidalAttribute" title="累积回转半径（质心） - 创建属性" value="true"/>
 <Pref Application="基本环境" Category="材料/质量" Tab="累积属性" displayValue="是" modified="2026-10-26T05:08:57" name="NX_CreateRollupRadiusOfGyrationSphericalAttribute" title="累积回转半径（球坐标） - 创建属性" value="true"/>
 <Pref Application="建模" Category="常规" Tab="常规" displayValue="否" modified="2026-10-26T05:08:57" name="AllowAutomaticWorkPartChange" title="允许工作部件自动更改" value="false"/>
+<Pref Application="建模" Category="常规" Tab="仿真" displayValue="45" modified="2026-10-31T01:07:38" name="Model_AnalysisBodyMaterialName" title="性能预测器 - 分析体材料名称" value="45"/>
 <Pref Application="制图" Category="常规/设置" Tab="标准" displayValue="GB-自定义" modified="2026-10-26T06:28:26" name="Drafting_Standard" title="制图标准" value="GB-自定义"/>
 </PrefValues>
