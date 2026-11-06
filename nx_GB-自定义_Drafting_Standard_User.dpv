@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <?xml-stylesheet type="text/xsl" href="nx_GB-自定义_Drafting_Standard_User.xsl"?>
-<!--Product Version: Designcenter 2606, Modified: 31-Oct-2026 10:11:24-->
+<!--Product Version: Designcenter 2606, Modified: 06-Nov-2026 9:24:54-->
 <PrefValues>
 <Pref Application="制图标准" Category="图纸格式" SubCategory="边界和区域" Tab="边界显示" displayValue="是" modified="2014-01-07T11:42:56" name="Drafting_borderDisplayCreateTrimmingMarks" title="修剪标记 - 创建修剪标记" value="true"/>
 <Pref Application="制图标准" Category="注释" SubCategory="基准目标" Tab="基准目标" displayValue="6.0" modified="2012-12-20T16:10:46" name="Drafting_datumTargetSymbolSize_SIU" title="设置 - 大小" value="6.0"/>
@@ -692,7 +692,7 @@
 <Pref Application="制图标准" Category="注释" SubCategory="GDT" Tab="GDT" displayValue="实线" modified="1970-01-01T00:00:00" name="FCF_arrowheadFont" title="特征控制框 - 线型" value="1"/>
 <Pref Application="制图标准" Category="表" SubCategory="零件明细表" Tab="标注" displayValue="$~C" modified="2012-12-20T16:10:46" name="Drafting_plistMainSymbolText" title="格式 - 定制文本" value="$~C"/>
 <Pref Application="制图标准" Category="注释" SubCategory="原点" Tab="对齐" displayValue="是" modified="2020-10-07T08:54:13" name="Drafting_annAlignHoriVer" title="水平或竖直对齐" value="true"/>
-<Pref Application="制图标准" Category="视图" SubCategory="工作流程" Tab="工作流程" displayValue="否" modified="2026-10-26T06:26:31" name="Drafting_borderDisplay" title="边界 - 显示" value="0"/>
+<Pref Application="制图标准" Category="视图" SubCategory="工作流程" Tab="工作流程" displayValue="是" modified="2026-11-06T01:24:56" name="Drafting_borderDisplay" title="边界 - 显示" value="1"/>
 <Pref Application="制图标准" Category="视图" SubCategory="投影" Tab="标签" displayValue="&lt;D&gt;" modified="2026-10-26T06:26:31" name="Drafting_projectedVwLabelViewLabelPrefix" title="视图标签 - 前缀" value="&lt;D&gt;"/>
 <Pref Application="制图标准" Category="注释" SubCategory="文本" Tab="格式" displayValue="是" modified="2025-01-25T08:35:15" name="Drafting_annotationIsLeadingZeros_MU" title="设置 - 显示前导零" value="1"/>
 <Pref Application="制图标准" Category="注释" SubCategory="表面粗糙度符号" Tab="放置符号选项" displayValue="= &lt;$PD&gt; X M C R P" modified="2012-12-20T16:10:46" name="Drafting_SFsurfacePatternList" title="放置符号" value="&quot;=&quot;\&quot;&lt;$PD&gt;&quot;\&quot;X&quot;\&quot;M&quot;\&quot;C&quot;\&quot;R&quot;\&quot;P&quot;"/>
