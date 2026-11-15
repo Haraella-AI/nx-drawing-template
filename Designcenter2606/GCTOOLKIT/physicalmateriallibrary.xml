@@ -10742,6 +10742,540 @@
             </PropertyData>
         </BulkDetails>
     </Material>
+    <Material>
+        <BulkDetails>
+            <Name>PTFE</Name>
+            <Class>
+                <Name>非金属材料</Name>
+            </Class>
+            <Subclass>
+                <Name>热塑性塑料</Name>
+            </Subclass>
+            <PropertyData property="Material_Type">
+                <Data format="string">IsotropicMaterial</Data>
+            </PropertyData>
+            <PropertyData property="Version">
+                <Data format="string">6.0</Data>
+            </PropertyData>
+            <PropertyData property="Category">
+                <Data format="string">PLASTIC</Data>
+            </PropertyData>
+            <PropertyData property="Mass_Density__RHO__6">
+                <Data format="exponential">2.170000e-06</Data>
+            </PropertyData>
+            <PropertyData property="Youngs_Modulus_E__31">
+                <Data format="exponential">5.000000e+05</Data>
+            </PropertyData>
+            <PropertyData property="PoissonsRatio">
+                <Data format="exponential">4.600000e-01</Data>
+            </PropertyData>
+            <PropertyData property="MatlNonlinearityType">
+                <Data format="integer">1</Data>
+            </PropertyData>
+            <PropertyData property="YieldFunctionCriterion">
+                <Data format="integer">1</Data>
+            </PropertyData>
+            <PropertyData property="HardeningRule">
+                <Data format="integer">1</Data>
+            </PropertyData>
+            <PropertyData property="Yield_Strength_32">
+                <Data format="exponential">2.300000e+04</Data>
+            </PropertyData>
+            <PropertyData property="Thermal_Expansion_A__34">
+                <Data format="exponential">1.200000e-04</Data>
+            </PropertyData>
+            <PropertyData property="Thermal_Conductivity__K__35">
+                <Data format="exponential">2.500000e+02</Data>
+            </PropertyData>
+            <PropertyData property="Specific_Heat_CP__23">
+                <Data format="exponential">1.000000e+09</Data>
+            </PropertyData>
+            <PropertyData property="Crosshatch_Pattern">
+                <Data format="string">Rubber/Plastic</Data>
+            </PropertyData>
+            <!--  Default views for each solver -->
+            <PropertyData delimiter="," property="SCNastranAppliedViews">
+                <Data format="string">
+                    mat1,mats1
+                </Data>
+            </PropertyData>
+            <PropertyData delimiter="," property="SCSamcefAppliedViews">
+                <Data format="string">
+                    SamcefIsotropicStructure
+                </Data>
+            </PropertyData>
+            <PropertyData delimiter="," property="SCThermalFlowAppliedViews">
+                <Data format="string">
+                    ThermalFlowIsotropic
+                </Data>
+            </PropertyData>
+            <PropertyData delimiter="," property="SCMagnetAppliedViews">
+                <Data format="string">
+                    MagnetElectric,MagnetThermal
+                </Data>
+            </PropertyData>
+            <PropertyData delimiter="," property="AbaqusAppliedViews">
+                <Data format="string"> AbaqusIsotropic </Data>
+            </PropertyData>
+            <PropertyData delimiter="," property="AnsysAppliedViews">
+                <Data format="string"> AnsysIsotropic </Data>
+            </PropertyData>
+            <PropertyData delimiter="," property="LSDynaAppliedViews">
+                <Data format="string"> DynaIsotropic </Data>
+            </PropertyData>
+            <PropertyData delimiter="," property="HFEMIDSAppliedViews">
+                <Data format="string"> IDSGalileoElectromagnetic </Data>
+            </PropertyData>
+            <PropertyData delimiter="," property="ModelingAppliedViews">
+                <Data format="string"> designViewIso,formability,visualization </Data>
+            </PropertyData>
+        </BulkDetails>
+    </Material>
+    <Material>
+        <BulkDetails>
+            <Name>FEP</Name>
+            <Class>
+                <Name>非金属材料</Name>
+            </Class>
+            <Subclass>
+                <Name>热塑性塑料</Name>
+            </Subclass>
+            <PropertyData property="Material_Type">
+                <Data format="string">IsotropicMaterial</Data>
+            </PropertyData>
+            <PropertyData property="Version">
+                <Data format="string">6.0</Data>
+            </PropertyData>
+            <PropertyData property="Category">
+                <Data format="string">PLASTIC</Data>
+            </PropertyData>
+            <PropertyData property="Mass_Density__RHO__6">
+                <Data format="exponential">2.150000e-06</Data>
+            </PropertyData>
+            <PropertyData property="Youngs_Modulus_E__31">
+                <Data format="exponential">6.000000e+05</Data>
+            </PropertyData>
+            <PropertyData property="PoissonsRatio">
+                <Data format="exponential">4.500000e-01</Data>
+            </PropertyData>
+            <PropertyData property="MatlNonlinearityType">
+                <Data format="integer">1</Data>
+            </PropertyData>
+            <PropertyData property="YieldFunctionCriterion">
+                <Data format="integer">1</Data>
+            </PropertyData>
+            <PropertyData property="HardeningRule">
+                <Data format="integer">1</Data>
+            </PropertyData>
+            <PropertyData property="Yield_Strength_32">
+                <Data format="exponential">2.000000e+04</Data>
+            </PropertyData>
+            <PropertyData property="Thermal_Expansion_A__34">
+                <Data format="exponential">1.000000e-04</Data>
+            </PropertyData>
+            <PropertyData property="Thermal_Conductivity__K__35">
+                <Data format="exponential">2.000000e+02</Data>
+            </PropertyData>
+            <PropertyData property="Specific_Heat_CP__23">
+                <Data format="exponential">1.170000e+09</Data>
+            </PropertyData>
+            <PropertyData property="Crosshatch_Pattern">
+                <Data format="string">Rubber/Plastic</Data>
+            </PropertyData>
+            <!--  Default views for each solver -->
+            <PropertyData delimiter="," property="SCNastranAppliedViews">
+                <Data format="string">
+                    mat1,mats1
+                </Data>
+            </PropertyData>
+            <PropertyData delimiter="," property="SCSamcefAppliedViews">
+                <Data format="string">
+                    SamcefIsotropicStructure
+                </Data>
+            </PropertyData>
+            <PropertyData delimiter="," property="SCThermalFlowAppliedViews">
+                <Data format="string">
+                    ThermalFlowIsotropic
+                </Data>
+            </PropertyData>
+            <PropertyData delimiter="," property="SCMagnetAppliedViews">
+                <Data format="string">
+                    MagnetElectric,MagnetThermal
+                </Data>
+            </PropertyData>
+            <PropertyData delimiter="," property="AbaqusAppliedViews">
+                <Data format="string"> AbaqusIsotropic </Data>
+            </PropertyData>
+            <PropertyData delimiter="," property="AnsysAppliedViews">
+                <Data format="string"> AnsysIsotropic </Data>
+            </PropertyData>
+            <PropertyData delimiter="," property="LSDynaAppliedViews">
+                <Data format="string"> DynaIsotropic </Data>
+            </PropertyData>
+            <PropertyData delimiter="," property="HFEMIDSAppliedViews">
+                <Data format="string"> IDSGalileoElectromagnetic </Data>
+            </PropertyData>
+            <PropertyData delimiter="," property="ModelingAppliedViews">
+                <Data format="string"> designViewIso,formability,visualization </Data>
+            </PropertyData>
+        </BulkDetails>
+    </Material>
+    <Material>
+        <BulkDetails>
+            <Name>PFA</Name>
+            <Class>
+                <Name>非金属材料</Name>
+            </Class>
+            <Subclass>
+                <Name>热塑性塑料</Name>
+            </Subclass>
+            <PropertyData property="Material_Type">
+                <Data format="string">IsotropicMaterial</Data>
+            </PropertyData>
+            <PropertyData property="Version">
+                <Data format="string">6.0</Data>
+            </PropertyData>
+            <PropertyData property="Category">
+                <Data format="string">PLASTIC</Data>
+            </PropertyData>
+            <PropertyData property="Mass_Density__RHO__6">
+                <Data format="exponential">2.150000e-06</Data>
+            </PropertyData>
+            <PropertyData property="Youngs_Modulus_E__31">
+                <Data format="exponential">6.000000e+05</Data>
+            </PropertyData>
+            <PropertyData property="PoissonsRatio">
+                <Data format="exponential">4.500000e-01</Data>
+            </PropertyData>
+            <PropertyData property="MatlNonlinearityType">
+                <Data format="integer">1</Data>
+            </PropertyData>
+            <PropertyData property="YieldFunctionCriterion">
+                <Data format="integer">1</Data>
+            </PropertyData>
+            <PropertyData property="HardeningRule">
+                <Data format="integer">1</Data>
+            </PropertyData>
+            <PropertyData property="Yield_Strength_32">
+                <Data format="exponential">2.500000e+04</Data>
+            </PropertyData>
+            <PropertyData property="Thermal_Expansion_A__34">
+                <Data format="exponential">1.200000e-04</Data>
+            </PropertyData>
+            <PropertyData property="Thermal_Conductivity__K__35">
+                <Data format="exponential">1.900000e+02</Data>
+            </PropertyData>
+            <PropertyData property="Specific_Heat_CP__23">
+                <Data format="exponential">1.050000e+09</Data>
+            </PropertyData>
+            <PropertyData property="Crosshatch_Pattern">
+                <Data format="string">Rubber/Plastic</Data>
+            </PropertyData>
+            <!--  Default views for each solver -->
+            <PropertyData delimiter="," property="SCNastranAppliedViews">
+                <Data format="string">
+                    mat1,mats1
+                </Data>
+            </PropertyData>
+            <PropertyData delimiter="," property="SCSamcefAppliedViews">
+                <Data format="string">
+                    SamcefIsotropicStructure
+                </Data>
+            </PropertyData>
+            <PropertyData delimiter="," property="SCThermalFlowAppliedViews">
+                <Data format="string">
+                    ThermalFlowIsotropic
+                </Data>
+            </PropertyData>
+            <PropertyData delimiter="," property="SCMagnetAppliedViews">
+                <Data format="string">
+                    MagnetElectric,MagnetThermal
+                </Data>
+            </PropertyData>
+            <PropertyData delimiter="," property="AbaqusAppliedViews">
+                <Data format="string"> AbaqusIsotropic </Data>
+            </PropertyData>
+            <PropertyData delimiter="," property="AnsysAppliedViews">
+                <Data format="string"> AnsysIsotropic </Data>
+            </PropertyData>
+            <PropertyData delimiter="," property="LSDynaAppliedViews">
+                <Data format="string"> DynaIsotropic </Data>
+            </PropertyData>
+            <PropertyData delimiter="," property="HFEMIDSAppliedViews">
+                <Data format="string"> IDSGalileoElectromagnetic </Data>
+            </PropertyData>
+            <PropertyData delimiter="," property="ModelingAppliedViews">
+                <Data format="string"> designViewIso,formability,visualization </Data>
+            </PropertyData>
+        </BulkDetails>
+    </Material>
+    <Material>
+        <BulkDetails>
+            <Name>ETFE</Name>
+            <Class>
+                <Name>非金属材料</Name>
+            </Class>
+            <Subclass>
+                <Name>热塑性塑料</Name>
+            </Subclass>
+            <PropertyData property="Material_Type">
+                <Data format="string">IsotropicMaterial</Data>
+            </PropertyData>
+            <PropertyData property="Version">
+                <Data format="string">6.0</Data>
+            </PropertyData>
+            <PropertyData property="Category">
+                <Data format="string">PLASTIC</Data>
+            </PropertyData>
+            <PropertyData property="Mass_Density__RHO__6">
+                <Data format="exponential">1.750000e-06</Data>
+            </PropertyData>
+            <PropertyData property="Youngs_Modulus_E__31">
+                <Data format="exponential">8.000000e+05</Data>
+            </PropertyData>
+            <PropertyData property="PoissonsRatio">
+                <Data format="exponential">4.000000e-01</Data>
+            </PropertyData>
+            <PropertyData property="MatlNonlinearityType">
+                <Data format="integer">1</Data>
+            </PropertyData>
+            <PropertyData property="YieldFunctionCriterion">
+                <Data format="integer">1</Data>
+            </PropertyData>
+            <PropertyData property="HardeningRule">
+                <Data format="integer">1</Data>
+            </PropertyData>
+            <PropertyData property="Yield_Strength_32">
+                <Data format="exponential">3.500000e+04</Data>
+            </PropertyData>
+            <PropertyData property="Thermal_Expansion_A__34">
+                <Data format="exponential">1.200000e-04</Data>
+            </PropertyData>
+            <PropertyData property="Thermal_Conductivity__K__35">
+                <Data format="exponential">2.400000e+02</Data>
+            </PropertyData>
+            <PropertyData property="Specific_Heat_CP__23">
+                <Data format="exponential">1.300000e+09</Data>
+            </PropertyData>
+            <PropertyData property="Crosshatch_Pattern">
+                <Data format="string">Rubber/Plastic</Data>
+            </PropertyData>
+            <!--  Default views for each solver -->
+            <PropertyData delimiter="," property="SCNastranAppliedViews">
+                <Data format="string">
+                    mat1,mats1
+                </Data>
+            </PropertyData>
+            <PropertyData delimiter="," property="SCSamcefAppliedViews">
+                <Data format="string">
+                    SamcefIsotropicStructure
+                </Data>
+            </PropertyData>
+            <PropertyData delimiter="," property="SCThermalFlowAppliedViews">
+                <Data format="string">
+                    ThermalFlowIsotropic
+                </Data>
+            </PropertyData>
+            <PropertyData delimiter="," property="SCMagnetAppliedViews">
+                <Data format="string">
+                    MagnetElectric,MagnetThermal
+                </Data>
+            </PropertyData>
+            <PropertyData delimiter="," property="AbaqusAppliedViews">
+                <Data format="string"> AbaqusIsotropic </Data>
+            </PropertyData>
+            <PropertyData delimiter="," property="AnsysAppliedViews">
+                <Data format="string"> AnsysIsotropic </Data>
+            </PropertyData>
+            <PropertyData delimiter="," property="LSDynaAppliedViews">
+                <Data format="string"> DynaIsotropic </Data>
+            </PropertyData>
+            <PropertyData delimiter="," property="HFEMIDSAppliedViews">
+                <Data format="string"> IDSGalileoElectromagnetic </Data>
+            </PropertyData>
+            <PropertyData delimiter="," property="ModelingAppliedViews">
+                <Data format="string"> designViewIso,formability,visualization </Data>
+            </PropertyData>
+        </BulkDetails>
+    </Material>
+    <Material>
+        <BulkDetails>
+            <Name>PVDF</Name>
+            <Class>
+                <Name>非金属材料</Name>
+            </Class>
+            <Subclass>
+                <Name>热塑性塑料</Name>
+            </Subclass>
+            <PropertyData property="Material_Type">
+                <Data format="string">IsotropicMaterial</Data>
+            </PropertyData>
+            <PropertyData property="Version">
+                <Data format="string">6.0</Data>
+            </PropertyData>
+            <PropertyData property="Category">
+                <Data format="string">PLASTIC</Data>
+            </PropertyData>
+            <PropertyData property="Mass_Density__RHO__6">
+                <Data format="exponential">1.780000e-06</Data>
+            </PropertyData>
+            <PropertyData property="Youngs_Modulus_E__31">
+                <Data format="exponential">1.500000e+06</Data>
+            </PropertyData>
+            <PropertyData property="PoissonsRatio">
+                <Data format="exponential">3.500000e-01</Data>
+            </PropertyData>
+            <PropertyData property="MatlNonlinearityType">
+                <Data format="integer">1</Data>
+            </PropertyData>
+            <PropertyData property="YieldFunctionCriterion">
+                <Data format="integer">1</Data>
+            </PropertyData>
+            <PropertyData property="HardeningRule">
+                <Data format="integer">1</Data>
+            </PropertyData>
+            <PropertyData property="Yield_Strength_32">
+                <Data format="exponential">5.000000e+04</Data>
+            </PropertyData>
+            <PropertyData property="Thermal_Expansion_A__34">
+                <Data format="exponential">1.280000e-04</Data>
+            </PropertyData>
+            <PropertyData property="Thermal_Conductivity__K__35">
+                <Data format="exponential">1.900000e+02</Data>
+            </PropertyData>
+            <PropertyData property="Specific_Heat_CP__23">
+                <Data format="exponential">1.200000e+09</Data>
+            </PropertyData>
+            <PropertyData property="Crosshatch_Pattern">
+                <Data format="string">Rubber/Plastic</Data>
+            </PropertyData>
+            <!--  Default views for each solver -->
+            <PropertyData delimiter="," property="SCNastranAppliedViews">
+                <Data format="string">
+                    mat1,mats1
+                </Data>
+            </PropertyData>
+            <PropertyData delimiter="," property="SCSamcefAppliedViews">
+                <Data format="string">
+                    SamcefIsotropicStructure
+                </Data>
+            </PropertyData>
+            <PropertyData delimiter="," property="SCThermalFlowAppliedViews">
+                <Data format="string">
+                    ThermalFlowIsotropic
+                </Data>
+            </PropertyData>
+            <PropertyData delimiter="," property="SCMagnetAppliedViews">
+                <Data format="string">
+                    MagnetElectric,MagnetThermal
+                </Data>
+            </PropertyData>
+            <PropertyData delimiter="," property="AbaqusAppliedViews">
+                <Data format="string"> AbaqusIsotropic </Data>
+            </PropertyData>
+            <PropertyData delimiter="," property="AnsysAppliedViews">
+                <Data format="string"> AnsysIsotropic </Data>
+            </PropertyData>
+            <PropertyData delimiter="," property="LSDynaAppliedViews">
+                <Data format="string"> DynaIsotropic </Data>
+            </PropertyData>
+            <PropertyData delimiter="," property="HFEMIDSAppliedViews">
+                <Data format="string"> IDSGalileoElectromagnetic </Data>
+            </PropertyData>
+            <PropertyData delimiter="," property="ModelingAppliedViews">
+                <Data format="string"> designViewIso,formability,visualization </Data>
+            </PropertyData>
+        </BulkDetails>
+    </Material>
+    <Material>
+        <BulkDetails>
+            <Name>PEEK</Name>
+            <Class>
+                <Name>非金属材料</Name>
+            </Class>
+            <Subclass>
+                <Name>热塑性塑料</Name>
+            </Subclass>
+            <PropertyData property="Material_Type">
+                <Data format="string">IsotropicMaterial</Data>
+            </PropertyData>
+            <PropertyData property="Version">
+                <Data format="string">6.0</Data>
+            </PropertyData>
+            <PropertyData property="Category">
+                <Data format="string">PLASTIC</Data>
+            </PropertyData>
+            <PropertyData property="Mass_Density__RHO__6">
+                <Data format="exponential">1.300000e-06</Data>
+            </PropertyData>
+            <PropertyData property="Youngs_Modulus_E__31">
+                <Data format="exponential">3.600000e+06</Data>
+            </PropertyData>
+            <PropertyData property="PoissonsRatio">
+                <Data format="exponential">3.800000e-01</Data>
+            </PropertyData>
+            <PropertyData property="MatlNonlinearityType">
+                <Data format="integer">1</Data>
+            </PropertyData>
+            <PropertyData property="YieldFunctionCriterion">
+                <Data format="integer">1</Data>
+            </PropertyData>
+            <PropertyData property="HardeningRule">
+                <Data format="integer">1</Data>
+            </PropertyData>
+            <PropertyData property="Yield_Strength_32">
+                <Data format="exponential">1.000000e+05</Data>
+            </PropertyData>
+            <PropertyData property="Thermal_Expansion_A__34">
+                <Data format="exponential">4.700000e-05</Data>
+            </PropertyData>
+            <PropertyData property="Thermal_Conductivity__K__35">
+                <Data format="exponential">2.500000e+02</Data>
+            </PropertyData>
+            <PropertyData property="Specific_Heat_CP__23">
+                <Data format="exponential">1.340000e+09</Data>
+            </PropertyData>
+            <PropertyData property="Crosshatch_Pattern">
+                <Data format="string">Rubber/Plastic</Data>
+            </PropertyData>
+            <!--  Default views for each solver -->
+            <PropertyData delimiter="," property="SCNastranAppliedViews">
+                <Data format="string">
+                    mat1,mats1
+                </Data>
+            </PropertyData>
+            <PropertyData delimiter="," property="SCSamcefAppliedViews">
+                <Data format="string">
+                    SamcefIsotropicStructure
+                </Data>
+            </PropertyData>
+            <PropertyData delimiter="," property="SCThermalFlowAppliedViews">
+                <Data format="string">
+                    ThermalFlowIsotropic
+                </Data>
+            </PropertyData>
+            <PropertyData delimiter="," property="SCMagnetAppliedViews">
+                <Data format="string">
+                    MagnetElectric,MagnetThermal
+                </Data>
+            </PropertyData>
+            <PropertyData delimiter="," property="AbaqusAppliedViews">
+                <Data format="string"> AbaqusIsotropic </Data>
+            </PropertyData>
+            <PropertyData delimiter="," property="AnsysAppliedViews">
+                <Data format="string"> AnsysIsotropic </Data>
+            </PropertyData>
+            <PropertyData delimiter="," property="LSDynaAppliedViews">
+                <Data format="string"> DynaIsotropic </Data>
+            </PropertyData>
+            <PropertyData delimiter="," property="HFEMIDSAppliedViews">
+                <Data format="string"> IDSGalileoElectromagnetic </Data>
+            </PropertyData>
+            <PropertyData delimiter="," property="ModelingAppliedViews">
+                <Data format="string"> designViewIso,formability,visualization </Data>
+            </PropertyData>
+        </BulkDetails>
+    </Material>
     <Metadata>
         <!--  First write out the field dependent variables -->
         <ParameterDetails id="Mass_Density__RHO__P1">
