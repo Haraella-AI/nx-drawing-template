@@ -158,7 +158,7 @@
 <Pref Application="制图标准" Category="尺寸" SubCategory="参考" Tab="参考" displayValue="开" modified="2026-10-26T06:26:31" name="Drafting_PrefixSuffixReference" title="格式 - 定制参考文本" value="1"/>
 <Pref Application="制图标准" Category="图纸格式" SubCategory="图纸页" Tab="规格和比例" displayValue="10000.0" modified="2026-10-26T06:26:31" name="Drafting_drawingWidth_MU" title="长度" value="10000.0"/>
 <Pref Application="制图标准" Category="尺寸" SubCategory="双尺寸" Tab="双尺寸" displayValue="2" modified="2012-12-20T16:10:46" name="Drafting_dualDimensionDecimalPlaces_EU" title="格式 - 小数位数" value="2"/>
-<Pref Application="制图标准" Category="常规" SubCategory="标准" Tab="标准" displayValue="中国国家标准" modified="2012-12-20T16:10:46" name="Drafting_datumFeatureDisplay" title="文本编辑器 - 基准符号显示" value="1"/>
+<Pref Application="制图标准" Category="常规" SubCategory="标准" Tab="标准" displayValue="正常" modified="2026-12-01T06:33:36" name="Drafting_datumFeatureDisplay" title="文本编辑器 - 基准符号显示" value="0"/>
 <Pref Application="制图标准" Category="表" SubCategory="公共" Tab="表区域" displayValue="10.0" modified="2012-12-20T16:10:46" name="Drafting_tabnoteSectionMaxHeight_EU" title="格式 - 最大高度" value="10.0"/>
 <Pref Application="制图标准" Category="表" SubCategory="公共" Tab="表区域" displayValue="下部" modified="2012-12-20T16:10:46" name="Drafting_tabnoteSectionHeaderLocation" title="格式 - 标题位置" value="2"/>
 <Pref Application="制图标准" Category="尺寸" SubCategory="文本" Tab="单位" displayValue="否" modified="2012-12-20T16:10:46" name="Drafting_dimTrailingZeros_MCU" title="显示后置零" value="0"/>
