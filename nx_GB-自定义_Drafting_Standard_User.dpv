@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <?xml-stylesheet type="text/xsl" href="nx_GB-自定义_Drafting_Standard_User.xsl"?>
-<!--Product Version: Designcenter 2606, Modified: 02-Dec-2026 16:08:12-->
+<!--Product Version: Designcenter 2606, Modified: 03-Dec-2026 14:31:30-->
 <PrefValues>
 <Pref Application="制图标准" Category="图纸格式" SubCategory="边界和区域" Tab="边界显示" displayValue="是" modified="2014-01-07T11:42:56" name="Drafting_borderDisplayCreateTrimmingMarks" title="修剪标记 - 创建修剪标记" value="true"/>
 <Pref Application="制图标准" Category="注释" SubCategory="基准目标" Tab="基准目标" displayValue="6.0" modified="2012-12-20T16:10:46" name="Drafting_datumTargetSymbolSize_SIU" title="设置 - 大小" value="6.0"/>
@@ -704,7 +704,7 @@
 <Pref Application="制图标准" Category="视图" SubCategory="剖切线" Tab="偏置" displayValue="10.0" modified="2012-12-20T16:10:46" name="Drafting_offsetSectionLineBackground_MU" title="背景偏置" value="10.0"/>
 <Pref Application="制图标准" Category="尺寸" SubCategory="孔和螺纹标注" Tab="符号螺纹" displayValue="" modified="2012-12-20T16:10:46" name="Drafting_SymbolicThread_MajorDiameter_Suffix" title="大径后缀" value=""/>
 <Pref Application="制图标准" Category="尺寸" SubCategory="文本" Tab="附加文本" displayValue="之后" modified="2012-12-20T16:10:46" name="Drafting_appendedTextSite_SIU" title="格式 - 附加文本位置" value="2"/>
-<Pref Application="制图标准" Category="注释" SubCategory="剖面线/区域填充" Tab="剖面线/区域填充" displayValue="10.0" modified="2012-12-20T16:10:46" name="Drafting_hatchMargin" title="岛 - 边距" value="10.0"/>
+<Pref Application="制图标准" Category="注释" SubCategory="剖面线/区域填充" Tab="剖面线/区域填充" displayValue="2.0" modified="2026-12-03T06:31:33" name="Drafting_hatchMargin" title="岛 - 边距" value="2.0"/>
 <Pref Application="制图标准" Category="图纸格式" SubCategory="图纸页" Tab="名称和编号" displayValue="A" modified="2012-12-20T16:10:46" name="Drafting_InitialSecondaryNumber" title="初始副编号" value="A"/>
 <Pref Application="制图标准" Category="注释" SubCategory="表面粗糙度符号" Tab="次要粗糙度" displayValue="W +0.5 Ry 0.4 Rz 0.8 Rz 0.4 2.5 Rz 50 Rz 25 Rz 10 Rz 0.6 Ry 20 Ry 10 Ry 0.8 Ry 0.5 Ry 0.4 Ry 0.2 Ry 2.5 2.5/Rz 16 2.5/Rz 6.3 2.5/Ry 6.3max." modified="2026-10-26T06:26:31" name="Drafting_SFotherRoughnessValuesList" title="Ra 以外的辅助粗糙度" value="&quot;W +0.5&quot;\&quot;Ry 0.4&quot;\&quot;Rz 0.8&quot;\&quot;Rz 0.4&quot;\&quot;2.5&quot;\&quot;Rz 50&quot;\&quot;Rz 25&quot;\&quot;Rz 10&quot;\&quot;Rz 0.6&quot;\&quot;Ry 20&quot;\&quot;Ry 10&quot;\&quot;Ry 0.8&quot;\&quot;Ry 0.5&quot;\&quot;Ry 0.4&quot;\&quot;Ry 0.2&quot;\&quot;Ry 2.5&quot;\&quot;2.5/Rz 16&quot;\&quot;2.5/Rz 6.3&quot;\&quot;2.5/Ry 6.3max.&quot;"/>
 <Pref Application="制图标准" Category="公共" SubCategory="直线/箭头" Tab="延伸线" displayValue="36" modified="2026-10-26T06:26:31" name="Drafting_extensionLine2Color_MU" title="第 2 侧 - 颜色" value="36"/>
