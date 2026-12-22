@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <?xml-stylesheet type="text/xsl" href="nx_GB-自定义_Drafting_Standard_User.xsl"?>
-<!--Product Version: Designcenter 2606, Modified: 03-Dec-2026 14:31:30-->
+<!--Product Version: Designcenter 2606, Modified: 22-Dec-2026 11:33:00-->
 <PrefValues>
 <Pref Application="制图标准" Category="图纸格式" SubCategory="边界和区域" Tab="边界显示" displayValue="是" modified="2014-01-07T11:42:56" name="Drafting_borderDisplayCreateTrimmingMarks" title="修剪标记 - 创建修剪标记" value="true"/>
 <Pref Application="制图标准" Category="注释" SubCategory="基准目标" Tab="基准目标" displayValue="6.0" modified="2012-12-20T16:10:46" name="Drafting_datumTargetSymbolSize_SIU" title="设置 - 大小" value="6.0"/>
@@ -25,7 +25,7 @@
 <Pref Application="制图标准" Category="符号" SubCategory="工作流程" Tab="工作流程" displayValue="使用当前" modified="2012-12-20T16:10:46" name="Drafting_AECustomSymbolPreferences" title="文本编辑器 - 符号首选项" value="1"/>
 <Pref Application="制图标准" Category="公共" SubCategory="原点" Tab="原点" displayValue="8.0" modified="2026-12-01T08:54:56" name="Drafting_marginSpacing_SIU" title="边距 - 间隔" value="8.0"/>
 <Pref Application="制图标准" Category="尺寸" SubCategory="文本" Tab="附加文本" displayValue="0.125" modified="2012-12-20T16:10:46" name="Drafting_appTextCharSize_EU" title="格式 - 高度" value="0.125"/>
-<Pref Application="制图标准" Category="视图" SubCategory="投影" Tab="标签" displayValue="1.4" modified="2012-12-20T16:10:46" name="Drafting_projectedVwLabelLetterSizeFactor" title="视图标签 - 字母大小比例因子" value="1.4"/>
+<Pref Application="制图标准" Category="视图" SubCategory="投影" Tab="标签" displayValue="1.0" modified="2026-12-22T11:33:00" name="Drafting_projectedVwLabelLetterSizeFactor" title="视图标签 - 字母大小比例因子" value="1.0"/>
 <Pref Application="制图标准" Category="图纸格式" SubCategory="边界和区域" Tab="边界显示" displayValue="无" modified="2014-01-07T11:42:56" name="Drafting_boderDisplayCenteringMarksVertical" title="中心标记和方位标记 - 竖直" value="0"/>
 <Pref Application="制图标准" Category="公共" SubCategory="直线/箭头" Tab="延伸线" displayValue="1.0" modified="2026-12-01T08:54:56" name="Drafting_lineArrow_MCU" title="格式 - (E) 延伸线伸出量" value="1.0"/>
 <Pref Application="制图标准" Category="公共" SubCategory="前缀/后缀" Tab="前缀/后缀" displayValue="C" modified="2012-12-20T16:10:46" name="Drafting_chamferDimensionSymbolName" title="倒斜角尺寸 - 文本" value="C"/>
@@ -221,7 +221,7 @@
 <Pref Application="制图标准" Category="视图" SubCategory="剖切线" Tab="显示和格式" displayValue="181" modified="2026-10-26T06:26:31" name="Axs_sxlColor_MU" title="格式 - 颜色" value="181"/>
 <Pref Application="制图标准" Category="尺寸" SubCategory="孔和螺纹标注" Tab="常规孔" displayValue="&lt;#C&gt;&lt;o&gt;" modified="2019-09-20T16:10:46" name="Drafting_GeneralHole_NeckChamferDiameter_Prefix" title="颈部倒斜直径前缀" value="&lt;#C&gt;&lt;o&gt;"/>
 <Pref Application="制图标准" Category="公共" SubCategory="直线/箭头" Tab="箭头" displayValue="封闭箭头" modified="2012-12-20T16:10:46" name="Drafting_arrowhead2Type" title="第 2 侧尺寸 - 类型" value="1"/>
-<Pref Application="制图标准" Category="视图" SubCategory="剖切线" Tab="标签" displayValue="0.2" modified="2012-12-20T16:10:46" name="Axs_sxletterCharSize_EU" title="字符大小" value="0.2"/>
+<Pref Application="制图标准" Category="视图" SubCategory="剖切线" Tab="标签" displayValue="0.125" modified="2026-12-22T11:33:00" name="Axs_sxletterCharSize_EU" title="字符大小" value="0.125"/>
 <Pref Application="制图标准" Category="尺寸" SubCategory="文本" Tab="公差" displayValue="0.125" modified="2012-12-20T16:10:46" name="Drafting_tolTextCharSize_EU" title="格式 - 单行公差文本高度" value="0.125"/>
 <Pref Application="制图标准" Category="尺寸" SubCategory="折线" Tab="折线" displayValue="2.0" modified="2014-02-15T01:18:38" name="Drafting_linearSide2JogEndOffset_SIU" title="第 2 侧线性格式 - (B) 终止偏置" value="2.0"/>
 <Pref Application="制图标准" Category="尺寸" SubCategory="孔和螺纹标注" Tab="钻形孔" displayValue=" 通孔" modified="2026-10-28T06:25:19" name="Drafting_DrillSizeHole_Through_Hole_Text" title="通孔文本" value=" 通孔"/>
@@ -231,7 +231,7 @@
 <Pref Application="制图标准" Category="图纸格式" SubCategory="图纸页" Tab="名称和编号" displayValue="" modified="2012-12-20T16:10:46" name="Drafting_SecondarySheetNumberDelimiter" title="副编号分隔符" value=""/>
 <Pref Application="制图标准" Category="注释" SubCategory="焊接符号" Tab="自动焊接" displayValue="Title1:[Title1] Title2:[Title2]" modified="2012-12-20T16:10:46" name="Weld_DraftSymbolTailSpotAttrTitle" title="结尾 - 点焊" value="&quot;Title1:[Title1]&quot;\&quot;Title2:[Title2]&quot;"/>
 <Pref Application="制图标准" Category="公共" SubCategory="层叠" Tab="层叠" displayValue="左" modified="2012-12-20T16:10:46" name="Drafting_StackAboveBelowAlignment" title="竖直 - 对齐" value="0"/>
-<Pref Application="制图标准" Category="视图" SubCategory="剖切线" Tab="标签" displayValue="5.0" modified="2012-12-20T16:10:46" name="Axs_sxletterCharSize_MU" title="字符大小" value="5.0"/>
+<Pref Application="制图标准" Category="视图" SubCategory="剖切线" Tab="标签" displayValue="3.5" modified="2026-12-22T11:33:00" name="Axs_sxletterCharSize_MU" title="字符大小" value="3.5"/>
 <Pref Application="制图标准" Category="尺寸" SubCategory="坐标" Tab="坐标" displayValue="" modified="2012-12-20T16:10:46" name="Drafting_ordinateUserText" title="原点符号 - 用户定义文本" value=""/>
 <Pref Application="制图标准" Category="尺寸" SubCategory="单侧尺寸" Tab="单侧尺寸" displayValue="10.0" modified="2013-12-31T11:03:46" name="Drafting_singleSidedDimensionArrowLength_SIU" title="长度" value="10.0"/>
 <Pref Application="制图标准" Category="尺寸" SubCategory="孔和螺纹标注" Tab="螺钉间隙孔" displayValue="" modified="2019-09-20T16:10:46" name="Drafting_ScrewClearanceHole_EndChamferDiameter_Suffix" title="终止倒斜直径后缀" value=""/>
@@ -362,7 +362,7 @@
 <Pref Application="制图标准" Category="视图" SubCategory="剖切线" Tab="箭头线" displayValue="1.0" modified="2012-12-20T16:10:46" name="Axs_lineLength_EU" title="(F) 线长度" value="1.0"/>
 <Pref Application="制图标准" Category="表" SubCategory="零件明细表" Tab="工作流程" displayValue="向上" modified="2012-12-20T16:10:46" name="Drafting_plistGrowDirection" title="格式 - 增长方向" value="1"/>
 <Pref Application="制图标准" Category="表" SubCategory="公共" Tab="表区域" displayValue="否" modified="2012-12-20T16:10:46" name="Drafting_tabnoteSectionUseDoubleWidthBorder" title="边界 - 双边界" value="0"/>
-<Pref Application="制图标准" Category="视图" SubCategory="基本/图纸" Tab="标签" displayValue="1.4" modified="2012-12-20T16:10:46" name="Drafting_otherVwLabelLetterSizeFactor" title="视图标签 - 字符高度因子" value="1.4"/>
+<Pref Application="制图标准" Category="视图" SubCategory="基本/图纸" Tab="标签" displayValue="1.0" modified="2026-12-22T11:33:00" name="Drafting_otherVwLabelLetterSizeFactor" title="视图标签 - 字符高度因子" value="1.0"/>
 <Pref Application="制图标准" Category="视图" SubCategory="公共" Tab="角度" displayValue="1" modified="2012-12-20T16:10:46" name="Drafting_viewAngleDecimalPlaces_EU" title="格式 - 小数位数" value="1"/>
 <Pref Application="制图标准" Category="尺寸" SubCategory="孔和螺纹标注" Tab="文字" displayValue="顶行文本下面，延伸至最长" modified="2012-12-20T16:10:46" name="Drafting_CalloutGeneral_DisplayOption" title="指引线附着" value="2"/>
 <Pref Application="制图标准" Category="尺寸" SubCategory="文本" Tab="公差" displayValue="3.5" modified="2026-12-01T08:54:56" name="Drafting_tolTextCharSize_MCU" title="格式 - 单行公差文本高度" value="3.5"/>
@@ -485,7 +485,7 @@
 <Pref Application="制图标准" Category="注释" SubCategory="符号标注" Tab="符号标注" displayValue="0.13 mm" modified="2026-10-26T06:26:31" name="Drafting_idSymbolWidth" title="格式 - 线宽" value="6"/>
 <Pref Application="制图标准" Category="公共" SubCategory="直线/箭头" Tab="透视缩短符号" displayValue="宽度和高度" modified="2014-02-13T16:10:46" name="Drafting_foreshorteningSymbolMethod" title="透视缩短符号 - 方法" value="1"/>
 <Pref Application="制图标准" Category="图纸格式" SubCategory="边界和区域" Tab="边界显示" displayValue="是" modified="2014-01-07T11:42:56" name="Drafting_borderDisplayCreateBorders" title="边界 - 创建边界" value="true"/>
-<Pref Application="制图标准" Category="视图" SubCategory="投影" Tab="标签" displayValue="1.4" modified="2012-12-20T16:10:46" name="Drafting_projectedVwLabelScaleTextFactor" title="视图比例 - 数值文本比例因子" value="1.4"/>
+<Pref Application="制图标准" Category="视图" SubCategory="投影" Tab="标签" displayValue="1.0" modified="2026-12-22T11:33:00" name="Drafting_projectedVwLabelScaleTextFactor" title="视图比例 - 数值文本比例因子" value="1.0"/>
 <Pref Application="制图标准" Category="视图" SubCategory="投影" Tab="箭头" displayValue="实线" modified="2012-12-20T16:10:46" name="PV_ViewingDirectionReferenceArrowFont" title="格式 - 线型" value="1"/>
 <Pref Application="制图标准" Category="注释" SubCategory="焊接符号" Tab="自动焊接" displayValue="是" modified="2012-12-20T16:10:46" name="Weld_DraftIsLengthInSymbol" title="显示 - 符号中的焊接长度" value="0"/>
 <Pref Application="制图标准" Category="视图" SubCategory="投影" Tab="箭头" displayValue="0.4" modified="2012-12-20T16:10:46" name="PV_ViewingDirectionReferenceArrowGeometryOffset_EU" title="箭头线 - (D) 边界到箭头距离" value="0.4"/>
@@ -529,7 +529,7 @@
 <Pref Application="制图标准" Category="图纸格式" SubCategory="标题块" Tab="标题块" displayValue="右下" modified="2012-12-20T16:10:46" name="Drafting_TitleBlockAlignPosition" title="对齐 - 标题块位置" value="4"/>
 <Pref Application="制图标准" Category="尺寸" SubCategory="孔和螺纹标注" Tab="符号螺纹" displayValue="-" modified="2019-09-20T16:10:46" name="Drafting_SymbolicThread_Handedness_Prefix" title="螺纹方向前缀" value="-"/>
 <Pref Application="制图标准" Category="尺寸" SubCategory="孔和螺纹标注" Tab="符号螺纹" displayValue="-2" modified="2018-05-20T16:10:46" name="Drafting_SymbolicThread_InternalExternalSymbol_Prefix" title="内部外部符号前缀" value="-2"/>
-<Pref Application="制图标准" Category="视图" SubCategory="基本/图纸" Tab="标签" displayValue="1.4" modified="2012-12-20T16:10:46" name="Drafting_otherVwLabelScaleTextFactor" title="视图比例 - 字符高度因子" value="1.4"/>
+<Pref Application="制图标准" Category="视图" SubCategory="基本/图纸" Tab="标签" displayValue="1.0" modified="2026-12-22T11:33:00" name="Drafting_otherVwLabelScaleTextFactor" title="视图比例 - 字符高度因子" value="1.0"/>
 <Pref Application="制图标准" Category="图纸格式" SubCategory="边界和区域" Tab="边界显示" displayValue="无" modified="2014-01-07T11:42:56" name="Drafting_boderDisplayCenteringMarksHorizontal" title="中心标记和方位标记 - 水平" value="0"/>
 <Pref Application="制图标准" Category="注释" SubCategory="剖面线/区域填充" Tab="剖面线/区域填充" displayValue="软木/毡" modified="2012-12-20T16:10:46" name="Drafting_areafillPattern" title="区域填充 - 模式" value="1"/>
 <Pref Application="制图标准" Category="注释" SubCategory="基准目标" Tab="基准目标" displayValue="实线" modified="2012-12-20T16:10:46" name="Drafting_datumTargetSymbolFont" title="格式 - 线型" value="1"/>
@@ -550,7 +550,7 @@
 <Pref Application="制图标准" Category="表" SubCategory="零件明细表" Tab="工作流程" displayValue="是" modified="2015-04-01T16:21:50" name="Drafting_plistExpandSubordinateDEs" title="显示层 - 包含从属设计元素" value="true"/>
 <Pref Application="制图标准" Category="尺寸" SubCategory="文本" Tab="尺寸" displayValue="0.3" modified="2012-12-20T16:10:46" name="Drafting_dimTextSpaceFactor" title="格式 - NX 字体间隙因子" value="0.3"/>
 <Pref Application="制图标准" Category="公共" SubCategory="直线/箭头" Tab="延伸线" displayValue="0.13 mm" modified="2026-10-26T06:26:31" name="Drafting_extensionLine2Width" title="第 2 侧 - 线宽" value="6"/>
-<Pref Application="制图标准" Category="视图" SubCategory="基本/图纸" Tab="标签" displayValue="1.4" modified="2012-12-20T16:10:46" name="Drafting_otherVwLabelScalePrefixFactor" title="视图比例 - 前缀字符高度" value="1.4"/>
+<Pref Application="制图标准" Category="视图" SubCategory="基本/图纸" Tab="标签" displayValue="1.0" modified="2026-12-22T11:33:00" name="Drafting_otherVwLabelScalePrefixFactor" title="视图比例 - 前缀字符高度" value="1.0"/>
 <Pref Application="制图标准" Category="注释" SubCategory="文本" Tab="格式" displayValue="是" modified="2026-12-01T08:54:56" name="Drafting_annotationIsTrailingZeros_SIU" title="设置 - 显示后置零" value="1"/>
 <Pref Application="制图标准" Category="图纸格式" SubCategory="边界和区域" Tab="边界显示" displayValue="0.2" modified="2014-01-07T12:03:50" name="Drafting_borderDisplayArrowLength_EU" title="箭头设置 - 长度" value="0.2"/>
 <Pref Application="制图标准" Category="尺寸" SubCategory="文本" Tab="方向和位置" displayValue="文本在尺寸线上方" modified="2012-12-20T16:10:46" name="Drafting_textOrientation_SIU" title="方位" value="3"/>
@@ -726,13 +726,13 @@
 <Pref Application="制图标准" Category="表" SubCategory="孔表" Tab="孔过滤器" displayValue="是" modified="2012-12-20T16:10:46" name="DR_HOLEREPORT_TYPE9" title="要包含的类型 - 制图草图中的圆" value="true"/>
 <Pref Application="制图标准" Category="注释" SubCategory="文本" Tab="格式" displayValue="句点" modified="2025-01-25T08:35:15" name="Drafting_annotationDecimalDelimiter_EU" title="设置 - 小数分隔符" value="0"/>
 <Pref Application="制图标准" Category="视图" SubCategory="投影" Tab="箭头" displayValue="15.0" modified="2012-12-20T16:10:46" name="PV_ViewingDirectionReferenceArrowheadAngle" title="箭头 - (C) 角度" value="15.0"/>
-<Pref Application="制图标准" Category="视图" SubCategory="局部放大图" Tab="标签" displayValue="2.0" modified="2026-10-26T06:26:31" name="Drafting_detailVwLabelScalePrefixFactor" title="视图比例 - 前缀字符高度因子" value="2.0"/>
+<Pref Application="制图标准" Category="视图" SubCategory="局部放大图" Tab="标签" displayValue="1.0" modified="2026-12-22T11:33:00" name="Drafting_detailVwLabelScalePrefixFactor" title="视图比例 - 前缀字符高度因子" value="1.0"/>
 <Pref Application="制图标准" Category="表" SubCategory="孔表" Tab="工作流程" displayValue="否" modified="2012-12-20T16:10:46" name="DR_HOLEREPORT_LOCK_CONTENTS" title="锁定内容" value="false"/>
 <Pref Application="制图标准" Category="注释" SubCategory="边条件符号" Tab="边条件符号" displayValue="0.13 mm" modified="2026-12-01T08:54:56" name="Drafting_edgeconditionWidth" title="格式 - 线宽" value="6"/>
 <Pref Application="制图标准" Category="尺寸" SubCategory="公差" Tab="公差" displayValue="6" modified="2012-12-20T16:10:46" name="Drafting_shaftToleranceGrade" title="限制和配合 - 轴等级" value="6"/>
 <Pref Application="制图标准" Category="尺寸" SubCategory="文本" Tab="附加文本" displayValue="36" modified="2026-10-26T06:26:31" name="Drafting_appTextColor" title="格式 - 颜色" value="36"/>
 <Pref Application="制图标准" Category="注释" SubCategory="原点" Tab="对齐" displayValue="是" modified="2020-10-07T08:54:13" name="Drafting_annPosRelGeometry" title="相对于几何体的位置" value="true"/>
-<Pref Application="制图标准" Category="视图" SubCategory="投影" Tab="标签" displayValue="1.4" modified="2012-12-20T16:10:46" name="Drafting_projectedVwLabelScalePrefixFactor" title="视图比例 - 前缀文本比例因子" value="1.4"/>
+<Pref Application="制图标准" Category="视图" SubCategory="投影" Tab="标签" displayValue="1.0" modified="2026-12-22T11:33:00" name="Drafting_projectedVwLabelScalePrefixFactor" title="视图比例 - 前缀文本比例因子" value="1.0"/>
 <Pref Application="制图标准" Category="注释" SubCategory="剖面线/区域填充" Tab="剖面线/区域填充" displayValue="0.125" modified="2012-12-20T16:10:46" name="Drafting_crosshatchSpacing_EU" title="剖面线 - 距离" value="0.125"/>
 <Pref Application="制图标准" Category="图纸格式" SubCategory="图纸页" Tab="规格和比例" displayValue="英寸" modified="2012-12-20T16:10:46" name="Drafting_drawingUnits_EU" title="制图单位" value="1"/>
 <Pref Application="制图标准" Category="图纸格式" SubCategory="边界和区域" Tab="边界边距" displayValue="实线" modified="2026-10-26T06:26:31" name="Drafting_borderMarginsFont" title="边距 - 线型" value="1"/>
@@ -857,7 +857,7 @@
 <Pref Application="制图标准" Category="注释" SubCategory="相交符号" Tab="相交" displayValue="6" modified="2026-12-01T08:54:56" name="Drafting_intersectionColor_SIU" title="格式 - 颜色" value="6"/>
 <Pref Application="制图标准" Category="尺寸" SubCategory="孔和螺纹标注" Tab="螺钉间隙孔" displayValue="" modified="2012-12-20T16:10:46" name="Drafting_ScrewClearanceHole_ScrewSize_Prefix" title="螺丝规格前缀" value=""/>
 <Pref Application="制图标准" Category="尺寸" SubCategory="工作流程" Tab="定向尺寸" displayValue="关" modified="2014-01-29T11:29:22" name="Drafting_EnableDirectedDimensions" title="允许" value="false"/>
-<Pref Application="制图标准" Category="视图" SubCategory="局部放大图" Tab="标签" displayValue="1.5" modified="2026-10-26T06:26:31" name="Drafting_detailVwLabelLetterSizeFactor" title="视图标签 - 字符高度因子" value="1.5"/>
+<Pref Application="制图标准" Category="视图" SubCategory="局部放大图" Tab="标签" displayValue="1.0" modified="2026-12-22T11:33:00" name="Drafting_detailVwLabelLetterSizeFactor" title="视图标签 - 字符高度因子" value="1.0"/>
 <Pref Application="制图标准" Category="图纸格式" SubCategory="边界和区域" Tab="边界显示" displayValue="0.35 mm" modified="2026-10-26T06:26:31" name="Drafting_borderDisplayInnerLineWidth" title="边界 - 内边界线线宽" value="8"/>
 <Pref Application="制图标准" Category="尺寸" SubCategory="孔和螺纹标注" Tab="螺纹孔" displayValue="底孔&lt;o&gt;" modified="2026-12-01T08:54:56" name="Drafting_ThreadedHole_TapDrillDiameter_Prefix" title="丝锥直径前缀" value="底孔&lt;o&gt;"/>
 <Pref Application="制图标准" Category="尺寸" SubCategory="孔和螺纹标注" Tab="符号螺纹" displayValue="底孔&lt;o&gt;" modified="2026-12-01T08:54:56" name="Drafting_SymbolicThread_TapDrillSize_Prefix" title="丝锥尺寸前缀" value="底孔&lt;o&gt;"/>
@@ -898,14 +898,14 @@
 <Pref Application="制图标准" Category="表" SubCategory="公共" Tab="表区域" displayValue="" modified="2012-12-20T16:10:46" name="Drafting_tabnoteSectionContinuationNote" title="接续 - 接续注释" value=""/>
 <Pref Application="制图标准" Category="尺寸" SubCategory="尺寸线" Tab="格式" displayValue="是" modified="2012-12-20T16:10:46" name="Drafting_trimDimensionLine" title="修剪尺寸线" value="1"/>
 <Pref Application="制图标准" Category="公共" SubCategory="直线/箭头" Tab="延伸线" displayValue="2.0" modified="2026-12-01T08:54:56" name="Drafting_datumExtLine_MCU" title="格式 - (K) 指引线附着延伸" value="2.0"/>
-<Pref Application="制图标准" Category="视图" SubCategory="投影" Tab="箭头" displayValue="2.0" modified="2012-12-20T16:10:46" name="PV_ViewingDirectionReferenceArrowLabelSizeFactor" title="标签 - 大小因子" value="2.0"/>
+<Pref Application="制图标准" Category="视图" SubCategory="投影" Tab="箭头" displayValue="1.0" modified="2026-12-22T11:33:00" name="PV_ViewingDirectionReferenceArrowLabelSizeFactor" title="标签 - 大小因子" value="1.0"/>
 <Pref Application="制图标准" Category="图纸格式" SubCategory="图纸页" Tab="规格和比例" displayValue="A4=210x297 A4P=297x210 A3=297x420 A2=420x594 A1=594x841 A0=841x1189 A0+=841x1635 A0++=841x2387" modified="2026-10-26T06:26:31" name="Drafting_sheetSizes_MU" title="图纸规格" value="A4=210x297 A4P=297x210 A3=297x420 A2=420x594 A1=594x841 A0=841x1189 A0+=841x1635 A0++=841x2387"/>
 <Pref Application="制图标准" Category="视图" SubCategory="基本/图纸" Tab="标签" displayValue="&lt;D&gt;" modified="2026-10-26T06:26:31" name="Drafting_otherVwLabelScaleLabelPrefix" title="视图比例 - 前缀" value="&lt;D&gt;"/>
 <Pref Application="制图标准" Category="注释" SubCategory="符号标注" Tab="符号标注" displayValue="6.0" modified="2012-12-20T16:10:46" name="Drafting_idSymbolSize_MU" title="设置 - 大小" value="6.0"/>
 <Pref Application="制图标准" Category="表" SubCategory="公共" Tab="单元格" displayValue="0.0" modified="2012-12-20T16:10:46" name="Drafting_tabnoteCellTextSlant" title="格式 - 倾斜角度" value="0.0"/>
 <Pref Application="制图标准" Category="视图" SubCategory="剖切线" Tab="箭头" displayValue="封闭" modified="2012-12-20T16:10:46" name="Axs_arrowheadType" title="样式" value="1"/>
 <Pref Application="制图标准" Category="视图" SubCategory="基本/图纸" Tab="标签" displayValue="关" modified="2012-12-20T16:10:46" name="Drafting_otherVwLabelIncludeScaleLabel" title="视图比例 - 显示视图比例" value="0"/>
-<Pref Application="制图标准" Category="视图" SubCategory="局部放大图" Tab="标签" displayValue="1.5" modified="2026-10-26T06:26:31" name="Drafting_detailVwLabelScaleTextFactor" title="视图比例 - 字符高度因子" value="1.5"/>
+<Pref Application="制图标准" Category="视图" SubCategory="局部放大图" Tab="标签" displayValue="1.0" modified="2026-12-22T11:33:00" name="Drafting_detailVwLabelScaleTextFactor" title="视图比例 - 字符高度因子" value="1.0"/>
 <Pref Application="制图标准" Category="图纸格式" SubCategory="边界和区域" Tab="边界显示" displayValue="拐角" modified="2014-01-07T11:42:56" name="Drafting_boderDisplayTrimmingMarksStyle" title="修剪标记 - 样式" value="1"/>
 <Pref Application="制图标准" Category="视图" SubCategory="剖切线" Tab="箭头" displayValue="15.0" modified="2012-12-20T16:10:46" name="Axs_arrowIncludedAngle" title="(C) 角度" value="15.0"/>
 <Pref Application="制图标准" Category="视图" SubCategory="投影" Tab="箭头" displayValue="1.0" modified="2012-12-20T16:10:46" name="PV_ViewingDirectionReferenceArrowLength_EU" title="箭头线 - (B) 长度" value="1.0"/>
