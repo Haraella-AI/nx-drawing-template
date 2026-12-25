@@ -6,8 +6,7 @@ param(
 
 $ErrorActionPreference = 'Stop'
 
-$repoRoot = Split-Path -Parent $PSScriptRoot
-$sourceScript = Join-Path $repoRoot 'scripts\sync_gc_attributes_master_to_drawing.py'
+$sourceScript = Join-Path $PSScriptRoot 'application\sync_gc_attributes_master_to_drawing.py'
 $sourceMenu = Join-Path $PSScriptRoot 'startup\gc_attr_sync.men'
 $scriptName = 'sync_gc_attributes_master_to_drawing.py'
 $menuName = 'gc_attr_sync.men'
