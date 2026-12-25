@@ -1,0 +1,683 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+
+<Palette xmlns="http://www.ugsolutions.com/Schemas/2001/UGPalettes" schemaVersion="1.0">
+
+  <Presentation name="图纸模板（公制）" bitmap="drawing_new.bmp" FileNewTab="图纸" application="All" UsesMasterModel="Yes"/>
+
+  <PaletteEntry id="d1">
+    <References/>
+    <Presentation name="A0++ - 无视图" description="A0++ 无视图">
+        <PreviewImage type="UGPart" location="drawing_noviews_template.jpg"/>
+    </Presentation>
+    <ObjectData class="DrawingTemplate">
+        <TemplateFileType>none</TemplateFileType>
+        <Filename>A0++-noviews-template.prt</Filename>
+        <Units>Metric</Units>
+        <UsesMasterModel>Yes</UsesMasterModel>
+    </ObjectData>
+  </PaletteEntry>
+
+  <PaletteEntry id="d2">
+    <References/>
+    <Presentation name="A0+ - 无视图" description="A0+ 无视图">
+        <PreviewImage type="UGPart" location="drawing_noviews_template.jpg"/>
+    </Presentation>
+    <ObjectData class="DrawingTemplate">
+        <TemplateFileType>none</TemplateFileType>
+        <Filename>A0+-noviews-template.prt</Filename>
+        <Units>Metric</Units>
+        <UsesMasterModel>Yes</UsesMasterModel>
+    </ObjectData>
+  </PaletteEntry>
+
+  <PaletteEntry id="d3">
+    <References/>
+    <Presentation name="A0 - 无视图" description="A0 无视图">
+        <PreviewImage type="UGPart" location="drawing_noviews_template.jpg"/>
+    </Presentation>
+    <ObjectData class="DrawingTemplate">
+        <TemplateFileType>none</TemplateFileType>
+        <Filename>A0-noviews-template.prt</Filename>
+        <Units>Metric</Units>
+        <UsesMasterModel>Yes</UsesMasterModel>
+    </ObjectData>
+  </PaletteEntry>
+
+      <PaletteEntry id="d4">
+        <References/>
+        <Presentation name="A1 - 无视图" description="A1 无视图">
+           <PreviewImage type="UGPart" location="drawing_noviews_template.jpg"/>
+        </Presentation>
+        <ObjectData class="DrawingTemplate">
+            <TemplateFileType>none</TemplateFileType>
+            <Filename>A1-noviews-template.prt</Filename>
+            <Units>Metric</Units>
+            <UsesMasterModel>Yes</UsesMasterModel>
+        </ObjectData>
+  </PaletteEntry>
+
+        <PaletteEntry id="d5">
+          <References/>
+          <Presentation name="A2 - 无视图" description="A2 无视图">
+             <PreviewImage type="UGPart" location="drawing_noviews_template.jpg"/>
+          </Presentation>
+          <ObjectData class="DrawingTemplate">
+              <TemplateFileType>none</TemplateFileType>
+              <Filename>A2-noviews-template.prt</Filename>
+              <Units>Metric</Units>
+              <UsesMasterModel>Yes</UsesMasterModel>
+          </ObjectData>
+  </PaletteEntry>
+
+          <PaletteEntry id="d6">
+            <References/>
+            <Presentation name="A3 - 无视图" description="A3 无视图">
+               <PreviewImage type="UGPart" location="drawing_noviews_template.jpg"/>
+            </Presentation>
+            <ObjectData class="DrawingTemplate">
+                <TemplateFileType>none</TemplateFileType>
+                <Filename>A3-noviews-template.prt</Filename>
+                <Units>Metric</Units>
+                <UsesMasterModel>Yes</UsesMasterModel>
+            </ObjectData>
+  </PaletteEntry>
+
+           <PaletteEntry id="d7">
+              <References/>
+              <Presentation name="A4 - 无视图" description="A4 无视图">
+                 <PreviewImage type="UGPart" location="drawing_noviews_template.jpg"/>
+              </Presentation>
+              <ObjectData class="DrawingTemplate">
+                  <TemplateFileType>none</TemplateFileType>
+                  <Filename>A4-noviews-template.prt</Filename>
+                  <Units>Metric</Units>
+                  <UsesMasterModel>Yes</UsesMasterModel>
+              </ObjectData>
+  </PaletteEntry>
+
+    <PaletteEntry id="d8">
+      <References/>
+      <Presentation name="A0++ - 装配 无视图" description="A0++ 装配 无视图">
+         <PreviewImage type="UGPart" location="drawing_noviews_template.jpg"/>
+      </Presentation>
+      <ObjectData class="DrawingTemplate">
+          <TemplateFileType>none</TemplateFileType>
+          <Filename>A0++-noviews-asm-template.prt</Filename>
+          <Units>Metric</Units>
+          <UsesMasterModel>Yes</UsesMasterModel>
+      </ObjectData>
+    </PaletteEntry>
+
+    <PaletteEntry id="d9">
+      <References/>
+      <Presentation name="A0+ - 装配 无视图" description="A0+ 装配 无视图">
+         <PreviewImage type="UGPart" location="drawing_noviews_template.jpg"/>
+      </Presentation>
+      <ObjectData class="DrawingTemplate">
+          <TemplateFileType>none</TemplateFileType>
+          <Filename>A0+-noviews-asm-template.prt</Filename>
+          <Units>Metric</Units>
+          <UsesMasterModel>Yes</UsesMasterModel>
+      </ObjectData>
+    </PaletteEntry>
+
+      <PaletteEntry id="d10">
+        <References/>
+        <Presentation name="A0 - 装配 无视图" description="A0 装配 无视图">
+           <PreviewImage type="UGPart" location="drawing_noviews_template.jpg"/>
+        </Presentation>
+        <ObjectData class="DrawingTemplate">
+            <TemplateFileType>none</TemplateFileType>
+            <Filename>A0-noviews-asm-template.prt</Filename>
+            <Units>Metric</Units>
+            <UsesMasterModel>Yes</UsesMasterModel>
+        </ObjectData>
+    </PaletteEntry>
+
+        <PaletteEntry id="d11">
+          <References/>
+          <Presentation name="A1 - 装配 无视图" description="A1 装配 无视图">
+             <PreviewImage type="UGPart" location="drawing_noviews_template.jpg"/>
+          </Presentation>
+          <ObjectData class="DrawingTemplate">
+              <TemplateFileType>none</TemplateFileType>
+              <Filename>A1-noviews-asm-template.prt</Filename>
+              <Units>Metric</Units>
+              <UsesMasterModel>Yes</UsesMasterModel>
+          </ObjectData>
+    </PaletteEntry>
+
+          <PaletteEntry id="d12">
+            <References/>
+            <Presentation name="A2 - 装配 无视图" description="A2 装配 无视图">
+               <PreviewImage type="UGPart" location="drawing_noviews_template.jpg"/>
+            </Presentation>
+            <ObjectData class="DrawingTemplate">
+                <TemplateFileType>none</TemplateFileType>
+                <Filename>A2-noviews-asm-template.prt</Filename>
+                <Units>Metric</Units>
+                <UsesMasterModel>Yes</UsesMasterModel>
+            </ObjectData>
+    </PaletteEntry>
+
+            <PaletteEntry id="d13">
+              <References/>
+              <Presentation name="A3 - 装配 无视图" description="A3 装配 无视图">
+                 <PreviewImage type="UGPart" location="drawing_noviews_template.jpg"/>
+              </Presentation>
+              <ObjectData class="DrawingTemplate">
+                  <TemplateFileType>none</TemplateFileType>
+                  <Filename>A3-noviews-asm-template.prt</Filename>
+                  <Units>Metric</Units>
+                  <UsesMasterModel>Yes</UsesMasterModel>
+              </ObjectData>
+    </PaletteEntry>
+
+             <PaletteEntry id="d14">
+                <References/>
+                <Presentation name="A4 - 装配 无视图" description="A4 装配 无视图">
+                   <PreviewImage type="UGPart" location="drawing_noviews_template.jpg"/>
+                </Presentation>
+                <ObjectData class="DrawingTemplate">
+                    <TemplateFileType>none</TemplateFileType>
+                    <Filename>A4-noviews-asm-template.prt</Filename>
+                    <Units>Metric</Units>
+                    <UsesMasterModel>Yes</UsesMasterModel>
+                </ObjectData>
+  </PaletteEntry>
+
+  <PaletteEntry id="d15">
+    <References/>
+    <Presentation name="A - 图纸" description="示例, 2 个图纸页">
+      <PreviewImage type="UGPart" location="drawing_template.jpg"/>
+    </Presentation>
+    <ObjectData class="DrawingTemplate">
+      <TemplateFileType>none</TemplateFileType>
+      <Filename>Drawing-A-Size-template.prt</Filename>
+      <Units>English</Units>
+      <UsesMasterModel>Yes</UsesMasterModel>
+    </ObjectData>
+  </PaletteEntry>
+
+  <PaletteEntry id="d16">
+    <References/>
+    <Presentation name="B - 图纸" description="示例, 2 个图纸页">
+      <PreviewImage type="UGPart" location="drawing_template.jpg"/>
+    </Presentation>
+    <ObjectData class="DrawingTemplate">
+      <TemplateFileType>none</TemplateFileType>
+      <Filename>Drawing-B-Size-template.prt</Filename>
+      <Units>English</Units>
+      <UsesMasterModel>Yes</UsesMasterModel>
+    </ObjectData>
+  </PaletteEntry>
+
+  <PaletteEntry id="d17">
+    <References/>
+    <Presentation name="C - 图纸" description="示例, 2 个图纸页">
+      <PreviewImage type="UGPart" location="drawing_template.jpg"/>
+    </Presentation>
+    <ObjectData class="DrawingTemplate">
+      <TemplateFileType>none</TemplateFileType>
+      <Filename>Drawing-C-Size-template.prt</Filename>
+      <Units>English</Units>
+      <UsesMasterModel>Yes</UsesMasterModel>
+    </ObjectData>
+  </PaletteEntry>
+
+  <PaletteEntry id="d18">
+    <References/>
+    <Presentation name="D - 图纸" description="示例, 2 个图纸页">
+      <PreviewImage type="UGPart" location="drawing_template.jpg"/>
+    </Presentation>
+    <ObjectData class="DrawingTemplate">
+      <TemplateFileType>none</TemplateFileType>
+      <Filename>Drawing-D-Size-template.prt</Filename>
+      <Units>English</Units>
+      <UsesMasterModel>Yes</UsesMasterModel>
+    </ObjectData>
+  </PaletteEntry>
+
+  <PaletteEntry id="d19">
+    <References/>
+    <Presentation name="E - 图纸" description="示例, 2 个图纸页">
+      <PreviewImage type="UGPart" location="drawing_template.jpg"/>
+    </Presentation>
+    <ObjectData class="DrawingTemplate">
+      <TemplateFileType>none</TemplateFileType>
+      <Filename>Drawing-E-Size-template.prt</Filename>
+      <Units>English</Units>
+      <UsesMasterModel>Yes</UsesMasterModel>
+    </ObjectData>
+  </PaletteEntry>
+
+  <PaletteEntry id="d20">
+    <References/>
+    <Presentation name="F - 图纸" description="示例, 2 个图纸页">
+      <PreviewImage type="UGPart" location="drawing_template.jpg"/>
+    </Presentation>
+    <ObjectData class="DrawingTemplate">
+      <TemplateFileType>none</TemplateFileType>
+      <Filename>Drawing-F-Size-template.prt</Filename>
+      <Units>English</Units>
+      <UsesMasterModel>Yes</UsesMasterModel>
+    </ObjectData>
+  </PaletteEntry>
+
+  <PaletteEntry id="d21">
+    <References/>
+    <Presentation name="A - 2D 布局" description="示例, 2 个图纸页">
+      <PreviewImage type="UGPart" location="drawing_template.jpg"/>
+    </Presentation>
+    <ObjectData class="DrawingTemplate">
+      <TemplateFileType>none</TemplateFileType>
+      <Filename>Drawing-A-Size2D-template.prt</Filename>
+      <Units>English</Units>
+      <UsesMasterModel>Yes</UsesMasterModel>
+    </ObjectData>
+  </PaletteEntry>
+
+  <PaletteEntry id="d22">
+    <References/>
+    <Presentation name="B - 2D 布局" description="示例, 2 个图纸页">
+      <PreviewImage type="UGPart" location="drawing_template.jpg"/>
+    </Presentation>
+    <ObjectData class="DrawingTemplate">
+      <TemplateFileType>none</TemplateFileType>
+      <Filename>Drawing-B-Size2D-template.prt</Filename>
+      <Units>English</Units>
+      <UsesMasterModel>Yes</UsesMasterModel>
+    </ObjectData>
+  </PaletteEntry>
+
+  <PaletteEntry id="d23">
+    <References/>
+    <Presentation name="C - 2D 布局" description="示例, 2 个图纸页">
+      <PreviewImage type="UGPart" location="drawing_template.jpg"/>
+    </Presentation>
+    <ObjectData class="DrawingTemplate">
+      <TemplateFileType>none</TemplateFileType>
+      <Filename>Drawing-C-Size2D-template.prt</Filename>
+      <Units>English</Units>
+      <UsesMasterModel>Yes</UsesMasterModel>
+    </ObjectData>
+  </PaletteEntry>
+
+  <PaletteEntry id="d24">
+    <References/>
+    <Presentation name="D - 2D 布局" description="示例, 2 个图纸页">
+      <PreviewImage type="UGPart" location="drawing_template.jpg"/>
+    </Presentation>
+    <ObjectData class="DrawingTemplate">
+      <TemplateFileType>none</TemplateFileType>
+      <Filename>Drawing-D-Size2D-template.prt</Filename>
+      <Units>English</Units>
+      <UsesMasterModel>Yes</UsesMasterModel>
+    </ObjectData>
+  </PaletteEntry>
+
+  <PaletteEntry id="d25">
+    <References/>
+    <Presentation name="E - 2D 布局" description="示例, 2 个图纸页">
+      <PreviewImage type="UGPart" location="drawing_template.jpg"/>
+    </Presentation>
+    <ObjectData class="DrawingTemplate">
+      <TemplateFileType>none</TemplateFileType>
+      <Filename>Drawing-E-Size2D-template.prt</Filename>
+      <Units>English</Units>
+      <UsesMasterModel>Yes</UsesMasterModel>
+    </ObjectData>
+  </PaletteEntry>
+
+  <PaletteEntry id="d26">
+    <References/>
+    <Presentation name="F - 2D 布局" description="示例, 2 个图纸页">
+      <PreviewImage type="UGPart" location="drawing_template.jpg"/>
+    </Presentation>
+    <ObjectData class="DrawingTemplate">
+      <TemplateFileType>none</TemplateFileType>
+      <Filename>Drawing-F-Size2D-template.prt</Filename>
+      <Units>English</Units>
+      <UsesMasterModel>Yes</UsesMasterModel>
+    </ObjectData>
+  </PaletteEntry>
+
+<PaletteEntry id="d27">
+    <References/>
+    <Presentation name="A0++ - 无视图" description="A0++ 无视图">
+        <PreviewImage type="UGPart" location="drawing_noviews_template.jpg"/>
+    </Presentation>
+    <ObjectData class="DrawingTemplate">
+        <TemplateFileType>none</TemplateFileType>
+        <Filename>A0++-noviews-template.prt</Filename>
+        <Units>Metric</Units>
+        <UsesMasterModel>No</UsesMasterModel>
+    </ObjectData>
+  </PaletteEntry>
+
+  <PaletteEntry id="d28">
+    <References/>
+    <Presentation name="A0+ - 无视图" description="A0+ 无视图">
+        <PreviewImage type="UGPart" location="drawing_noviews_template.jpg"/>
+    </Presentation>
+    <ObjectData class="DrawingTemplate">
+        <TemplateFileType>none</TemplateFileType>
+        <Filename>A0+-noviews-template.prt</Filename>
+        <Units>Metric</Units>
+        <UsesMasterModel>No</UsesMasterModel>
+    </ObjectData>
+  </PaletteEntry>
+
+  <PaletteEntry id="d29">
+    <References/>
+    <Presentation name="A0 - 无视图" description="A0 无视图">
+        <PreviewImage type="UGPart" location="drawing_noviews_template.jpg"/>
+    </Presentation>
+    <ObjectData class="DrawingTemplate">
+        <TemplateFileType>none</TemplateFileType>
+        <Filename>A0-noviews-template.prt</Filename>
+        <Units>Metric</Units>
+        <UsesMasterModel>No</UsesMasterModel>
+    </ObjectData>
+  </PaletteEntry>
+
+      <PaletteEntry id="d30">
+        <References/>
+        <Presentation name="A1 - 无视图" description="A1 无视图">
+           <PreviewImage type="UGPart" location="drawing_noviews_template.jpg"/>
+        </Presentation>
+        <ObjectData class="DrawingTemplate">
+            <TemplateFileType>none</TemplateFileType>
+            <Filename>A1-noviews-template.prt</Filename>
+            <Units>Metric</Units>
+            <UsesMasterModel>No</UsesMasterModel>
+        </ObjectData>
+  </PaletteEntry>
+
+        <PaletteEntry id="d31">
+          <References/>
+          <Presentation name="A2 - 无视图" description="A2 无视图">
+             <PreviewImage type="UGPart" location="drawing_noviews_template.jpg"/>
+          </Presentation>
+          <ObjectData class="DrawingTemplate">
+              <TemplateFileType>none</TemplateFileType>
+              <Filename>A2-noviews-template.prt</Filename>
+              <Units>Metric</Units>
+              <UsesMasterModel>No</UsesMasterModel>
+          </ObjectData>
+  </PaletteEntry>
+
+          <PaletteEntry id="d32">
+            <References/>
+            <Presentation name="A3 - 无视图" description="A3 无视图">
+               <PreviewImage type="UGPart" location="drawing_noviews_template.jpg"/>
+            </Presentation>
+            <ObjectData class="DrawingTemplate">
+                <TemplateFileType>none</TemplateFileType>
+                <Filename>A3-noviews-template.prt</Filename>
+                <Units>Metric</Units>
+                <UsesMasterModel>No</UsesMasterModel>
+            </ObjectData>
+  </PaletteEntry>
+
+           <PaletteEntry id="d33">
+              <References/>
+              <Presentation name="A4 - 无视图" description="A4 无视图">
+                 <PreviewImage type="UGPart" location="drawing_noviews_template.jpg"/>
+              </Presentation>
+              <ObjectData class="DrawingTemplate">
+                  <TemplateFileType>none</TemplateFileType>
+                  <Filename>A4-noviews-template.prt</Filename>
+                  <Units>Metric</Units>
+                  <UsesMasterModel>No</UsesMasterModel>
+              </ObjectData>
+  </PaletteEntry>
+
+    <PaletteEntry id="d34">
+      <References/>
+      <Presentation name="A0++ - 装配 无视图" description="A0++ 装配 无视图">
+         <PreviewImage type="UGPart" location="drawing_noviews_template.jpg"/>
+      </Presentation>
+      <ObjectData class="DrawingTemplate">
+          <TemplateFileType>none</TemplateFileType>
+          <Filename>A0++-noviews-asm-template.prt</Filename>
+          <Units>Metric</Units>
+          <UsesMasterModel>No</UsesMasterModel>
+      </ObjectData>
+    </PaletteEntry>
+
+    <PaletteEntry id="d35">
+      <References/>
+      <Presentation name="A0+ - 装配 无视图" description="A0+ 装配 无视图">
+         <PreviewImage type="UGPart" location="drawing_noviews_template.jpg"/>
+      </Presentation>
+      <ObjectData class="DrawingTemplate">
+          <TemplateFileType>none</TemplateFileType>
+          <Filename>A0+-noviews-asm-template.prt</Filename>
+          <Units>Metric</Units>
+          <UsesMasterModel>No</UsesMasterModel>
+      </ObjectData>
+    </PaletteEntry>
+
+      <PaletteEntry id="d36">
+        <References/>
+        <Presentation name="A0 - 装配 无视图" description="A0 装配 无视图">
+           <PreviewImage type="UGPart" location="drawing_noviews_template.jpg"/>
+        </Presentation>
+        <ObjectData class="DrawingTemplate">
+            <TemplateFileType>none</TemplateFileType>
+            <Filename>A0-noviews-asm-template.prt</Filename>
+            <Units>Metric</Units>
+            <UsesMasterModel>No</UsesMasterModel>
+        </ObjectData>
+    </PaletteEntry>
+
+        <PaletteEntry id="d37">
+          <References/>
+          <Presentation name="A1 - 装配 无视图" description="A1 装配 无视图">
+             <PreviewImage type="UGPart" location="drawing_noviews_template.jpg"/>
+          </Presentation>
+          <ObjectData class="DrawingTemplate">
+              <TemplateFileType>none</TemplateFileType>
+              <Filename>A1-noviews-asm-template.prt</Filename>
+              <Units>Metric</Units>
+              <UsesMasterModel>No</UsesMasterModel>
+          </ObjectData>
+    </PaletteEntry>
+
+          <PaletteEntry id="d38">
+            <References/>
+            <Presentation name="A2 - 装配 无视图" description="A2 装配 无视图">
+               <PreviewImage type="UGPart" location="drawing_noviews_template.jpg"/>
+            </Presentation>
+            <ObjectData class="DrawingTemplate">
+                <TemplateFileType>none</TemplateFileType>
+                <Filename>A2-noviews-asm-template.prt</Filename>
+                <Units>Metric</Units>
+                <UsesMasterModel>No</UsesMasterModel>
+            </ObjectData>
+    </PaletteEntry>
+
+            <PaletteEntry id="d39">
+              <References/>
+              <Presentation name="A3 - 装配 无视图" description="A3 装配 无视图">
+                 <PreviewImage type="UGPart" location="drawing_noviews_template.jpg"/>
+              </Presentation>
+              <ObjectData class="DrawingTemplate">
+                  <TemplateFileType>none</TemplateFileType>
+                  <Filename>A3-noviews-asm-template.prt</Filename>
+                  <Units>Metric</Units>
+                  <UsesMasterModel>No</UsesMasterModel>
+              </ObjectData>
+    </PaletteEntry>
+
+             <PaletteEntry id="d40">
+                <References/>
+                <Presentation name="A4 - 装配 无视图" description="A4 装配 无视图">
+                   <PreviewImage type="UGPart" location="drawing_noviews_template.jpg"/>
+                </Presentation>
+                <ObjectData class="DrawingTemplate">
+                    <TemplateFileType>none</TemplateFileType>
+                    <Filename>A4-noviews-asm-template.prt</Filename>
+                    <Units>Metric</Units>
+                    <UsesMasterModel>No</UsesMasterModel>
+                </ObjectData>
+  </PaletteEntry>
+
+  <PaletteEntry id="d41">
+    <References/>
+    <Presentation name="A - 图纸" description="示例, 2 个图纸页">
+      <PreviewImage type="UGPart" location="drawing_template.jpg"/>
+    </Presentation>
+    <ObjectData class="DrawingTemplate">
+      <TemplateFileType>none</TemplateFileType>
+      <Filename>Drawing-A-Size-template.prt</Filename>
+      <Units>English</Units>
+      <UsesMasterModel>No</UsesMasterModel>
+    </ObjectData>
+  </PaletteEntry>
+
+  <PaletteEntry id="d42">
+    <References/>
+    <Presentation name="B - 图纸" description="示例, 2 个图纸页">
+      <PreviewImage type="UGPart" location="drawing_template.jpg"/>
+    </Presentation>
+    <ObjectData class="DrawingTemplate">
+      <TemplateFileType>none</TemplateFileType>
+      <Filename>Drawing-B-Size-template.prt</Filename>
+      <Units>English</Units>
+      <UsesMasterModel>No</UsesMasterModel>
+    </ObjectData>
+  </PaletteEntry>
+
+  <PaletteEntry id="d43">
+    <References/>
+    <Presentation name="C - 图纸" description="示例, 2 个图纸页">
+      <PreviewImage type="UGPart" location="drawing_template.jpg"/>
+    </Presentation>
+    <ObjectData class="DrawingTemplate">
+      <TemplateFileType>none</TemplateFileType>
+      <Filename>Drawing-C-Size-template.prt</Filename>
+      <Units>English</Units>
+      <UsesMasterModel>No</UsesMasterModel>
+    </ObjectData>
+  </PaletteEntry>
+
+  <PaletteEntry id="d44">
+    <References/>
+    <Presentation name="D - 图纸" description="示例, 2 个图纸页">
+      <PreviewImage type="UGPart" location="drawing_template.jpg"/>
+    </Presentation>
+    <ObjectData class="DrawingTemplate">
+      <TemplateFileType>none</TemplateFileType>
+      <Filename>Drawing-D-Size-template.prt</Filename>
+      <Units>English</Units>
+      <UsesMasterModel>No</UsesMasterModel>
+    </ObjectData>
+  </PaletteEntry>
+
+  <PaletteEntry id="d45">
+    <References/>
+    <Presentation name="E - 图纸" description="示例, 2 个图纸页">
+      <PreviewImage type="UGPart" location="drawing_template.jpg"/>
+    </Presentation>
+    <ObjectData class="DrawingTemplate">
+      <TemplateFileType>none</TemplateFileType>
+      <Filename>Drawing-E-Size-template.prt</Filename>
+      <Units>English</Units>
+      <UsesMasterModel>No</UsesMasterModel>
+    </ObjectData>
+  </PaletteEntry>
+
+  <PaletteEntry id="d46">
+    <References/>
+    <Presentation name="F - 图纸" description="示例, 2 个图纸页">
+      <PreviewImage type="UGPart" location="drawing_template.jpg"/>
+    </Presentation>
+    <ObjectData class="DrawingTemplate">
+      <TemplateFileType>none</TemplateFileType>
+      <Filename>Drawing-F-Size-template.prt</Filename>
+      <Units>English</Units>
+      <UsesMasterModel>No</UsesMasterModel>
+    </ObjectData>
+  </PaletteEntry>
+
+  <PaletteEntry id="d47">
+    <References/>
+    <Presentation name="A - 2D 布局" description="示例, 2 个图纸页">
+      <PreviewImage type="UGPart" location="drawing_template.jpg"/>
+    </Presentation>
+    <ObjectData class="DrawingTemplate">
+      <TemplateFileType>none</TemplateFileType>
+      <Filename>Drawing-A-Size2D-template.prt</Filename>
+      <Units>English</Units>
+      <UsesMasterModel>No</UsesMasterModel>
+    </ObjectData>
+  </PaletteEntry>
+
+  <PaletteEntry id="48">
+    <References/>
+    <Presentation name="B - 2D 布局" description="示例, 2 个图纸页">
+      <PreviewImage type="UGPart" location="drawing_template.jpg"/>
+    </Presentation>
+    <ObjectData class="DrawingTemplate">
+      <TemplateFileType>none</TemplateFileType>
+      <Filename>Drawing-B-Size2D-template.prt</Filename>
+      <Units>English</Units>
+      <UsesMasterModel>No</UsesMasterModel>
+    </ObjectData>
+  </PaletteEntry>
+
+  <PaletteEntry id="d49">
+    <References/>
+    <Presentation name="C - 2D 布局" description="示例, 2 个图纸页">
+      <PreviewImage type="UGPart" location="drawing_template.jpg"/>
+    </Presentation>
+    <ObjectData class="DrawingTemplate">
+      <TemplateFileType>none</TemplateFileType>
+      <Filename>Drawing-C-Size2D-template.prt</Filename>
+      <Units>English</Units>
+      <UsesMasterModel>No</UsesMasterModel>
+    </ObjectData>
+  </PaletteEntry>
+
+  <PaletteEntry id="d50">
+    <References/>
+    <Presentation name="D - 2D 布局" description="示例, 2 个图纸页">
+      <PreviewImage type="UGPart" location="drawing_template.jpg"/>
+    </Presentation>
+    <ObjectData class="DrawingTemplate">
+      <TemplateFileType>none</TemplateFileType>
+      <Filename>Drawing-D-Size2D-template.prt</Filename>
+      <Units>English</Units>
+      <UsesMasterModel>No</UsesMasterModel>
+    </ObjectData>
+  </PaletteEntry>
+
+  <PaletteEntry id="d51">
+    <References/>
+    <Presentation name="E - 2D 布局" description="示例, 2 个图纸页">
+      <PreviewImage type="UGPart" location="drawing_template.jpg"/>
+    </Presentation>
+    <ObjectData class="DrawingTemplate">
+      <TemplateFileType>none</TemplateFileType>
+      <Filename>Drawing-E-Size2D-template.prt</Filename>
+      <Units>English</Units>
+      <UsesMasterModel>No</UsesMasterModel>
+    </ObjectData>
+  </PaletteEntry>
+
+  <PaletteEntry id="d52">
+    <References/>
+    <Presentation name="F - 2D 布局" description="示例, 2 个图纸页">
+      <PreviewImage type="UGPart" location="drawing_template.jpg"/>
+    </Presentation>
+    <ObjectData class="DrawingTemplate">
+      <TemplateFileType>none</TemplateFileType>
+      <Filename>Drawing-F-Size2D-template.prt</Filename>
+      <Units>English</Units>
+      <UsesMasterModel>No</UsesMasterModel>
+    </ObjectData>
+  </PaletteEntry>
+ </Palette>
+
