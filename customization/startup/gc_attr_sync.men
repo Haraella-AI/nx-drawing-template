@@ -1,0 +1,16 @@
+! GC attribute synchronization menu for Designcenter 2612.
+! Keep this file encoded as GBK (code page 936), without a BOM.
+
+VERSION 120
+
+EDIT UG_GATEWAY_MAIN_MENUBAR
+TOP_MENU
+    CASCADE_BUTTON DC_GC_ATTR_SYNC_MENU
+    LABEL GC 属性同步
+END_OF_TOP_MENU
+
+MENU DC_GC_ATTR_SYNC_MENU
+    BUTTON DC_GC_ATTR_SYNC_TO_DRAWING
+    LABEL 同步属性（主模型到图纸）
+    ACTIONS sync_gc_attributes_master_to_drawing.py
+END_OF_MENU
