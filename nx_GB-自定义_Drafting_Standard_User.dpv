@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <?xml-stylesheet type="text/xsl" href="nx_GB-自定义_Drafting_Standard_User.xsl"?>
-<!--Product Version: Designcenter 2612, Modified: 23-Dec-2026 14:57:30-->
+<!--Product Version: Designcenter 2612, Modified: 25-Dec-2026 8:39:48-->
 <PrefValues>
 <Pref Application="制图标准" Category="图纸格式" SubCategory="边界和区域" Tab="边界显示" displayValue="是" modified="2014-01-07T10:26:35" name="Drafting_borderDisplayCreateTrimmingMarks" title="修剪标记 - 创建修剪标记" value="true"/>
 <Pref Application="制图标准" Category="注释" SubCategory="基准目标" Tab="基准目标" displayValue="6.0" modified="2026-12-11T07:19:49" name="Drafting_datumTargetSymbolSize_SIU" title="设置 - 大小" value="6.0"/>
@@ -279,7 +279,7 @@
 <Pref Application="制图标准" Category="视图" SubCategory="公共" Tab="着色" displayValue="0.42" modified="2026-12-11T07:19:49" name="Drafting_viewShadedShininess" title="格式 - 光亮度" value="0.42"/>
 <Pref Application="制图标准" Category="表" SubCategory="零件明细表" Tab="工作流程" displayValue="删除线" modified="2012-12-20T16:10:46" name="Drafting_plistShowLockedDeletedRowsMethod" title="格式 - 已锁定删除的行" value="1"/>
 <Pref Application="制图标准" Category="视图" SubCategory="投影" Tab="标签" displayValue="否" modified="2012-12-20T16:10:46" name="Drafting_projectedVwLabelIncludeRotationAngle" title="视图标签 - 包含旋转角度" value="0"/>
-<Pref Application="制图标准" Category="尺寸" SubCategory="孔和螺纹标注" Tab="文字" displayValue="竖直分数" modified="2023-07-20T16:10:46" name="Drafting_CalloutGeneral_FractionDisplayOption" title="标注显示" value="0"/>
+<Pref Application="制图标准" Category="尺寸" SubCategory="孔和螺纹标注" Tab="文字" displayValue="单行分数" modified="2026-12-25T00:39:53" name="Drafting_CalloutGeneral_FractionDisplayOption" title="标注显示" value="1"/>
 <Pref Application="制图标准" Category="尺寸" SubCategory="公差" Tab="公差" displayValue="显示零公差为 0" modified="2026-12-11T07:19:49" name="Drafting_zeroToleranceDisplayStyle" title="显示和单位 - 零显示" value="2"/>
 <Pref Application="制图标准" Category="常规" SubCategory="标准" Tab="标准" displayValue="GB" modified="2026-12-11T07:19:49" name="Drafting_limitsAndFitsStandard" title="标准 - 限制和配合" value="5"/>
 <Pref Application="制图标准" Category="表" SubCategory="孔表" Tab="格式" displayValue="否" modified="2026-12-11T07:19:49" name="DR_HOLEREPORT_DISPLAY_PART_BODY_NAME" title="显示部件和体的名称" value="false"/>
