@@ -1,15 +1,16 @@
-# DC2612 GC 属性同步与一键安装
+# DC2612 GC 属性同步、快捷键屏蔽与一键安装
 
-本仓库用**一个安装脚本** [install.ps1](install.ps1) 完成两件事：
+本仓库包含两个**相互独立**的安装脚本：
 
-1. 安装 GC 工具箱风格的属性同步菜单和 Python 脚本；
-2. 把 `Designcenter2612` 覆盖层备份后复制到 DC2612 的实际安装目录。
+- [install.ps1](install.ps1)：安装 GC 工具箱风格的属性同步菜单和 Python 脚本，并把 `Designcenter2612` 覆盖层备份后复制到 DC2612 的实际安装目录。
+- [install_hotkey_guard.ps1](install_hotkey_guard.ps1)：可选，独立安装快捷键屏蔽工具，在 Designcenter 2612 中屏蔽 `Ctrl+Space` 触发的搜索，同时保留切换中英文输入法的功能；不修改 DC 安装文件，不需要管理员权限。
 
 ## 目录结构
 
 ```text
 .
-├─ install.ps1                         # 唯一安装脚本（菜单安装 + DC 安装目录覆盖）
+├─ install.ps1                         # GC 属性同步与覆盖层一键安装（菜单安装 + DC 安装目录覆盖）
+├─ install_hotkey_guard.ps1            # 快捷键屏蔽工具独立一键安装（自带编译、自启、状态与卸载）
 ├─ README.md                               # 本说明
 ├─ Designcenter2612/                       # 要覆盖到 DC 安装目录的模板/配置
 ├─ GC_Attribute_Sync/
@@ -17,6 +18,9 @@
 │  │  └─ sync_gc_attributes_master_to_drawing.py   # 属性同步 Python 脚本
 │  └─ startup/
 │     └─ gc_attr_sync.men                          # 自定义菜单（GBK 无 BOM）
+├─ DC2612_Hotkey_Guard/
+│  ├─ DC2612HotkeyGuard.cs                  # 快捷键屏蔽程序源码（.NET Framework / C#）
+│  └─ README.md                             # 快捷键屏蔽工具说明
 ├─ backup/                                 # 安装时自动生成的旧文件备份
 └─ ...                                     # 原有其他文件
 ```
@@ -38,6 +42,25 @@
 5. 打开并**显示**主模型图纸（如 `*_dwg1.prt`），保持对应主模型已加载，点击该菜单项即可。完成后显示结果摘要；默认不保存，按 `Ctrl+S` 保存（或将脚本顶部 `AUTO_SAVE = True`）。
 
 如果资源管理器双击 `.ps1` 没有执行，请用上面的 PowerShell 命令。也可以不安装菜单，直接在 DC 中通过“开发人员 → 操作记录 → 播放”选择 [同步脚本](GC_Attribute_Sync/application/sync_gc_attributes_master_to_drawing.py) 运行。
+
+## 快捷键屏蔽工具（可选，独立安装）
+
+该工具与上面的 GC 菜单/覆盖层安装互不依赖，使用单独的 [install_hotkey_guard.ps1](install_hotkey_guard.ps1)。在仓库根目录运行：
+
+```powershell
+pwsh -NoProfile -ExecutionPolicy Bypass -File .\install_hotkey_guard.ps1
+```
+
+也可以用 Windows 自带的 `powershell`（5.1）执行同一脚本。脚本会用系统自带的 .NET Framework 编译器从 [DC2612HotkeyGuard.cs](DC2612_Hotkey_Guard/DC2612HotkeyGuard.cs) 编译程序，安装到 `%LOCALAPPDATA%\DC2612HotkeyGuard`，写入当前用户登录自启并启动；安装/重装不需要退出 DC，也不需要管理员权限。
+
+行为：仅当 Designcenter 2612 的 `ugraf.exe` 位于前台时，屏蔽 `Ctrl+Space` 触发的搜索，并主动切换微软拼音中英文状态；`Ctrl+Shift+Space`、其他带修饰键的组合以及其他应用中的 `Ctrl+Space` 均不受影响。鼠标点击右上角搜索框仍然可用。
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File .\install_hotkey_guard.ps1 -Status
+powershell -NoProfile -ExecutionPolicy Bypass -File .\install_hotkey_guard.ps1 -Uninstall
+```
+
+详细说明、参数和日志位置见 [快捷键屏蔽工具说明](DC2612_Hotkey_Guard/README.md)。
 
 ## 安装脚本做了什么
 
@@ -202,6 +225,12 @@
 - 删除一个目标文件后运行：正确作为“新增 1 个”补回，不多建空备份目录。
 - 人工制造后段路径冲突：已成功覆盖 12 个文件后触发失败，脚本自动逐个恢复这 12 个文件，恢复后哈希逐项等于原安装文件，并返回失败提示和备份位置。
 - 自动检测在真实环境变量/注册表上核对到 `C:\Program Files\Siemens\Designcenter2612`；普通权限写该目录不可行，脚本会走 UAC 自提权分支，实际写入需用户运行并确认 UAC。
+
+### 快捷键屏蔽工具一键安装
+
+- [install_hotkey_guard.ps1](install_hotkey_guard.ps1) 已分别通过 PowerShell 7 和 Windows PowerShell 5.1 的语法解析。
+- 在隔离安装目录、隔离测试注册表项下实测：编译、SHA-256 校验、写入并回读登录自启、启动进程、查看状态、卸载时停止进程并删除自启项均通过；测试过程未覆盖真实安装目录中的程序文件，也未改动真实登录自启项。
+- 核心程序源码与指定会话中的最终实现逐字节一致（SHA-256 相同）；实际 `Ctrl+Space` 的键盘行为仍需在 Designcenter 2612 中按一次确认，日志写入 `%LOCALAPPDATA%\DC2612HotkeyGuard\guard.log`。
 
 ## 参考
 
