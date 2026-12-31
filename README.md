@@ -53,7 +53,7 @@ pwsh -NoProfile -ExecutionPolicy Bypass -File .\install_hotkey_guard.ps1
 
 也可以用 Windows 自带的 `powershell`（5.1）执行同一脚本。脚本会用系统自带的 .NET Framework 编译器从 [DC2612HotkeyGuard.cs](DC2612_Hotkey_Guard/DC2612HotkeyGuard.cs) 编译程序，安装到 `%LOCALAPPDATA%\DC2612HotkeyGuard`，写入当前用户登录自启并启动；安装/重装不需要退出 DC，也不需要管理员权限。
 
-行为：仅当 Designcenter 2612 的 `ugraf.exe` 位于前台时，屏蔽 `Ctrl+Space` 触发的搜索，并主动切换微软拼音中英文状态；`Ctrl+Shift+Space`、其他带修饰键的组合以及其他应用中的 `Ctrl+Space` 均不受影响。鼠标点击右上角搜索框仍然可用。
+行为：仅当 Designcenter 2612 的 `ugraf.exe` 位于前台时，屏蔽 `Ctrl+Space` 触发的搜索，并通过输入法转换模式的 `IME_CMODE_NATIVE` 位双向切换微软拼音中英文状态；`Ctrl+Shift+Space`、其他带修饰键的组合以及其他应用中的 `Ctrl+Space` 均不受影响。鼠标点击右上角搜索框仍然可用。
 
 ```powershell
 powershell -NoProfile -ExecutionPolicy Bypass -File .\install_hotkey_guard.ps1 -Status
@@ -230,7 +230,8 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\install_hotkey_guard.ps1 -
 
 - [install_hotkey_guard.ps1](install_hotkey_guard.ps1) 已分别通过 PowerShell 7 和 Windows PowerShell 5.1 的语法解析。
 - 在隔离安装目录、隔离测试注册表项下实测：编译、SHA-256 校验、写入并回读登录自启、启动进程、查看状态、卸载时停止进程并删除自启项均通过；测试过程未覆盖真实安装目录中的程序文件，也未改动真实登录自启项。
-- 核心程序源码与指定会话中的最终实现逐字节一致（SHA-256 相同）；实际 `Ctrl+Space` 的键盘行为仍需在 Designcenter 2612 中按一次确认，日志写入 `%LOCALAPPDATA%\DC2612HotkeyGuard\guard.log`。
+- 1.3.0 改用 `IMC_GETCONVERSIONMODE` / `IMC_SETCONVERSIONMODE` 配合 `IMC_SETOPENSTATUS`：切英文时按“清 `NATIVE` → `open=0`”写入，切中文时按“`open=1` → 置 `NATIVE`”写入，避免微软拼音的英文模式回弹。诊断探针实测中英文往返通过，并在切换后 350 ms 与 1.25 秒均确认模式保持（`ime-probe PASS`）；实际 `Ctrl+Space` 的最终键盘效果可在 Designcenter 2612 中按一次确认，日志写入 `%LOCALAPPDATA%\DC2612HotkeyGuard\guard.log`。
+- 1.4.0 移除硬编码的 `ugraf.exe` 完整路径，改为按环境变量覆盖、运行中的 `ugraf.exe`、`UGII_BASE_DIR`、注册表、`Program Files` 扫描自动获取，并在未找到时采用前台 `ugraf.exe`。已在本机验证运行进程、`UGII_BASE_DIR`、注册表和安装目录扫描四种来源均解析到实际安装路径。
 
 ## 参考
 
